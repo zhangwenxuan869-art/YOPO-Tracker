@@ -1,0 +1,8 @@
+{
+  "status": "RECORDING_VALID",
+  "policy_frames": 900,
+  "resets": 1,
+  "commands": 847,
+  "errors": [],
+  "closed_loop_acceptance": "requires scenario evidence and recorder A/B"
+}

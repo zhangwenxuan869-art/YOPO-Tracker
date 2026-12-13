@@ -1,0 +1,36 @@
+1797157877.748974 [93] pt_main_th: selected interface "lo" is not multicast-capable: disabling multicast
+[WARN] [1797157883.267426799] [yopo_net]: [yopo_net] respawn: planner state reset
+[INFO] [1797157885.457834099] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797157886.257220124] [yopo_net]: [yopo_net] hover -> track: target moved (0.83m 10.0px)
+[INFO] [1797157886.297221647] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797157886.567948513] [yopo_net]: [yopo_net] hover -> track: target moved (0.88m 6.5px)
+[INFO] [1797157889.257793800] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797157892.616456702] [yopo_net]: [yopo_net] hover -> track: target moved (0.81m 1.6px)
+[INFO] [1797157892.661424778] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797157893.996880331] [yopo_net]: [yopo_net] hover -> track: target moved (0.93m 15.8px)
+[INFO] [1797157894.817039248] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797157897.881910621] [yopo_net]: [yopo_net] hover -> track: target moved (0.96m 22.2px)
+[INFO] [1797157897.930016107] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797157898.283746329] [yopo_net]: [yopo_net] hover -> track: target moved (0.83m 3.5px)
+[INFO] [1797157898.895635410] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797157901.758410357] [yopo_net]: [yopo_net] hover -> track: target moved (0.85m 15.8px)
+[INFO] [1797157901.801966312] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797157902.160147938] [yopo_net]: [yopo_net] hover -> track: target moved (0.85m 4.1px)
+[INFO] [1797157902.342561206] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797157904.259863475] [yopo_net]: [yopo_net] hover -> track: target moved (0.82m 4.7px)
+[INFO] [1797157904.301330128] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797157904.779659636] [yopo_net]: [yopo_net] hover -> track: target moved (0.80m 12.6px)
+[INFO] [1797157904.917414434] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797157905.893646330] [yopo_net]: [yopo_net] hover -> track: target moved (0.82m 1.7px)
+[INFO] [1797157905.939326227] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797157907.878079965] [yopo_net]: [yopo_net] hover -> track: target moved (0.82m 7.7px)
+[INFO] [1797157908.439218183] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+tensorrt not found.
+load weight from: /home/wenxuan/YOPO-tracker/YOPO-Tracker/YOPO/saved/YOPO_1/epoch50.pth
+---------- Param --------
+| max speed    =    6.0 |
+| max accel    =    6.0 |
+| traj time    =    1.7 |
+| max radio    =   10.0 |
+-------------------------
+YOPO Net Node Ready!

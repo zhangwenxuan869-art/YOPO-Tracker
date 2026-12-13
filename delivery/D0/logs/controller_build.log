@@ -1,0 +1,28 @@
+Starting >>> mavros_msgs
+Starting >>> quadrotor_msgs
+Finished <<< mavros_msgs [9.24s]
+Starting >>> uav_utils
+Finished <<< uav_utils [1.29s]
+Finished <<< quadrotor_msgs [12.3s]
+Starting >>> so3_control
+Finished <<< so3_control [30.0s]
+Starting >>> so3_quadrotor_simulator
+--- stderr: so3_quadrotor_simulator
+In file included from /usr/include/boost/math/tools/cxx03_warn.hpp:9,
+                 from /usr/include/boost/math/constants/constants.hpp:11,
+                 from /usr/include/boost/math/special_functions/gamma.hpp:24,
+                 from /usr/include/boost/math/special_functions/factorials.hpp:14,
+                 from /usr/include/boost/math/special_functions/binomial.hpp:14,
+                 from /home/wenxuan/YOPO-tracker/YOPO-Tracker/Controller/src/so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/bulirsch_stoer_dense_out.hpp:30,
+                 from /home/wenxuan/YOPO-tracker/YOPO-Tracker/Controller/src/so3_quadrotor_simulator/include/ode/boost/numeric/odeint.hpp:45,
+                 from /home/wenxuan/YOPO-tracker/YOPO-Tracker/Controller/src/so3_quadrotor_simulator/src/dynamics/Quadrotor.cpp:2:
+/usr/include/boost/bind.hpp:36:1: note: ‘#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.’
+   36 | BOOST_PRAGMA_MESSAGE(
+      | ^~~~~~~~~~~~~~~~~~~~
+---
+[Processing: so3_quadrotor_simulator]
+[Processing: so3_quadrotor_simulator]
+Finished <<< so3_quadrotor_simulator [1min 0s]
+
+Summary: 5 packages finished [1min 43s]
+  1 package had stderr output: so3_quadrotor_simulator

@@ -1,0 +1,34 @@
+[INFO] [launch]: All log files can be found below /home/wenxuan/YOPO-tracker/.d0-runtime/logs/ros/2026-12-13-18-00-35-295002-wenxuan-Lenovo-Legion-R70002021-3318733
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [quadrotor_simulator_so3-1]: process started with pid [3318787]
+[INFO] [network_control_node-2]: process started with pid [3318789]
+[INFO] [static_transform_publisher-3]: process started with pid [3318791]
+[INFO] [odom_paths.py-4]: process started with pid [3318793]
+[static_transform_publisher-3] 1797156035.372760 [93] static_tra: selected interface "lo" is not multicast-capable: disabling multicast
+[quadrotor_simulator_so3-1] 1797156035.372760 [93] quadrotor_: selected interface "lo" is not multicast-capable: disabling multicast
+[network_control_node-2] 1797156035.372779 [93] network_co: selected interface "lo" is not multicast-capable: disabling multicast
+[network_control_node-2] [INFO] [1797156035.379476097] [network_controller_node]: disturbance observer: HGDO (compensating)
+[static_transform_publisher-3] [INFO] [1797156035.381941215] [camera_tf_publisher]: Spinning until stopped - publishing transform
+[static_transform_publisher-3] translation: ('0.000000', '0.000000', '0.100000')
+[static_transform_publisher-3] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-3] from 'odom' to 'camera_frame'
+[network_control_node-2] [INFO] [1797156035.385101952] [network_controller_node]: Odom Recived! Ready to TakeOff...
+[odom_paths.py-4] 1797156035.586462 [93]    python3: selected interface "lo" is not multicast-capable: disabling multicast
+[network_control_node-2] [INFO] [1797156037.382774770] [network_controller_node]: Simulation: auto takeoff
+[network_control_node-2] kx: (5.700000, 5.700000, 6.200000), kv: (3.400000, 3.400000, 4.000000) 
+[network_control_node-2] takeoff process start
+[network_control_node-2] [INFO] [1797156037.383014186] [network_controller_node]: UAV will be armed!
+[network_control_node-2] takeoff altitude: 2 m
+[network_control_node-2] takeoff velocity: 0.8 m/s
+[network_control_node-2] [INFO] [1797156041.123273143] [network_controller_node]: TakeOff Done! Ready to Flight...
+[network_control_node-2] [INFO] [1797156041.123318470] [network_controller_node]: take off thread out
+[network_control_node-2] [WARN] [1797156372.906646341] [network_controller_node]: [network_control] respawn: controller state reset
+[quadrotor_simulator_so3-1] [WARN] [1797156372.906661218] [quadrotor_simulator_so3]: [quadrotor_simulator] respawn: state reset to (45.00, -50.00, 2.00)
+[network_control_node-2] [WARN] [1797156656.885059347] [network_controller_node]: [network_control] respawn: controller state reset
+[quadrotor_simulator_so3-1] [WARN] [1797156656.885837170] [quadrotor_simulator_so3]: [quadrotor_simulator] respawn: state reset to (45.00, -50.00, 2.00)
+[network_control_node-2] [WARN] [1797157289.806667538] [network_controller_node]: [network_control] respawn: controller state reset
+[quadrotor_simulator_so3-1] [WARN] [1797157289.806768249] [quadrotor_simulator_so3]: [quadrotor_simulator] respawn: state reset to (45.00, -50.00, 2.00)
+[network_control_node-2] [WARN] [1797157419.308405593] [network_controller_node]: [network_control] respawn: controller state reset
+[quadrotor_simulator_so3-1] [WARN] [1797157419.309241594] [quadrotor_simulator_so3]: [quadrotor_simulator] respawn: state reset to (45.00, -50.00, 2.00)
+[network_control_node-2] [WARN] [1797157883.266467459] [network_controller_node]: [network_control] respawn: controller state reset
+[quadrotor_simulator_so3-1] [WARN] [1797157883.266636545] [quadrotor_simulator_so3]: [quadrotor_simulator] respawn: state reset to (45.00, -50.00, 2.00)

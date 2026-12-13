@@ -1,0 +1,19 @@
+{
+  "scene_identity": "OFFICIAL_RELEASE_BYTE_IDENTICAL_VERIFIED_POST_CAPTURE",
+  "raw_callbacks": 300,
+  "policy_frames": 299,
+  "commands": 370,
+  "resets": 1,
+  "nms_target_counts": {
+    "0": 133,
+    "1": 166
+  },
+  "searching_frames": 0,
+  "hovering_frames": 0,
+  "frame_payload_bytes": 492386026,
+  "observed_callback_including_io_p50_ms": 12.936351,
+  "observed_callback_including_io_p95_ms": 14.807398,
+  "processed_frame_step_median_s": 0.039027935,
+  "warning": "IO, tensor copies and recorder are included. Not uninstrumented planning latency. No visibility/accuracy/safety claim.",
+  "asset_identity_evidence": "configs/official_release_comparison.json"
+}

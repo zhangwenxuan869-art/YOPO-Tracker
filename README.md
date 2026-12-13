@@ -1,6 +1,33 @@
 
 # You Only Plan Once
 
+## Cooperative research: D0 baseline
+
+The research branch `feature/multi-uav-cooperative-tracking` adds isolated baseline
+inspection, observation, fixed-input recorder A/B, and auditable evidence tools.
+The original network, weights, estimator, controller, ROS entrypoint, and scene
+files are unchanged. The official baseline is pinned to
+`d313f8610195dc986caceff7a3616f63d7e6f31f` in a separate checkout.
+
+- [D0 report](delivery/D0/reports/stage_report.md)
+- [Validation and limitations](delivery/D0/reports/test_report.md)
+- [Reproduction instructions](delivery/D0/reproducibility/run_instructions.md)
+- [Historical project inventory](delivery/D0/reports/history_inventory.md)
+- [100 lossless review samples](delivery/D0/samples/d0_review_100.tar.xz)
+- [Task state](delivery/TASK_STATE.json) and [experiment ledger](experiments/ledger.md)
+
+Only D0 is in scope. A successful D0 delivery must stop and wait for the next
+user instruction. D1 geometry/decoding, cooperative algorithms, and training have
+not been started. Integrity checks and a sampled review package do not establish
+full-session replay or multi-agent safety.
+
+```bash
+python -m experiments.baseline_probe --help
+python -m pytest -q
+python -m experiments.artifacts verify --stage-dir delivery/D0
+python -m experiments.baseline_review verify --archive delivery/D0/samples/d0_review_100.tar.xz
+```
+
 **Paper: [YOPOv2-Tracker: An End-to-End Agile Tracking and Navigation Framework](https://ieeexplore.ieee.org/abstract/document/11646866)**
 
 Video of this paper: [![YouTube](https://img.shields.io/badge/YouTube-Video-FF0000.svg?logo=youtube&logoColor=white)](https://youtu.be/m7u1MYIuIn4)

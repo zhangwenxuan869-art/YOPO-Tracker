@@ -1,0 +1,43 @@
+1797156041.141210 [93] default_se: selected interface "lo" is not multicast-capable: disabling multicast
+[INFO] [1797156041.174558432] [UnityEndpoint]: Starting server on 127.0.0.1:10000
+[INFO] [1797156295.914441824] [UnityEndpoint]: Connection from 127.0.0.1
+[INFO] [1797156295.942850742] [UnityEndpoint]: RegisterSubscriber(characters/set_speed, <class 'std_msgs.msg._float32.Float32'>) OK
+[INFO] [1797156296.040360900] [UnityEndpoint]: RegisterSubscriber(/tf, <class 'tf2_msgs.msg._tf_message.TFMessage'>) OK
+[INFO] [1797156296.043633802] [UnityEndpoint]: RegisterSubscriber(character_0/nav_goal, <class 'geometry_msgs.msg._vector3.Vector3'>) OK
+[INFO] [1797156296.048543575] [UnityEndpoint]: RegisterSubscriber(character_0/set_pose, <class 'geometry_msgs.msg._pose.Pose'>) OK
+[INFO] [1797156296.060435798] [UnityEndpoint]: RegisterSubscriber(drone_0/odom, <class 'nav_msgs.msg._odometry.Odometry'>) OK
+[INFO] [1797156296.064050364] [UnityEndpoint]: RegisterPublisher(/respawn, <class 'std_msgs.msg._bool.Bool'>) OK
+[INFO] [1797156296.070712034] [UnityEndpoint]: RegisterPublisher(character_0/odom, <class 'nav_msgs.msg._odometry.Odometry'>) OK
+[INFO] [1797156296.114830910] [UnityEndpoint]: RegisterPublisher(drone_0/depth, <class 'sensor_msgs.msg._image.Image'>) OK
+[INFO] [1797156296.118284142] [UnityEndpoint]: RegisterPublisher(drone_0/rgb, <class 'sensor_msgs.msg._image.Image'>) OK
+[INFO] [1797156296.121716282] [UnityEndpoint]: RegisterPublisher(drone_0/camera_info, <class 'sensor_msgs.msg._camera_info.CameraInfo'>) OK
+[WARN] [1797156296.135444284] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1797156296.157604573] [UnityEndpoint]: RegisterPublisher(/respawn, <class 'std_msgs.msg._bool.Bool'>) OK
+[WARN] [1797156296.157986604] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1797156296.174002187] [UnityEndpoint]: RegisterPublisher(character_0/odom, <class 'nav_msgs.msg._odometry.Odometry'>) OK
+[WARN] [1797156296.174282670] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1797156296.337525345] [UnityEndpoint]: RegisterPublisher(drone_0/depth, <class 'sensor_msgs.msg._image.Image'>) OK
+[WARN] [1797156296.337880557] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1797156296.356773741] [UnityEndpoint]: RegisterPublisher(drone_0/rgb, <class 'sensor_msgs.msg._image.Image'>) OK
+[WARN] [1797156296.357126160] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1797156296.374849921] [UnityEndpoint]: RegisterPublisher(drone_0/camera_info, <class 'sensor_msgs.msg._camera_info.CameraInfo'>) OK
+[INFO] [1797156296.384193008] [UnityEndpoint]: RegisterPublisher(/lidar/points, <class 'sensor_msgs.msg._point_cloud2.PointCloud2'>) OK
+Traceback (most recent call last):
+  File "/home/wenxuan/YOPO-tracker/.d0-runtime/bridge/install/ros_tcp_endpoint/lib/ros_tcp_endpoint/default_server_endpoint", line 33, in <module>
+    sys.exit(load_entry_point('ros-tcp-endpoint', 'console_scripts', 'default_server_endpoint')())
+  File "/home/wenxuan/YOPO-tracker/.d0-runtime/bridge/build/ros_tcp_endpoint/ros_tcp_endpoint/default_server_endpoint.py", line 14, in main
+    tcp_server.setup_executor()
+  File "/home/wenxuan/YOPO-tracker/.d0-runtime/bridge/build/ros_tcp_endpoint/ros_tcp_endpoint/server.py", line 167, in setup_executor
+    executor.spin()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 323, in spin
+    self.spin_once()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 863, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 844, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 677, in _wait_for_ready_callbacks
+    wait_set.wait(timeout_nsec)
+KeyboardInterrupt
+[ros2run]: Interrupt

@@ -1,0 +1,9 @@
+# Keep exact evidence bytes across platform line-ending settings.
+delivery/** -text
+# Generated raw logs/tables keep their original whitespace; review content and hashes.
+delivery/**/logs/** -diff
+delivery/**/configs/*.txt -diff
+delivery/**/metrics/*.csv -diff
+*.tar.xz binary
+*.mp4 binary
+*.png binary

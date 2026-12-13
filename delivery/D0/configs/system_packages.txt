@@ -1,0 +1,7 @@
+cmake	3.22.1-1ubuntu1.22.04.2
+g++	4:11.2.0-1ubuntu1
+libeigen3-dev	3.4.0-2ubuntu2
+python3-colcon-common-extensions	0.3.0-100
+ros-humble-rclcpp	16.0.19-1jammy.20260325.211007
+ros-humble-rclpy	3.3.21-1jammy.20260310.163951
+ros-humble-tf2-ros	0.25.20-2jammy.20260325.223305

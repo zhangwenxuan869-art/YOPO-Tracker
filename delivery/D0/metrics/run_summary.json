@@ -1,0 +1,79 @@
+{
+  "official_take01": {
+    "status": "RECORDING_VALID",
+    "policy_frames": 900,
+    "resets": 1,
+    "commands": 847,
+    "errors": [],
+    "closed_loop_acceptance": "requires scenario evidence and recorder A/B",
+    "accepted_frames": 420,
+    "frame_payload_bytes": 1480139994,
+    "bounded_no_hit_runs": [
+      {
+        "first_frame": 485,
+        "last_frame": 499,
+        "duration_wall_s": 0.610415709
+      }
+    ],
+    "observed_callback_p50_ms": 13.926490999999999,
+    "observed_callback_p95_ms": 15.869230349999999,
+    "horizontal_error_samples": 382,
+    "horizontal_error_median_m": 0.19947692854529234,
+    "horizontal_error_p95_m": 7.890511809820007,
+    "truth_matching": "accepted detections only, nearest capture timestamp <=50ms; exclude +/-100ms of reset; XY only",
+    "interpretation": "no-hit is not automatically physical occlusion; observer included in callback times"
+  },
+  "official_respawn": {
+    "status": "RECORDING_VALID",
+    "policy_frames": 900,
+    "resets": 1,
+    "commands": 1669,
+    "errors": [],
+    "closed_loop_acceptance": "requires scenario evidence and recorder A/B",
+    "accepted_frames": 891,
+    "frame_payload_bytes": 1480143721,
+    "bounded_no_hit_runs": [
+      {
+        "first_frame": 809,
+        "last_frame": 813,
+        "duration_wall_s": 0.28066535
+      }
+    ],
+    "observed_callback_p50_ms": 13.777693500000002,
+    "observed_callback_p95_ms": 15.6983079,
+    "horizontal_error_samples": 718,
+    "horizontal_error_median_m": 0.24898633103213028,
+    "horizontal_error_p95_m": 0.3425959863642335,
+    "truth_matching": "accepted detections only, nearest capture timestamp <=50ms; exclude +/-100ms of reset; XY only",
+    "interpretation": "no-hit is not automatically physical occlusion; observer included in callback times"
+  },
+  "official_sweep": {
+    "status": "RECORDING_VALID",
+    "policy_frames": 1499,
+    "resets": 1,
+    "commands": 2823,
+    "errors": [],
+    "closed_loop_acceptance": "requires scenario evidence and recorder A/B",
+    "accepted_frames": 1328,
+    "frame_payload_bytes": 2465257488,
+    "bounded_no_hit_runs": [
+      {
+        "first_frame": 203,
+        "last_frame": 226,
+        "duration_wall_s": 0.930827102
+      },
+      {
+        "first_frame": 376,
+        "last_frame": 377,
+        "duration_wall_s": 0.09004203
+      }
+    ],
+    "observed_callback_p50_ms": 13.679043,
+    "observed_callback_p95_ms": 15.2885212,
+    "horizontal_error_samples": 594,
+    "horizontal_error_median_m": 0.22114564908266415,
+    "horizontal_error_p95_m": 0.43366797402526674,
+    "truth_matching": "accepted detections only, nearest capture timestamp <=50ms; exclude +/-100ms of reset; XY only",
+    "interpretation": "no-hit is not automatically physical occlusion; observer included in callback times"
+  }
+}

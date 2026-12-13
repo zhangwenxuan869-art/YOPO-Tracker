@@ -1,0 +1,11 @@
+{
+  "status": "BLOCKED_TEST",
+  "policy_frames": 1558,
+  "resets": 1,
+  "commands": 1589,
+  "errors": [
+    "frame_error",
+    "unfinished frame"
+  ],
+  "closed_loop_acceptance": "requires scenario evidence and recorder A/B"
+}
