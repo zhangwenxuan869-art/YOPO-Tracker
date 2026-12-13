@@ -1,31 +1,29 @@
 
 # You Only Plan Once
 
-## Cooperative research: D0 baseline
+## Cooperative research: D0 supplement and D1
 
-The research branch `feature/multi-uav-cooperative-tracking` adds isolated baseline
-inspection, observation, fixed-input recorder A/B, and auditable evidence tools.
-The original network, weights, estimator, controller, ROS entrypoint, and scene
-files are unchanged. The official baseline is pinned to
-`d313f8610195dc986caceff7a3616f63d7e6f31f` in a separate checkout.
+The research branch preserves the original network, weights, controller and D0
+records. Independent D0 re-audit and D1 scene/dynamics/camera/synchronization/
+stateless decoding are delivered together. **Stop at D1; D2 has not started.**
 
-- [D0 report](delivery/D0/reports/stage_report.md)
-- [Validation and limitations](delivery/D0/reports/test_report.md)
-- [Reproduction instructions](delivery/D0/reproducibility/run_instructions.md)
-- [Historical project inventory](delivery/D0/reports/history_inventory.md)
-- [100 lossless review samples](delivery/D0/samples/d0_review_100.tar.xz)
+- [D0 supplement and D1 report](delivery/D1/reports/stage_report.md)
+- [Independent D0 findings and corrections](delivery/D1/reports/d0_reaudit_report.md)
+- [Range-dependent localization errors](delivery/D1/reports/distance_report.md)
+- [Tests](delivery/D1/reports/test_report.md) and [reproduction](delivery/D1/reproducibility/run_instructions.md)
+- [100 reselected samples, continuous windows, complete callback/range packages](delivery/D1/samples/README.md)
+- [Original immutable D0 report](delivery/D0/reports/stage_report.md) (limitations corrected by the supplement)
 - [Task state](delivery/TASK_STATE.json) and [experiment ledger](experiments/ledger.md)
 
-Only D0 is in scope. A successful D0 delivery must stop and wait for the next
-user instruction. D1 geometry/decoding, cooperative algorithms, and training have
-not been started. Integrity checks and a sampled review package do not establish
-full-session replay or multi-agent safety.
+52 tests pass. The pure adapter exactly reproduces all 49,485 original grid outputs.
+The new complete callback package reproduces 549 actually published command bytes.
+These checks do not establish three-agent performance or safety. The explicit Unity
+frame-clock variant is separate from the immutable official E0 player.
 
 ```bash
-python -m experiments.baseline_probe --help
 python -m pytest -q
 python -m experiments.artifacts verify --stage-dir delivery/D0
-python -m experiments.baseline_review verify --archive delivery/D0/samples/d0_review_100.tar.xz
+python -m experiments.artifacts verify --stage-dir delivery/D1
 ```
 
 **Paper: [YOPOv2-Tracker: An End-to-End Agile Tracking and Navigation Framework](https://ieeexplore.ieee.org/abstract/document/11646866)**

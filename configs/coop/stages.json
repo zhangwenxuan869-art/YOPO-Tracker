@@ -1,14 +1,37 @@
 {
-  "active_stage": "D0",
+  "active_stage": "D1",
   "single_stage_only": true,
   "base_sha": "d313f8610195dc986caceff7a3616f63d7e6f31f",
   "project_branch": "feature/multi-uav-cooperative-tracking",
   "origin": "https://github.com/zhangwenxuan869-art/YOPO-Tracker.git",
   "upstream": "https://github.com/TJU-Aerial-Robotics/YOPO-Tracker.git",
   "minimum_recorded_policy_frames": 100,
-  "required_scenarios": ["stationary", "straight", "turn", "short_occlusion", "respawn"],
-  "required_evidence": ["standard_release_sha256", "five_outputs", "nms_receipts", "published_commands", "reset", "recorder_ab", "visual_check"],
-  "push_requires_all_d0_acceptance": true,
+  "required_scenarios": [
+    "stationary",
+    "straight",
+    "turn",
+    "short_occlusion",
+    "respawn"
+  ],
+  "required_evidence": [
+    "independent_full_D0_audit",
+    "clean_start",
+    "full_callback_replay",
+    "truth_coverage",
+    "range_errors",
+    "seeded_scenes",
+    "jerk_integration",
+    "Bullet_camera_calibration",
+    "sync_fault_injection",
+    "all_grid_decode"
+  ],
   "stop_after_verified_delivery": true,
-  "next_stage_requires_user_resume": true
+  "next_stage_requires_user_resume": true,
+  "completed_scope": [
+    "D0 supplementary re-audit",
+    "D1"
+  ],
+  "next_stage": "D2",
+  "next_stage_started": false,
+  "push_requires_all_d1_acceptance": true
 }

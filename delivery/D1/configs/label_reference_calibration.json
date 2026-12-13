@@ -1,0 +1,37 @@
+{
+  "basis": "serialized release components plus matching BuildCsvRow IL and unchanged training loader",
+  "semantics": "character Transform.position + world up * targetLabelHeight; ROS world up is +Z",
+  "fitted_from_errors": false,
+  "components": [
+    {
+      "asset": "level0",
+      "path_id": 791,
+      "class": "DroneDataCollector",
+      "serialized_target_label_height_m": 1.2000000476837158,
+      "field_byte_offset": 268,
+      "drone_id": 0,
+      "target_id": 0,
+      "component_sha256": "41ed03de6f10798104d5f9283d9858a4e4594e287be17fadc13a491e32732431"
+    },
+    {
+      "asset": "level0",
+      "path_id": 793,
+      "class": "DroneOnlineDataCollector",
+      "serialized_target_label_height_m": 1.2000000476837158,
+      "field_byte_offset": 128,
+      "drone_id": 0,
+      "target_id": 0,
+      "component_sha256": "7c3d7bd95fe542ee8ad0a3c84d02470b9094b56bb028447047de1b0d5d582f05"
+    }
+  ],
+  "cameras": [
+    {
+      "asset": "level0",
+      "path_id": 401,
+      "game_object_name": "Main Camera",
+      "fov": 60.000003814697266,
+      "near": 0.10000000149011612,
+      "far": 5000.0
+    }
+  ]
+}

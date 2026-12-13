@@ -1,0 +1,23 @@
+[
+  {
+    "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime/distance_packages_v2/distance_02_05.tar.xz",
+    "members": 14,
+    "uncompressed_bytes": 70434314,
+    "sha256": "f5be06dc4f79b34de94ac3263f918ab9e7e049b18f5d53f73c05ca260166f232",
+    "status": "PASS"
+  },
+  {
+    "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime/distance_packages_v2/distance_10_15.tar.xz",
+    "members": 14,
+    "uncompressed_bytes": 69820067,
+    "sha256": "1bc7eb82534ca6da9f728e3aee06e18eda047f24b0ef3e038fff74e46c23bfc1",
+    "status": "PASS"
+  },
+  {
+    "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime/distance_packages_v2/distance_20_25_clock.tar.xz",
+    "members": 20,
+    "uncompressed_bytes": 105112227,
+    "sha256": "209e2d5edf8a097c45124ce00bf55555907149b7929b1ac91ebe3b94506c5b26",
+    "status": "PASS"
+  }
+]

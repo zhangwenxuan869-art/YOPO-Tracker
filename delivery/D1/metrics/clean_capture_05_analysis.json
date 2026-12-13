@@ -1,0 +1,297 @@
+{
+  "status": "PASS",
+  "truth_coverage": {
+    "/character_0/odom": {
+      "n_frames": 360,
+      "matched": 360,
+      "fraction": 1.0,
+      "first_before_frame": true,
+      "last_after_frame": true,
+      "bracket_span_ms": {
+        "n": 360,
+        "min": 0.0,
+        "median": 100.135684,
+        "p95": 117.219925,
+        "max": 122.393608
+      }
+    },
+    "/drone_0/odom": {
+      "n_frames": 360,
+      "matched": 360,
+      "fraction": 1.0,
+      "first_before_frame": true,
+      "last_after_frame": true,
+      "bracket_span_ms": {
+        "n": 360,
+        "min": 19.741685,
+        "median": 20.0007265,
+        "p95": 20.0202609,
+        "max": 20.174212
+      }
+    }
+  },
+  "strict_pairs": 533,
+  "strict_stats": {
+    "received_odom": 1241,
+    "pose_queue_overflow": 985,
+    "received_depth": 539,
+    "received_rgb": 533,
+    "paired": 533,
+    "exact_pairs": 533,
+    "flushed_images": 0,
+    "flushed_poses": 128,
+    "resets": 1,
+    "wrong_epoch": 14,
+    "reset_guard": 22,
+    "unpaired_depth": 6
+  },
+  "wrong_pair": 0,
+  "cross_epoch_consumption": 0,
+  "same_exposure_consumed_twice": 0,
+  "strict_skew_ms": {
+    "n": 533,
+    "min": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0
+  },
+  "strict_pose_span_ms": {
+    "n": 533,
+    "min": 19.741685,
+    "median": 20.000586,
+    "p95": 20.0206032,
+    "max": 20.174212
+  },
+  "strict_wait_from_header_ms": {
+    "n": 533,
+    "min": 288.82713,
+    "median": 295.007816,
+    "p95": 298.379516,
+    "max": 604.662453
+  },
+  "unpaired_at_end_before_explicit_drain": 0,
+  "rejections": [
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501162849426
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501452885659
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501162849426
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501472893090
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501202818632
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501492896052
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501202818632
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501512880854
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501243298053
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501532881650
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501243298053
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501552889012
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501281782865
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501572896373
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501281782865
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501592883480
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501320074796
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501612886442
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501320074796
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501632881860
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501359153032
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501359153032
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501399003267
+    },
+    {
+      "reason": "wrong_epoch",
+      "epoch": 1,
+      "capture_ns": 1797170501399003267
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501439200401
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501439200401
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501478129386
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501478129386
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501516460657
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501516460657
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501555404901
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501555404901
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501594456672
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501594456672
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501633721351
+    },
+    {
+      "reason": "reset_guard",
+      "epoch": 1,
+      "capture_ns": 1797170501633721351
+    },
+    {
+      "reason": "unpaired_depth",
+      "epoch": 1,
+      "capture_ns": 1797170505905139446
+    },
+    {
+      "reason": "unpaired_depth",
+      "epoch": 1,
+      "capture_ns": 1797170505944106578
+    },
+    {
+      "reason": "unpaired_depth",
+      "epoch": 1,
+      "capture_ns": 1797170512386576890
+    },
+    {
+      "reason": "unpaired_depth",
+      "epoch": 1,
+      "capture_ns": 1797170512419913768
+    },
+    {
+      "reason": "unpaired_depth",
+      "epoch": 1,
+      "capture_ns": 1797170512487004518
+    },
+    {
+      "reason": "unpaired_depth",
+      "epoch": 1,
+      "capture_ns": 1797170512520342350
+    }
+  ],
+  "forward_recomputed": 120,
+  "forward_max_abs": {
+    "endstate": 0.0,
+    "target": 0.0,
+    "cost": 0.0,
+    "score": 0.0,
+    "time": 0.0
+  },
+  "dds_received_valid": 0,
+  "dds_received_total": 1385,
+  "clock_limit": "header time verified as source-reported; external hardware exposure not asserted",
+  "position_source": "robot Odometry only; independent target truth excluded"
+}

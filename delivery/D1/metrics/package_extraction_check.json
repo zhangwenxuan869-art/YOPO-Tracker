@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "archives": [
+    {
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime/d1_packages/complete_callback_replay.tar.xz",
+      "members": 7,
+      "uncompressed_bytes": 226932983,
+      "sha256": "df0a8ff0b64a73c84fd59a2ccb61ac3ab27fd4696848ebf8f7fffb6a4b8a9c9f",
+      "status": "PASS"
+    },
+    {
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime/d1_packages/official_respawn_review_continuous.tar.xz",
+      "members": 95,
+      "uncompressed_bytes": 94793603,
+      "sha256": "b2fc8797c68edaa930309050135fd5558d638f18ca00820d315bd098f025fb21",
+      "status": "PASS"
+    },
+    {
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime/d1_packages/official_sweep_review_continuous.tar.xz",
+      "members": 219,
+      "uncompressed_bytes": 178005144,
+      "sha256": "2d43b0158d6ef5609c22dd6a6d1bb242faf3b27094855b2e78f8fc4a7ef6e846",
+      "status": "PASS"
+    },
+    {
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime/d1_packages/official_take01_review_continuous.tar.xz",
+      "members": 217,
+      "uncompressed_bytes": 176085902,
+      "sha256": "fe7673d49ef63d9ee94ecd8a3d923a0a1310c0cd6043e2dfd81824a64428ac1f",
+      "status": "PASS"
+    }
+  ],
+  "exact_original_samples": 100,
+  "continuous_tensors_reconstructed_exact": 418,
+  "continuous_no_policy_frames": 1,
+  "extracted_truth_coverage": {
+    "/character_0/odom": {
+      "n_frames": 300,
+      "matched": 300,
+      "fraction": 1.0,
+      "first_before_frame": true,
+      "last_after_frame": true,
+      "bracket_span_ms": {
+        "n": 300,
+        "min": 0.0,
+        "median": 97.851038,
+        "p95": 116.52151305,
+        "max": 119.732857
+      }
+    },
+    "/drone_0/odom": {
+      "n_frames": 300,
+      "matched": 300,
+      "fraction": 1.0,
+      "first_before_frame": true,
+      "last_after_frame": true,
+      "bracket_span_ms": {
+        "n": 300,
+        "min": 19.95512,
+        "median": 20.001495,
+        "p95": 20.0248955,
+        "max": 20.183012
+      }
+    }
+  }
+}

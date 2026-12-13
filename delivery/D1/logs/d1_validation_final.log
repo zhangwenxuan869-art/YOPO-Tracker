@@ -1,0 +1,27 @@
+pybullet build time: Jan 29 2025 23:16:28
+{
+  "stage": "D1",
+  "status": "PASS",
+  "camera_probes": 12,
+  "legacy_all_grid": {
+    "frames": 3299,
+    "grids": 49485,
+    "max_abs": {
+      "endstate": 0.0,
+      "target": 0.0,
+      "duration": 0.0
+    },
+    "decode_ms": {
+      "n": 3299,
+      "min": 0.249054,
+      "median": 0.271822,
+      "p95": 0.33782989999999996,
+      "max": 0.540851
+    },
+    "mode": "legacy recorded pose; sensor alignment not asserted for old E0",
+    "EKF_called": false,
+    "truth_input": false
+  },
+  "D2_started": false,
+  "conditional_L1b_not_required": true
+}

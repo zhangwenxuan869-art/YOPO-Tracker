@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "published_camera_info": [
+    {
+      "width": 480,
+      "height": 270,
+      "frame_id": "camera_frame",
+      "K": [
+        [
+          233.82686121203207,
+          0.0,
+          240.0
+        ],
+        [
+          0.0,
+          233.82686121203207,
+          135.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "D": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distortion_model": "plumb_bob",
+      "scaled_K_320x192": [
+        [
+          155.8845741413547,
+          0.0,
+          160.0
+        ],
+        [
+          0.0,
+          166.2768790841117,
+          96.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "raw_cdr_sha256": "3a0d64241e0d7e41675b67164f17f1cb192d169ab2c377e0ba2c11f7e75bc255"
+    }
+  ],
+  "published_static_tf": [
+    {
+      "parent": "odom",
+      "child": "camera_frame",
+      "translation": [
+        0.0,
+        0.0,
+        0.1
+      ],
+      "rotation_xyzw": [
+        -0.49999999999662686,
+        0.5000018366025516,
+        -0.49999999999662686,
+        0.4999981633974483
+      ],
+      "raw_cdr_sha256": "c7215d73572f3f34f0b61c0aeb450cb639a5884177cad9e949507c0974731c16"
+    }
+  ],
+  "actual_raw_images": [
+    {
+      "encoding": "16UC1",
+      "shape": [
+        270,
+        480
+      ],
+      "dtype": "uint16"
+    },
+    {
+      "encoding": "rgb8",
+      "shape": [
+        270,
+        480,
+        3
+      ],
+      "dtype": "uint8"
+    }
+  ],
+  "depth_units": "16UC1 millimeters converted once to meters by frozen preprocessing",
+  "limit": "published calibration verified, not an independent physical camera/exposure metrology",
+  "network_geometry": "original K=160 cx160 cy96 and zero translation retained as separate equivalent model",
+  "pixel_convention": "published K cx240 cy135; Bullet index-center convention cx239.5 cy134.5"
+}

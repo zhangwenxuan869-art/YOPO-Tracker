@@ -34,3 +34,28 @@ external disk. No optimizer update, cooperative algorithm or D1 experiment ran.
 
 Push is allowed only after the D0 materials/acceptance checks. After verified
 push, stop and wait for explicit user resume.
+
+## D0 supplementary re-audit and D1
+
+Parent f601f2d4e920e66b6dba0234dd32f481e3d05107; baseline d313f861.
+Original D0 entry/files above are retained as historical evidence. Its clock A/B
+hook targeted Torch decorator globals and did not freeze the underlying wall
+clock; the supplement corrects that limitation using inspect.unwrap and full
+clock-call recording. 601 abnormal starts, 593 RGB-D skews and two reset mixtures
+are independently confirmed from all 3300 callbacks. Historical missing truth
+and callback ordering are not fabricated.
+
+Three new clean sessions replay 798/648/549 actual command bytes continuously.
+The explicit Unity per-frame clock variant is separately hashed; the rejected
+per-call clock experiment and failed capture prototypes remain local. Main new
+episode: 300/300 GT coverage, 531 exact strict pairs, 120 real CUDA forwards zero
+error, max readiness age389.442ms retained. 100 reselected original frames, seven
+continuous windows, full callback trace and all six ranges plus clock contrast
+are packaged. Range analysis is one correlated run/view per range, no universal
+operating limit or accuracy improvement claim.
+
+D1: seeds4101/4102/4103, 100Hz physics/50Hz held control/20Hz camera; 12 real Bullet
+planes, six marker probes plus slanted-wall test. M08 all3299 frames/49485 grids
+exact, P95~0.338ms. 52 pytest passes, no skipped hardware gates. Original YOPO,
+weights, CPP/ROS bridge and delivery/D0 unchanged. No optimizer, D2 or three-agent
+closed loop. Stop after verified feature-branch delivery and wait for review.

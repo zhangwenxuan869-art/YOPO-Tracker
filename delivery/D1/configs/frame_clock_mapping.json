@@ -1,0 +1,8 @@
+{
+  "variant": "one_utc_mapping_per_unity_frame",
+  "baseline_sdk_sha256": "c2e494f459fa40efc0946e8fca1b3aad0c3c54ef483f827891bb66e9f25106a5",
+  "variant_sdk_sha256": "3c44c23d2655acbaaf3bcf72610ad826c09a924b8f1fbb8c9579907f81af19d3",
+  "source_sha256": "fb5cc93cc476c2f20406dcb95bd8ef7963bd10a4f73a77a63691b42444774649",
+  "algorithm": "original UtcNow-Time.timeAsDouble offset; refresh only when Time.frameCount changes or Unpin is requested",
+  "neural_network_weights_physics_geometry_unchanged": true
+}

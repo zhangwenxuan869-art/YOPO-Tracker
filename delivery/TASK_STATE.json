@@ -1,66 +1,63 @@
 {
-  "schema": 1,
-  "active_stage": "D0",
-  "status": "READY_TO_PUSH",
-  "requires_user_resume": true,
-  "parent_sha": "d313f8610195dc986caceff7a3616f63d7e6f31f",
-  "upstream_base_sha": "d313f8610195dc986caceff7a3616f63d7e6f31f",
   "repository_url": "https://github.com/zhangwenxuan869-art/YOPO-Tracker.git",
   "branch": "feature/multi-uav-cooperative-tracking",
-  "single_stage_only": true,
-  "allow_force_push": false,
-  "auto_merge": false,
-  "next_stage": "D1",
-  "next_stage_started": false,
-  "tests": {
-    "unit_and_regression_passed": 23,
-    "failed": 0,
-    "skipped": 0,
-    "official_callbacks": 3300,
-    "official_policy_frames": 3299,
-    "official_sessions_validated": 3,
-    "ab_callbacks": 300,
-    "ab_policy_frames": 299,
-    "ab_commands_equal": 370,
-    "ab_errors": []
-  },
+  "upstream_base_sha": "d313f8610195dc986caceff7a3616f63d7e6f31f",
   "asset_sha256": "b39ffdaabdc0f9c94bc245b73254bf34229882cbffccca7c3febbab83db8eec1",
   "weight_sha256": "a625490468cb8734867e51d2af2be68a8182bcbbbb1e0401b1d2a32e6ccd5f7f",
-  "config_hashes": {
-    "configs/coop/stages.json": "26f46c0376fe09b267426e7fa019cd86d8d43d2932655845a86685db8402d78a",
-    "YOPO/config/traj_opt.yaml": "3b16287efc7ee5347654bb65e8dac755a06c6d4a6d18956dd83b5b83bbf25026"
-  },
   "source_event_hashes": {
     "official_take01": "3df82f4d92c1bffe939b3c9c36b1699817a43f1c350c19c2395dce6483abfee0",
     "official_respawn": "271565920886dc95f7feba79cc5503f808a573ce8527d4f1ea65ab545d5d10ea",
     "official_sweep": "9674959ea9d11b3884e2393dcf4db73c4fb25970d37c948ca89ec991e75b47e1"
   },
-  "experiment_tool_hashes": {
-    "experiments/__init__.py": "6973eabfbefe9444f0454b7b48158d3d1d84fd2fb48cf6a2209dfeb3ac793693",
-    "experiments/artifacts.py": "65cf3fa5dc7f61042c734e5715814c60ad2af10c749aadddbde5cb8641b4f299",
-    "experiments/baseline_ab.py": "31f4ba4e20e6110fb5b7124c8dfc76c77bb3bb87d6b1818a5d354c90d6504cd9",
-    "experiments/baseline_probe.py": "bd8349541cdf249d4e7f82f1b292fc3a01bf8575b030798031d0a26d2ed9f0b1",
-    "experiments/baseline_report.py": "d272b881b4f62fac1234096664d72fbe92aa917efd47fc5aba68e879602e4186",
-    "experiments/baseline_review.py": "beebe022791e602663e19cbee99f2524731285db6f502982b01c10d600597808",
-    "experiments/baseline_scenarios.py": "52c044985904c8919652e3ce6dd76a026f8b0d960c3a59dfe05990e770bd396e"
+  "schema": 2,
+  "active_stage": "D1",
+  "status": "READY_TO_PUSH",
+  "parent_sha": "f601f2d4e920e66b6dba0234dd32f481e3d05107",
+  "completed_scope": [
+    "D0 supplementary re-audit",
+    "D1"
+  ],
+  "requires_user_resume": true,
+  "single_stage_only": true,
+  "allow_force_push": false,
+  "auto_merge": false,
+  "next_stage": "D2",
+  "next_stage_started": false,
+  "tests": {
+    "pytest_passed": 52,
+    "failed": 0,
+    "skipped": 0,
+    "old_callbacks": 3300,
+    "old_policy_frames": 3299,
+    "grid_outputs_equal": 49485,
+    "new_primary_callbacks": 1436,
+    "new_primary_policy_frames": 300,
+    "actual_commands_equal_bytes": 549,
+    "strict_exact_pairs": 531,
+    "truth_coverage": 1.0,
+    "real_cuda_forwards_equal": 120
   },
-  "review_archive": {
-    "path": "delivery/D0/samples/d0_review_100.tar.xz",
-    "bytes": 40714388,
-    "sha256": "60bec3c76b11d2509d77c2dccb9fda2b2e61ba46a90747909ede9ae526ac91cb",
-    "samples": 100,
-    "full_session_replay": false
+  "config_hashes": {
+    "configs/coop/stages.json": "d39b36e3d0450a1c029b22bed1389b8c1f206c3e97bf30341c342a91583b2338"
+  },
+  "explicit_runtime_variant": {
+    "variant": "one_utc_mapping_per_unity_frame",
+    "baseline_sdk_sha256": "c2e494f459fa40efc0946e8fca1b3aad0c3c54ef483f827891bb66e9f25106a5",
+    "variant_sdk_sha256": "3c44c23d2655acbaaf3bcf72610ad826c09a924b8f1fbb8c9579907f81af19d3",
+    "source_sha256": "fb5cc93cc476c2f20406dcb95bd8ef7963bd10a4f73a77a63691b42444774649",
+    "algorithm": "original UtcNow-Time.timeAsDouble offset; refresh only when Time.frameCount changes or Unpin is requested",
+    "neural_network_weights_physics_geometry_unchanged": true
   },
   "post_push_requirements": [
-    "verify remote SHA equals local",
-    "download and verify review archive from exact commit",
-    "verify report and video availability",
-    "issue receipt and stop"
+    "remote SHA equals local",
+    "download all D1 artifacts from exact commit and verify SHA256",
+    "write external receipt and stop"
   ],
   "limitations": [
-    "D0 only; no D1 or training",
-    "sparse review archive; full stateful originals are external",
-    "XY error conditioned on accepted time-matched detections; no 3D calibration",
-    "recording perturbs timing; no multi-agent throughput or safety conclusion"
+    "historical missing callback order and truth cannot be fabricated",
+    "one run/view per range; correlated frames and unlabelled visibility",
+    "frozen baseline has long-range localization bias",
+    "source software clock is not independently measured hardware exposure",
+    "max strict readiness389.442ms retained; D2 throughput and three-agent safety not tested"
   ]
 }

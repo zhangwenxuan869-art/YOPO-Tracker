@@ -1,0 +1,35 @@
+{
+  "status": "CAPTURE_COMPLETE",
+  "policy_exit": 0,
+  "accepted_start": {
+    "status": "VALID_START",
+    "wall_ns": 1797175836094390464,
+    "stable_seconds": 1.0002512189967092,
+    "drone": [
+      45.0,
+      -50.0,
+      2.012028410423209
+    ],
+    "velocity": [
+      0.0,
+      0.0,
+      -0.0022336816877347497
+    ],
+    "target_xy": [
+      49.99884033203125,
+      -50.00006103515625
+    ],
+    "expected_drone": [
+      45.0,
+      -50.0,
+      2.0
+    ],
+    "expected_target": [
+      50,
+      -50
+    ],
+    "position_error_m": 0.012028410423209124,
+    "target_error_m": 0.0011612730462915311
+  },
+  "full_truth_coverage_requires_timestamp_audit": true
+}

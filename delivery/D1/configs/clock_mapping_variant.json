@@ -1,0 +1,12 @@
+{
+  "variant": "sender_utc_mapping_recalculated",
+  "changes_only": "RosTime.get_offset bypasses cached-offset branch; acquisition data, scene geometry, model and physics untouched",
+  "original_sha256": "c2e494f459fa40efc0946e8fca1b3aad0c3c54ef483f827891bb66e9f25106a5",
+  "variant_sha256": "a15235061f6ee88065096b229df8ad5c3b4e0f5d8ec866c54dec24918bfe766b",
+  "file_offset": 1708,
+  "original_hex": "7e180000042c",
+  "variant_hex": "00000000002b",
+  "strong_name_signed": false,
+  "original_frozen_copy": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime/unity_autoconnect",
+  "independent_verification_required": true
+}

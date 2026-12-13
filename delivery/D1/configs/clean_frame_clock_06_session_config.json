@@ -1,0 +1,46 @@
+{
+  "protocol": "fresh controller+dynamics; target and pose stable before policy; independent evaluation before/after",
+  "world_id": "clean_frame_clock_06",
+  "baseline": {
+    "base_sha": "d313f8610195dc986caceff7a3616f63d7e6f31f",
+    "weight_blob": "f6f4da7cea3958c77f35e10e86fe2cdcc494a42e",
+    "weight_sha256": "a625490468cb8734867e51d2af2be68a8182bcbbbb1e0401b1d2a32e6ccd5f7f",
+    "weight_bytes": 45285249
+  },
+  "argv": {
+    "repo": "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+    "runtime": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime",
+    "out": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime/clean_frame_clock_06",
+    "max_frames": 300,
+    "tracker_x": 45.0,
+    "motion": true,
+    "distance_shadow": false,
+    "unity_player": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime/unity_clock_frame/Tracker.x86_64"
+  },
+  "source_sha256": "9b38f31899c1c99a65b474934f9ac071a40516affe5d00a61bbc7d711c988936",
+  "connection_overlay": {
+    "kind": "runtime_connection_configuration_only",
+    "field": "ROSConnection.ConnectOnStart",
+    "byte_offset": 3621172,
+    "before": 0,
+    "after": 1,
+    "port": 10000,
+    "original_sha256": "ba472ad1475082249b069663acf6bd7939fec8ad03de0847c4565a4f08619a67",
+    "overlay_sha256": "4db8cc814a83815845b5260d118d242d599e99b3ae361a28690019af66d4416d",
+    "original_assets_modified": false,
+    "all_other_files_identical": true
+  },
+  "start_limits": {
+    "position_error_m": 0.35,
+    "speed_mps": 0.25,
+    "stable_seconds": 1,
+    "topic_arrival_age_ms": 250
+  },
+  "original_controller_changed": false,
+  "original_policy_changed": false,
+  "runtime_binary_provenance": {
+    "Tracker_Data/Managed/UnitySensorsROSRuntime.dll": "3c44c23d2655acbaaf3bcf72610ad826c09a924b8f1fbb8c9579907f81af19d3",
+    "Tracker_Data/Managed/Assembly-CSharp.dll": "d473efcfb961f89ace31f64442444fb52af17631d1fb07c6d1862064a449daf6",
+    "Tracker_Data/resources.assets": "4db8cc814a83815845b5260d118d242d599e99b3ae361a28690019af66d4416d"
+  }
+}

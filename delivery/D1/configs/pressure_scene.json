@@ -1,0 +1,11 @@
+{
+  "valid": false,
+  "seed": 4101,
+  "pressure": true,
+  "rejected_attempts": [
+    {
+      "attempt": 0,
+      "reason": "initial_collision"
+    }
+  ]
+}

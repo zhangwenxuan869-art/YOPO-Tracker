@@ -1,0 +1,534 @@
+{
+  "reference_height_m": 1.2000000476837158,
+  "reference_source": "actual serialized offline/online release components, not fitted residual",
+  "groups": {
+    "distance_02m": {
+      "frames": 45,
+      "truth_covered": 45,
+      "raw_accepted": 45,
+      "legacy_accepted": 41,
+      "actual_distance_m": {
+        "n": 45,
+        "min": 1.998268128373536,
+        "median": 1.9984285100464736,
+        "p95": 1.9985720878482487,
+        "max": 1.9985891141750225
+      },
+      "xy_error_m": {
+        "n": 45,
+        "min": 0.6150413626104777,
+        "median": 0.6430851852140319,
+        "p95": 0.6731682672249393,
+        "max": 0.6793416430144992
+      },
+      "reference_3d_error_m": {
+        "n": 45,
+        "min": 0.6182041696253936,
+        "median": 0.6477527130680042,
+        "p95": 0.6781488913546826,
+        "max": 0.6841766678328941
+      },
+      "axis_depth_error_m": {
+        "n": 45,
+        "min": -0.6790230490395572,
+        "median": -0.6426227698235962,
+        "p95": -0.6192952469635046,
+        "max": -0.615008038748627
+      },
+      "bearing_error_deg": {
+        "n": 45,
+        "min": 1.394747604499017,
+        "median": 1.670133034801893,
+        "p95": 1.7951351576872625,
+        "max": 1.8548608474353838
+      },
+      "body_speed_mps": {
+        "n": 45,
+        "min": 2.455389997214093e-08,
+        "median": 1.0336057514100372e-05,
+        "p95": 5.4063675914843315e-05,
+        "max": 5.825318601414682e-05
+      },
+      "control_commands_published": 0,
+      "visibility": "not segmentation-labelled; fixed forest can occlude the target",
+      "replicates": 1,
+      "intervals": "descriptive frame quantiles only; no IID confidence intervals"
+    },
+    "distance_05m": {
+      "frames": 45,
+      "truth_covered": 45,
+      "raw_accepted": 45,
+      "legacy_accepted": 41,
+      "actual_distance_m": {
+        "n": 45,
+        "min": 4.998283866439201,
+        "median": 4.998447395736123,
+        "p95": 4.998595263276618,
+        "max": 4.998612748343251
+      },
+      "xy_error_m": {
+        "n": 45,
+        "min": 0.11985740128297077,
+        "median": 0.17570434007003755,
+        "p95": 0.2368811998380205,
+        "max": 0.23782226425043743
+      },
+      "reference_3d_error_m": {
+        "n": 45,
+        "min": 0.1345193908317754,
+        "median": 0.18495635347420916,
+        "p95": 0.24104655015118717,
+        "max": 0.24219429458197045
+      },
+      "axis_depth_error_m": {
+        "n": 45,
+        "min": -0.15069100956025494,
+        "median": -0.1268315315246582,
+        "p95": -0.10171513731943946,
+        "max": -0.09120368957519531
+      },
+      "bearing_error_deg": {
+        "n": 45,
+        "min": 0.7357092568614503,
+        "median": 1.456958348816182,
+        "p95": 2.285802322149407,
+        "max": 2.318251258206162
+      },
+      "body_speed_mps": {
+        "n": 45,
+        "min": 2.0792179555336554e-08,
+        "median": 4.742459379584427e-06,
+        "p95": 3.057672563374e-05,
+        "max": 3.3336270265642406e-05
+      },
+      "control_commands_published": 0,
+      "visibility": "not segmentation-labelled; fixed forest can occlude the target",
+      "replicates": 1,
+      "intervals": "descriptive frame quantiles only; no IID confidence intervals"
+    },
+    "distance_10m": {
+      "frames": 45,
+      "truth_covered": 45,
+      "raw_accepted": 45,
+      "legacy_accepted": 41,
+      "actual_distance_m": {
+        "n": 45,
+        "min": 9.998241700578994,
+        "median": 9.99840946483926,
+        "p95": 9.998560507373332,
+        "max": 9.998577628959808
+      },
+      "xy_error_m": {
+        "n": 45,
+        "min": 0.513307762857686,
+        "median": 0.6236642071180941,
+        "p95": 0.6771941937172656,
+        "max": 0.6865229711646593
+      },
+      "reference_3d_error_m": {
+        "n": 45,
+        "min": 0.5143726027722988,
+        "median": 0.6251512204185146,
+        "p95": 0.6779067958248793,
+        "max": 0.687189577854683
+      },
+      "axis_depth_error_m": {
+        "n": 45,
+        "min": -0.6759733161786627,
+        "median": -0.6194351158970406,
+        "p95": -0.540139592459616,
+        "max": -0.5058283731159392
+      },
+      "bearing_error_deg": {
+        "n": 45,
+        "min": 0.3733825667478737,
+        "median": 0.6685815158949516,
+        "p95": 0.8166166293670986,
+        "max": 0.8561852998455802
+      },
+      "body_speed_mps": {
+        "n": 45,
+        "min": 4.089394572544486e-09,
+        "median": 4.539580850277016e-06,
+        "p95": 3.0009613198786578e-05,
+        "max": 3.274852430904024e-05
+      },
+      "control_commands_published": 0,
+      "visibility": "not segmentation-labelled; fixed forest can occlude the target",
+      "replicates": 1,
+      "intervals": "descriptive frame quantiles only; no IID confidence intervals"
+    },
+    "distance_15m": {
+      "frames": 45,
+      "truth_covered": 45,
+      "raw_accepted": 45,
+      "legacy_accepted": 41,
+      "actual_distance_m": {
+        "n": 45,
+        "min": 14.998253497854764,
+        "median": 14.99842071545622,
+        "p95": 14.99857179583029,
+        "max": 14.998589130479871
+      },
+      "xy_error_m": {
+        "n": 45,
+        "min": 1.4501248123443615,
+        "median": 1.5248129650869648,
+        "p95": 1.700222222176869,
+        "max": 1.7179041777187172
+      },
+      "reference_3d_error_m": {
+        "n": 45,
+        "min": 1.4501321649298329,
+        "median": 1.5283279721324579,
+        "p95": 1.7022522412010759,
+        "max": 1.720015689046645
+      },
+      "axis_depth_error_m": {
+        "n": 45,
+        "min": -1.6618223190307617,
+        "median": -1.4500543850968342,
+        "p95": -1.4022034690960326,
+        "max": -1.3704247708520896
+      },
+      "bearing_error_deg": {
+        "n": 45,
+        "min": 1.9128852054091972,
+        "median": 2.048516903463426,
+        "p95": 2.1037666319032433,
+        "max": 2.1268607390188796
+      },
+      "body_speed_mps": {
+        "n": 45,
+        "min": 1.1944477764299668e-08,
+        "median": 5.17091741524531e-06,
+        "p95": 3.2400725297159275e-05,
+        "max": 3.4997195634023186e-05
+      },
+      "control_commands_published": 0,
+      "visibility": "not segmentation-labelled; fixed forest can occlude the target",
+      "replicates": 1,
+      "intervals": "descriptive frame quantiles only; no IID confidence intervals"
+    },
+    "distance_20m": {
+      "frames": 45,
+      "truth_covered": 45,
+      "raw_accepted": 45,
+      "legacy_accepted": 41,
+      "actual_distance_m": {
+        "n": 45,
+        "min": 19.998222679168823,
+        "median": 19.99839084781638,
+        "p95": 19.99854548612666,
+        "max": 19.99856219281115
+      },
+      "xy_error_m": {
+        "n": 45,
+        "min": 5.201042793065102,
+        "median": 5.3819485269503,
+        "p95": 5.774595281285553,
+        "max": 5.785573597507162
+      },
+      "reference_3d_error_m": {
+        "n": 45,
+        "min": 5.2010629797877845,
+        "median": 5.3819526220735225,
+        "p95": 5.77472774281447,
+        "max": 5.785704635792463
+      },
+      "axis_depth_error_m": {
+        "n": 45,
+        "min": -5.784539018306717,
+        "median": -5.369898137692331,
+        "p95": -5.200326970682555,
+        "max": -5.194914197722895
+      },
+      "bearing_error_deg": {
+        "n": 45,
+        "min": 0.5009207691708504,
+        "median": 1.23015934400865,
+        "p95": 1.5143713210550107,
+        "max": 1.556552224564069
+      },
+      "body_speed_mps": {
+        "n": 45,
+        "min": 9.290966347099774e-09,
+        "median": 3.888734677147071e-06,
+        "p95": 2.8887431338823034e-05,
+        "max": 3.2018861545256825e-05
+      },
+      "control_commands_published": 0,
+      "visibility": "not segmentation-labelled; fixed forest can occlude the target",
+      "replicates": 1,
+      "intervals": "descriptive frame quantiles only; no IID confidence intervals"
+    },
+    "distance_25m": {
+      "frames": 45,
+      "truth_covered": 45,
+      "raw_accepted": 20,
+      "legacy_accepted": 14,
+      "actual_distance_m": {
+        "n": 45,
+        "min": 24.99823453594767,
+        "median": 24.998409379237632,
+        "p95": 24.99857152728256,
+        "max": 24.998589141888363
+      },
+      "xy_error_m": {
+        "n": 20,
+        "min": 10.636011464459658,
+        "median": 10.687092582844045,
+        "p95": 11.221960022866602,
+        "max": 11.239932382309812
+      },
+      "reference_3d_error_m": {
+        "n": 20,
+        "min": 10.637336282275749,
+        "median": 10.68824481371645,
+        "p95": 11.222841358128557,
+        "max": 11.240889864979684
+      },
+      "axis_depth_error_m": {
+        "n": 20,
+        "min": -11.23268272139974,
+        "median": -10.686940866398999,
+        "p95": -10.649734057150054,
+        "max": -10.635954641536234
+      },
+      "bearing_error_deg": {
+        "n": 20,
+        "min": 1.0782688939032679,
+        "median": 1.2482608681639364,
+        "p95": 2.0918890155114127,
+        "max": 2.158467565406009
+      },
+      "body_speed_mps": {
+        "n": 45,
+        "min": 2.6815983561814906e-08,
+        "median": 4.351059131915583e-06,
+        "p95": 3.0326998765777755e-05,
+        "max": 3.262669101142042e-05
+      },
+      "control_commands_published": 0,
+      "visibility": "not segmentation-labelled; fixed forest can occlude the target",
+      "replicates": 1,
+      "intervals": "descriptive frame quantiles only; no IID confidence intervals"
+    },
+    "frame_clock_05m": {
+      "frames": 45,
+      "truth_covered": 45,
+      "raw_accepted": 45,
+      "legacy_accepted": 41,
+      "actual_distance_m": {
+        "n": 45,
+        "min": 4.998039245978144,
+        "median": 4.9982019939578395,
+        "p95": 4.99835325291081,
+        "max": 4.998369636961185
+      },
+      "xy_error_m": {
+        "n": 45,
+        "min": 0.11787899837852667,
+        "median": 0.20854192921854453,
+        "p95": 0.23921337494241596,
+        "max": 0.24498584237645177
+      },
+      "reference_3d_error_m": {
+        "n": 45,
+        "min": 0.1334189908472621,
+        "median": 0.21053376408827082,
+        "p95": 0.243736390974905,
+        "max": 0.24774754154874348
+      },
+      "axis_depth_error_m": {
+        "n": 45,
+        "min": -0.16429792477366334,
+        "median": -0.13812440913259394,
+        "p95": -0.10821358346766774,
+        "max": -0.09800088312452715
+      },
+      "bearing_error_deg": {
+        "n": 45,
+        "min": 0.7371788319930641,
+        "median": 1.8081037883038655,
+        "p95": 2.3001105758084233,
+        "max": 2.335521895852412
+      },
+      "body_speed_mps": {
+        "n": 45,
+        "min": 1.01070454769836e-09,
+        "median": 3.5188169799476994e-06,
+        "p95": 2.537124619813715e-05,
+        "max": 2.8408315984585855e-05
+      },
+      "control_commands_published": 0,
+      "visibility": "not segmentation-labelled; fixed forest can occlude the target",
+      "replicates": 1,
+      "intervals": "descriptive frame quantiles only; no IID confidence intervals"
+    }
+  },
+  "clock_delta_to_dds_publish_ms": {
+    "distance_02m": {
+      "/drone_0/rgb": {
+        "n": 237,
+        "min": 84.538002,
+        "median": 86.424296,
+        "p95": 89.5679452,
+        "max": 394.350204
+      },
+      "/drone_0/depth": {
+        "n": 238,
+        "min": 72.022834,
+        "median": 73.027281,
+        "p95": 75.37700905,
+        "max": 352.99397
+      },
+      "/character_0/odom": {
+        "n": 97,
+        "min": 8.42846,
+        "median": 72.506989,
+        "p95": 84.1958662,
+        "max": 85.525646
+      }
+    },
+    "distance_05m": {
+      "/drone_0/rgb": {
+        "n": 229,
+        "min": 92.595984,
+        "median": 94.228753,
+        "p95": 96.3351878,
+        "max": 401.072681
+      },
+      "/drone_0/depth": {
+        "n": 231,
+        "min": 79.753485,
+        "median": 80.806689,
+        "p95": 82.67660000000001,
+        "max": 356.144135
+      },
+      "/character_0/odom": {
+        "n": 96,
+        "min": 13.240149,
+        "median": 80.1250455,
+        "p95": 91.7241035,
+        "max": 93.045845
+      }
+    },
+    "distance_10m": {
+      "/drone_0/rgb": {
+        "n": 234,
+        "min": 89.616413,
+        "median": 91.819327,
+        "p95": 93.9087373,
+        "max": 398.523007
+      },
+      "/drone_0/depth": {
+        "n": 236,
+        "min": 76.748352,
+        "median": 78.0570915,
+        "p95": 80.03687675,
+        "max": 354.129446
+      },
+      "/character_0/odom": {
+        "n": 98,
+        "min": 24.435588,
+        "median": 77.5505025,
+        "p95": 87.5332418,
+        "max": 89.353531
+      }
+    },
+    "distance_15m": {
+      "/drone_0/rgb": {
+        "n": 233,
+        "min": 74.650136,
+        "median": 76.447581,
+        "p95": 79.1736584,
+        "max": 383.456394
+      },
+      "/drone_0/depth": {
+        "n": 235,
+        "min": 61.409325,
+        "median": 62.643182,
+        "p95": 64.8285829,
+        "max": 344.650275
+      },
+      "/character_0/odom": {
+        "n": 98,
+        "min": 10.785216,
+        "median": 61.453049500000006,
+        "p95": 71.78448664999999,
+        "max": 73.945413
+      }
+    },
+    "distance_20m": {
+      "/drone_0/rgb": {
+        "n": 232,
+        "min": 77.237105,
+        "median": 79.4342935,
+        "p95": 82.2610205,
+        "max": 385.67775
+      },
+      "/drone_0/depth": {
+        "n": 232,
+        "min": 63.943626,
+        "median": 65.078923,
+        "p95": 66.97242874999999,
+        "max": 345.100456
+      },
+      "/character_0/odom": {
+        "n": 99,
+        "min": 18.523335,
+        "median": 65.456708,
+        "p95": 74.47178489999999,
+        "max": 80.541404
+      }
+    },
+    "distance_25m": {
+      "/drone_0/rgb": {
+        "n": 229,
+        "min": 81.378172,
+        "median": 83.658789,
+        "p95": 86.1129036,
+        "max": 390.348619
+      },
+      "/drone_0/depth": {
+        "n": 229,
+        "min": 67.73931,
+        "median": 68.710724,
+        "p95": 70.7441708,
+        "max": 342.379184
+      },
+      "/character_0/odom": {
+        "n": 99,
+        "min": 26.229785,
+        "median": 67.75545,
+        "p95": 77.26221269999999,
+        "max": 79.457475
+      }
+    },
+    "frame_clock_05m": {
+      "/drone_0/rgb": {
+        "n": 267,
+        "min": 12.690704,
+        "median": 14.215604,
+        "p95": 21.752211199999998,
+        "max": 399.445623
+      },
+      "/drone_0/depth": {
+        "n": 267,
+        "min": 0.331345,
+        "median": 0.831098,
+        "p95": 8.5463419,
+        "max": 348.960226
+      },
+      "/character_0/odom": {
+        "n": 109,
+        "min": 0.755068,
+        "median": 7.523112,
+        "p95": 19.038670399999994,
+        "max": 20.641905
+      }
+    }
+  },
+  "scope": "same unmodified network/weights, static original-controller hover; environment/view occlusion still confounded, not universal range limits"
+}

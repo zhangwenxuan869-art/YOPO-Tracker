@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "callbacks": 2085,
+  "policy_forwards": 449,
+  "现场_commands_equal_bytes": 798,
+  "max_observation_input_error": 0.0,
+  "per_frame_state_restoration": false,
+  "network_output_source": "recorded frozen-policy outputs; forward equivalence tested separately",
+  "state": "all model/EKF fields including lost_time sentinel, hover deque, trajectory coefficients",
+  "errors": []
+}

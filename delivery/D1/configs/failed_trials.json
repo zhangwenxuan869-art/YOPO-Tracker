@@ -1,0 +1,26 @@
+{
+  "retained_external": true,
+  "excluded_from_passing_counts": true,
+  "trials": [
+    {
+      "run": "clean_capture_01",
+      "reason": "Humble callback message-info signature; no valid scientific episode"
+    },
+    {
+      "run": "clean_capture_02",
+      "reason": "integer YAML coordinate rejected by original CPP double parameter; no odometry gate"
+    },
+    {
+      "run": "clean_capture_03",
+      "reason": "Torch decorator globals vs unwrapped method clock hook; aborted"
+    },
+    {
+      "run": "clock_mapping_05m",
+      "reason": "per-call clock remap breaks shared RGB-D time mapping; strict probe timeout; rejected"
+    },
+    {
+      "run": "distance_packages",
+      "reason": "first packaging omitted image clock metadata; independent reproduction failed; superseded by v2"
+    }
+  ]
+}

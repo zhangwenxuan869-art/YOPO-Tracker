@@ -1,0 +1,16 @@
+{
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "numpy": "1.26.4",
+  "scipy": "1.10.1",
+  "opencv": "4.5.4",
+  "torch": "2.4.1+cu118",
+  "cuda_runtime": "11.8",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "pybullet": "3.2.7",
+  "ros": "Humble, Ubuntu 22.04",
+  "isolated_overlay": "D1-runtime/python; no baseline environment upgrade",
+  "baseline_sha": "d313f8610195dc986caceff7a3616f63d7e6f31f",
+  "d0_parent": "f601f2d4e920e66b6dba0234dd32f481e3d05107",
+  "user_review_archive_sha256": "94c54990e6fa3e5eed8623b73744ea83d6fbe8c2f73781bd0a4f99ea6d1fe854",
+  "user_report_sha256": "216bcfb4b704db16f59e022bb8cebf1a7d31e5805fa819900c6f65676f360668"
+}

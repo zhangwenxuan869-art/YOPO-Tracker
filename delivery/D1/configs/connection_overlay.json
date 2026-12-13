@@ -1,0 +1,12 @@
+{
+  "kind": "runtime_connection_configuration_only",
+  "field": "ROSConnection.ConnectOnStart",
+  "byte_offset": 3621172,
+  "before": 0,
+  "after": 1,
+  "port": 10000,
+  "original_sha256": "ba472ad1475082249b069663acf6bd7939fec8ad03de0847c4565a4f08619a67",
+  "overlay_sha256": "4db8cc814a83815845b5260d118d242d599e99b3ae361a28690019af66d4416d",
+  "original_assets_modified": false,
+  "all_other_files_identical": true
+}

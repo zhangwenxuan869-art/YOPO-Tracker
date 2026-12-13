@@ -1,0 +1,15 @@
+1797170065.229134 [95] pt_main_th: selected interface "lo" is not multicast-capable: disabling multicast
+[WARN] [1797170067.076842595] [yopo_net]: [yopo_net] respawn: planner state reset
+[INFO] [1797170069.081135179] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797170070.635296252] [yopo_net]: [yopo_net] hover -> track: target moved (0.84m 0.9px)
+[INFO] [1797170073.916342586] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+[INFO] [1797170074.061484636] [yopo_net]: [yopo_net] hover -> track: target lost
+[INFO] [1797170077.963312801] [yopo_net]: [yopo_net] track -> hover: caught up, target still
+tensorrt not found.
+---------- Param --------
+| max speed    =    6.0 |
+| max accel    =    6.0 |
+| traj time    =    1.7 |
+| max radio    =   10.0 |
+-------------------------
+YOPO Net Node Ready!

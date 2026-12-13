@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "byte_identical_reproduced_files": {
+    "distance_summary.json": "b8c718adbc0af22254dded61247544734855e915c6a2ef4c838c716fb047ff3c",
+    "distance_frames.csv": "6e5bc1dd523f5125cada652d0176b9daedc9eca01798f630def40f8fe753f9e3"
+  }
+}

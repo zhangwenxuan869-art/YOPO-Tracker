@@ -1,0 +1,37 @@
+1797170489.452921 [95] default_se: selected interface "lo" is not multicast-capable: disabling multicast
+[INFO] [1797170489.485746192] [UnityEndpoint]: Starting server on 127.0.0.1:10000
+[INFO] [1797170493.538114789] [UnityEndpoint]: Connection from 127.0.0.1
+[INFO] [1797170493.565399471] [UnityEndpoint]: RegisterSubscriber(characters/set_speed, <class 'std_msgs.msg._float32.Float32'>) OK
+[INFO] [1797170493.653228232] [UnityEndpoint]: RegisterSubscriber(/tf, <class 'tf2_msgs.msg._tf_message.TFMessage'>) OK
+[INFO] [1797170493.656986181] [UnityEndpoint]: RegisterPublisher(/respawn, <class 'std_msgs.msg._bool.Bool'>) OK
+[WARN] [1797170493.657215261] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[INFO] [1797170493.673891752] [UnityEndpoint]: RegisterPublisher(/respawn, <class 'std_msgs.msg._bool.Bool'>) OK
+[INFO] [1797170493.684185728] [UnityEndpoint]: RegisterPublisher(character_0/odom, <class 'nav_msgs.msg._odometry.Odometry'>) OK
+[INFO] [1797170493.687280185] [UnityEndpoint]: RegisterSubscriber(character_0/nav_goal, <class 'geometry_msgs.msg._vector3.Vector3'>) OK
+[INFO] [1797170493.690344821] [UnityEndpoint]: RegisterSubscriber(character_0/set_pose, <class 'geometry_msgs.msg._pose.Pose'>) OK
+[INFO] [1797170493.698243241] [UnityEndpoint]: RegisterSubscriber(drone_0/odom, <class 'nav_msgs.msg._odometry.Odometry'>) OK
+[INFO] [1797170494.172627694] [UnityEndpoint]: RegisterPublisher(drone_0/depth, <class 'sensor_msgs.msg._image.Image'>) OK
+[INFO] [1797170494.318650024] [UnityEndpoint]: RegisterPublisher(drone_0/rgb, <class 'sensor_msgs.msg._image.Image'>) OK
+[INFO] [1797170494.323914380] [UnityEndpoint]: RegisterPublisher(drone_0/camera_info, <class 'sensor_msgs.msg._camera_info.CameraInfo'>) OK
+[INFO] [1797170494.400236930] [UnityEndpoint]: RegisterPublisher(/lidar/points, <class 'sensor_msgs.msg._point_cloud2.PointCloud2'>) OK
+[ERROR] [1797170516.753687226] [UnityEndpoint]: Exception: No more data available
+[INFO] [1797170516.754168362] [UnityEndpoint]: Disconnected from 127.0.0.1
+Traceback (most recent call last):
+  File "/home/wenxuan/YOPO-tracker/.d0-runtime/bridge/install/ros_tcp_endpoint/lib/ros_tcp_endpoint/default_server_endpoint", line 33, in <module>
+    sys.exit(load_entry_point('ros-tcp-endpoint', 'console_scripts', 'default_server_endpoint')())
+  File "/home/wenxuan/YOPO-tracker/.d0-runtime/bridge/build/ros_tcp_endpoint/ros_tcp_endpoint/default_server_endpoint.py", line 14, in main
+    tcp_server.setup_executor()
+  File "/home/wenxuan/YOPO-tracker/.d0-runtime/bridge/build/ros_tcp_endpoint/ros_tcp_endpoint/server.py", line 167, in setup_executor
+    executor.spin()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 323, in spin
+    self.spin_once()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 863, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 844, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 677, in _wait_for_ready_callbacks
+    wait_set.wait(timeout_nsec)
+KeyboardInterrupt
+[ros2run]: Interrupt

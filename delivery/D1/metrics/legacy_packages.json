@@ -1,0 +1,26 @@
+{
+  "packages": [
+    {
+      "archive": "official_take01_review_continuous.tar.xz",
+      "bytes": 70933784,
+      "sha256": "fe7673d49ef63d9ee94ecd8a3d923a0a1310c0cd6043e2dfd81824a64428ac1f",
+      "exact_samples": 34,
+      "continuous_original_frames": 198
+    },
+    {
+      "archive": "official_respawn_review_continuous.tar.xz",
+      "bytes": 34215932,
+      "sha256": "b2fc8797c68edaa930309050135fd5558d638f18ca00820d315bd098f025fb21",
+      "exact_samples": 33,
+      "continuous_original_frames": 66
+    },
+    {
+      "archive": "official_sweep_review_continuous.tar.xz",
+      "bytes": 67828068,
+      "sha256": "2d43b0158d6ef5609c22dd6a6d1bb242faf3b27094855b2e78f8fc4a7ef6e846",
+      "exact_samples": 33,
+      "continuous_original_frames": 198
+    }
+  ],
+  "samples": 100
+}

@@ -1,0 +1,210 @@
+{
+  "backend": "PyBullet DIRECT TinyRenderer",
+  "plane_probes": [
+    {
+      "profile": "ideal_network",
+      "distance_m": 2.0,
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "projection_max_px": 8.010864064544876e-06,
+      "plane_max_depth_error_m": 1.144409834452631e-06,
+      "render_ms": 9.604712
+    },
+    {
+      "profile": "ideal_network",
+      "distance_m": 2.0,
+      "angles": [
+        0.4,
+        0.15,
+        0.3
+      ],
+      "projection_max_px": 1.2106280834700556e-05,
+      "plane_max_depth_error_m": 8.382762103353869e-06,
+      "render_ms": 9.241049
+    },
+    {
+      "profile": "ideal_network",
+      "distance_m": 5.0,
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "projection_max_px": 3.2043456172914375e-06,
+      "plane_max_depth_error_m": 3.245493977210856e-05,
+      "render_ms": 8.750903
+    },
+    {
+      "profile": "ideal_network",
+      "distance_m": 5.0,
+      "angles": [
+        0.4,
+        0.15,
+        0.3
+      ],
+      "projection_max_px": 1.0168604177351881e-05,
+      "plane_max_depth_error_m": 3.245493977210856e-05,
+      "render_ms": 8.774719
+    },
+    {
+      "profile": "ideal_network",
+      "distance_m": 10.0,
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "projection_max_px": 1.6021728157511461e-06,
+      "plane_max_depth_error_m": 0.0001238599860666767,
+      "render_ms": 8.743709
+    },
+    {
+      "profile": "ideal_network",
+      "distance_m": 10.0,
+      "angles": [
+        0.4,
+        0.15,
+        0.3
+      ],
+      "projection_max_px": 1.0142589502493138e-05,
+      "plane_max_depth_error_m": 0.0001238599860666767,
+      "render_ms": 9.022026
+    },
+    {
+      "profile": "release_compat",
+      "distance_m": 2.0,
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "projection_max_px": 1.156941118551913e-05,
+      "plane_max_depth_error_m": 1.144409834452631e-06,
+      "render_ms": 20.364948
+    },
+    {
+      "profile": "release_compat",
+      "distance_m": 2.0,
+      "angles": [
+        0.4,
+        0.15,
+        0.3
+      ],
+      "projection_max_px": 1.7554526465346498e-05,
+      "plane_max_depth_error_m": 8.382762103353869e-06,
+      "render_ms": 19.381723
+    },
+    {
+      "profile": "release_compat",
+      "distance_m": 5.0,
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "projection_max_px": 4.62776446852331e-06,
+      "plane_max_depth_error_m": 3.245493977210856e-05,
+      "render_ms": 18.605507
+    },
+    {
+      "profile": "release_compat",
+      "distance_m": 5.0,
+      "angles": [
+        0.4,
+        0.15,
+        0.3
+      ],
+      "projection_max_px": 1.50050980494143e-05,
+      "plane_max_depth_error_m": 3.245493977210856e-05,
+      "render_ms": 18.634492
+    },
+    {
+      "profile": "release_compat",
+      "distance_m": 10.0,
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "projection_max_px": 2.3138822484725097e-06,
+      "plane_max_depth_error_m": 0.0001238599860666767,
+      "render_ms": 18.491805
+    },
+    {
+      "profile": "release_compat",
+      "distance_m": 10.0,
+      "angles": [
+        0.4,
+        0.15,
+        0.3
+      ],
+      "projection_max_px": 1.4894820537847409e-05,
+      "plane_max_depth_error_m": 0.0001238599860666767,
+      "render_ms": 18.509126
+    }
+  ],
+  "marker_probes": [
+    {
+      "profile": "ideal_network",
+      "point": [
+        2.0,
+        0.2,
+        2.3
+      ],
+      "raster_error_px": 0.6214162693024042
+    },
+    {
+      "profile": "ideal_network",
+      "point": [
+        5.0,
+        0.5,
+        2.3
+      ],
+      "raster_error_px": 0.6188783245702213
+    },
+    {
+      "profile": "ideal_network",
+      "point": [
+        10.0,
+        -1.0,
+        2.3
+      ],
+      "raster_error_px": 0.6964637308539944
+    },
+    {
+      "profile": "release_compat",
+      "point": [
+        2.0,
+        0.2,
+        2.3
+      ],
+      "raster_error_px": 0.6385944894946028
+    },
+    {
+      "profile": "release_compat",
+      "point": [
+        5.0,
+        0.5,
+        2.3
+      ],
+      "raster_error_px": 0.694186889452879
+    },
+    {
+      "profile": "release_compat",
+      "point": [
+        10.0,
+        -1.0,
+        2.3
+      ],
+      "raster_error_px": 0.6665171225638198
+    }
+  ],
+  "pixel_convention": "index centers (W-1)/2; original network uses edge-like W/2, explicitly separate",
+  "depth": "OpenGL buffer converted to camera forward-axis meters; background invalid",
+  "network_geometry": "legacy equivalent K=160 and zero translation remain unchanged for M08",
+  "L1b_enabled": false,
+  "multi_agent_closed_loop": false
+}

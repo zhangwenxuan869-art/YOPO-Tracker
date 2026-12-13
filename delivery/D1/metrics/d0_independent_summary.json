@@ -1,0 +1,313 @@
+{
+  "basis": "independent raw-CDR/matrix/estimator reconstruction of all original NPZ; no reviewer CSV used",
+  "all_callbacks": 3300,
+  "policy_frames": 3299,
+  "numerical_maxima": {
+    "rgbd": 0.0,
+    "observation": 1.1920928955078125e-07,
+    "all_endstates": 0.0,
+    "all_targets": 0.0,
+    "duration": 0.0,
+    "ekf_before": 0.0,
+    "ekf_after": 0.0
+  },
+  "sessions": {
+    "official_take01": {
+      "callbacks": 900,
+      "policy_frames": 900,
+      "accepted": 420,
+      "abnormal_opening": 460,
+      "mixed_reset_frames": [
+        460
+      ],
+      "rgb_depth_skewed": 230,
+      "exact_depth_repairable": 229,
+      "pose_age_ms": {
+        "n": 900,
+        "min": 17.424722,
+        "median": 44.117817,
+        "p95": 64.87033774999999,
+        "max": 96.986822
+      },
+      "pose_bracketed": 442,
+      "truth_matchable": 637,
+      "evaluated_accepted": 382,
+      "accepted_without_truth": 38,
+      "distance_bins": {
+        "(0,5]": {
+          "error_xy_m": {
+            "n": 229,
+            "min": 0.008342327565163761,
+            "median": 0.10676505918656341,
+            "p95": 0.48350839428677056,
+            "max": 1.3261272384628358
+          },
+          "bearing_error_deg": {
+            "n": 229,
+            "min": 0.0006393881138780737,
+            "median": 0.6780034422577621,
+            "p95": 3.382728882698046,
+            "max": 7.95671450620817
+          },
+          "over_1m": 1
+        },
+        "(5,10]": {
+          "error_xy_m": {
+            "n": 73,
+            "min": 0.019556614731708277,
+            "median": 0.227229103386731,
+            "p95": 0.4425075327049577,
+            "max": 0.6713600449997273
+          },
+          "bearing_error_deg": {
+            "n": 73,
+            "min": 0.03140710138648475,
+            "median": 1.2587187160112743,
+            "p95": 3.0653279026263087,
+            "max": 4.185127888563663
+          },
+          "over_1m": 0
+        },
+        "(10,15]": {
+          "error_xy_m": {
+            "n": 31,
+            "min": 0.04979736506791311,
+            "median": 0.29257789666578166,
+            "p95": 0.561164438790799,
+            "max": 0.6128563877204722
+          },
+          "bearing_error_deg": {
+            "n": 31,
+            "min": 0.000766962976713786,
+            "median": 0.664753297065,
+            "p95": 1.2833212690299423,
+            "max": 1.438376891474473
+          },
+          "over_1m": 0
+        },
+        "(15,20]": {
+          "error_xy_m": {
+            "n": 22,
+            "min": 0.7104160540999893,
+            "median": 3.394982368260629,
+            "p95": 5.056551374304576,
+            "max": 5.14938185419913
+          },
+          "bearing_error_deg": {
+            "n": 22,
+            "min": 0.07569937855346452,
+            "median": 0.397068029384947,
+            "p95": 0.7787237308889909,
+            "max": 0.9060857391398405
+          },
+          "over_1m": 21
+        },
+        "(20,25]": {
+          "error_xy_m": {
+            "n": 27,
+            "min": 5.73786725214313,
+            "median": 8.474382394628531,
+            "p95": 9.105588877147532,
+            "max": 9.233831793670467
+          },
+          "bearing_error_deg": {
+            "n": 27,
+            "min": 0.12332403538406495,
+            "median": 0.9971402026648982,
+            "p95": 4.084117238926116,
+            "max": 4.820587237286006
+          },
+          "over_1m": 27
+        },
+        "(25,10000]": {
+          "error_xy_m": {
+            "n": 0
+          },
+          "bearing_error_deg": {
+            "n": 0
+          },
+          "over_1m": 0
+        }
+      }
+    },
+    "official_respawn": {
+      "callbacks": 900,
+      "policy_frames": 900,
+      "accepted": 891,
+      "abnormal_opening": 0,
+      "mixed_reset_frames": [
+        809
+      ],
+      "rgb_depth_skewed": 284,
+      "exact_depth_repairable": 283,
+      "pose_age_ms": {
+        "n": 900,
+        "min": 28.751141,
+        "median": 46.783538,
+        "p95": 74.76248505,
+        "max": 86.940224
+      },
+      "pose_bracketed": 341,
+      "truth_matchable": 720,
+      "evaluated_accepted": 718,
+      "accepted_without_truth": 173,
+      "distance_bins": {
+        "(0,5]": {
+          "error_xy_m": {
+            "n": 709,
+            "min": 0.014075962344767809,
+            "median": 0.24842464805403267,
+            "p95": 0.3419294951559213,
+            "max": 0.3942204806259243
+          },
+          "bearing_error_deg": {
+            "n": 709,
+            "min": 0.0007624279926898406,
+            "median": 0.4884532464351082,
+            "p95": 1.0042556358142862,
+            "max": 4.133327623998735
+          },
+          "over_1m": 0
+        },
+        "(5,10]": {
+          "error_xy_m": {
+            "n": 9,
+            "min": 0.2533400582842815,
+            "median": 0.31940066996680183,
+            "p95": 0.3800479515866017,
+            "max": 0.4049203903458836
+          },
+          "bearing_error_deg": {
+            "n": 9,
+            "min": 0.15192948275202425,
+            "median": 1.5471690552835666,
+            "p95": 2.077240004112871,
+            "max": 2.1049067463183477
+          },
+          "over_1m": 0
+        },
+        "(10,15]": {
+          "error_xy_m": {
+            "n": 0
+          },
+          "bearing_error_deg": {
+            "n": 0
+          },
+          "over_1m": 0
+        },
+        "(15,20]": {
+          "error_xy_m": {
+            "n": 0
+          },
+          "bearing_error_deg": {
+            "n": 0
+          },
+          "over_1m": 0
+        },
+        "(20,25]": {
+          "error_xy_m": {
+            "n": 0
+          },
+          "bearing_error_deg": {
+            "n": 0
+          },
+          "over_1m": 0
+        },
+        "(25,10000]": {
+          "error_xy_m": {
+            "n": 0
+          },
+          "bearing_error_deg": {
+            "n": 0
+          },
+          "over_1m": 0
+        }
+      }
+    },
+    "official_sweep": {
+      "callbacks": 1500,
+      "policy_frames": 1499,
+      "accepted": 1328,
+      "abnormal_opening": 141,
+      "mixed_reset_frames": [],
+      "rgb_depth_skewed": 79,
+      "exact_depth_repairable": 78,
+      "pose_age_ms": {
+        "n": 1499,
+        "min": 23.613556,
+        "median": 44.996286,
+        "p95": 68.62825109999996,
+        "max": 109.723173
+      },
+      "pose_bracketed": 616,
+      "truth_matchable": 670,
+      "evaluated_accepted": 594,
+      "accepted_without_truth": 734,
+      "distance_bins": {
+        "(0,5]": {
+          "error_xy_m": {
+            "n": 594,
+            "min": 0.007831007812699221,
+            "median": 0.22114564908266415,
+            "p95": 0.43366797402526674,
+            "max": 3.2475177834374973
+          },
+          "bearing_error_deg": {
+            "n": 594,
+            "min": 0.0038993777255134075,
+            "median": 0.8299295897730965,
+            "p95": 3.748212499889182,
+            "max": 8.514954321671361
+          },
+          "over_1m": 6
+        },
+        "(5,10]": {
+          "error_xy_m": {
+            "n": 0
+          },
+          "bearing_error_deg": {
+            "n": 0
+          },
+          "over_1m": 0
+        },
+        "(10,15]": {
+          "error_xy_m": {
+            "n": 0
+          },
+          "bearing_error_deg": {
+            "n": 0
+          },
+          "over_1m": 0
+        },
+        "(15,20]": {
+          "error_xy_m": {
+            "n": 0
+          },
+          "bearing_error_deg": {
+            "n": 0
+          },
+          "over_1m": 0
+        },
+        "(20,25]": {
+          "error_xy_m": {
+            "n": 0
+          },
+          "bearing_error_deg": {
+            "n": 0
+          },
+          "over_1m": 0
+        },
+        "(25,10000]": {
+          "error_xy_m": {
+            "n": 0
+          },
+          "bearing_error_deg": {
+            "n": 0
+          },
+          "over_1m": 0
+        }
+      }
+    }
+  },
+  "inference_boundary": "old lost_time can be reconstructed from complete E0 sequence but was not recorded; callback order/yaw cannot be recovered from old data"
+}

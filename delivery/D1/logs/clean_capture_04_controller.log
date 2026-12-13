@@ -1,0 +1,50 @@
+[INFO] [launch]: All log files can be found below /media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime/logs/ros/2026-12-13-21-54-15-648596-wenxuan-Lenovo-Legion-R70002021-3577874
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [quadrotor_simulator_so3-1]: process started with pid [3577938]
+[INFO] [network_control_node-2]: process started with pid [3577940]
+[INFO] [static_transform_publisher-3]: process started with pid [3577942]
+[INFO] [odom_paths.py-4]: process started with pid [3577944]
+[network_control_node-2] 1797170055.715019 [95] network_co: selected interface "lo" is not multicast-capable: disabling multicast
+[quadrotor_simulator_so3-1] 1797170055.715865 [95] quadrotor_: selected interface "lo" is not multicast-capable: disabling multicast
+[static_transform_publisher-3] 1797170055.715865 [95] static_tra: selected interface "lo" is not multicast-capable: disabling multicast
+[network_control_node-2] [INFO] [1797170055.719331096] [network_controller_node]: disturbance observer: HGDO (compensating)
+[static_transform_publisher-3] [INFO] [1797170055.721023979] [camera_tf_publisher]: Spinning until stopped - publishing transform
+[static_transform_publisher-3] translation: ('0.000000', '0.000000', '0.100000')
+[static_transform_publisher-3] rotation: ('-0.500000', '0.500002', '-0.500000', '0.499998')
+[static_transform_publisher-3] from 'odom' to 'camera_frame'
+[network_control_node-2] [INFO] [1797170055.743444007] [network_controller_node]: Odom Recived! Ready to TakeOff...
+[odom_paths.py-4] 1797170055.987356 [95]    python3: selected interface "lo" is not multicast-capable: disabling multicast
+[network_control_node-2] [INFO] [1797170057.722158620] [network_controller_node]: Simulation: auto takeoff
+[network_control_node-2] kx: (5.700000, 5.700000, 6.200000), kv: (3.400000, 3.400000, 4.000000) 
+[network_control_node-2] takeoff process start
+[network_control_node-2] [INFO] [1797170057.722311573] [network_controller_node]: UAV will be armed!
+[network_control_node-2] takeoff altitude: 2 m
+[network_control_node-2] takeoff velocity: 0.8 m/s
+[network_control_node-2] [INFO] [1797170061.462521362] [network_controller_node]: TakeOff Done! Ready to Flight...
+[network_control_node-2] [INFO] [1797170061.462567178] [network_controller_node]: take off thread out
+[network_control_node-2] [WARN] [1797170067.074923356] [network_controller_node]: [network_control] respawn: controller state reset
+[quadrotor_simulator_so3-1] [WARN] [1797170067.075347572] [quadrotor_simulator_so3]: [quadrotor_simulator] respawn: state reset to (45.00, -50.00, 2.00)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [odom_paths.py-4]: sending signal 'SIGINT' to process[odom_paths.py-4]
+[INFO] [static_transform_publisher-3]: sending signal 'SIGINT' to process[static_transform_publisher-3]
+[INFO] [network_control_node-2]: sending signal 'SIGINT' to process[network_control_node-2]
+[INFO] [quadrotor_simulator_so3-1]: sending signal 'SIGINT' to process[quadrotor_simulator_so3-1]
+[static_transform_publisher-3] [INFO] [1797170084.958183936] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[quadrotor_simulator_so3-1] [INFO] [1797170084.958183936] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[network_control_node-2] [INFO] [1797170084.958192108] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[odom_paths.py-4] Traceback (most recent call last):
+[odom_paths.py-4]   File "/home/wenxuan/YOPO-tracker/.d0-runtime/controller/install/so3_quadrotor_simulator/lib/so3_quadrotor_simulator/odom_paths.py", line 89, in <module>
+[odom_paths.py-4]     main()
+[odom_paths.py-4]   File "/home/wenxuan/YOPO-tracker/.d0-runtime/controller/install/so3_quadrotor_simulator/lib/so3_quadrotor_simulator/odom_paths.py", line 83, in main
+[odom_paths.py-4]     node.destroy_node()
+[odom_paths.py-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1685, in destroy_node
+[odom_paths.py-4]     self.destroy_publisher(self._publishers[0])
+[odom_paths.py-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1565, in destroy_publisher
+[odom_paths.py-4]     publisher.destroy()
+[odom_paths.py-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 99, in destroy
+[odom_paths.py-4]     self.__publisher.destroy_when_not_in_use()
+[odom_paths.py-4] KeyboardInterrupt
+[ERROR] [static_transform_publisher-3]: process has died [pid 3577942, exit code -2, cmd '/opt/ros/humble/lib/tf2_ros/static_transform_publisher --x 0 --y 0 --z 0.1 --roll -1.5708 --pitch 0 --yaw -1.5708 --frame-id odom --child-frame-id camera_frame --ros-args -r __node:=camera_tf_publisher'].
+[ERROR] [network_control_node-2]: process has died [pid 3577940, exit code -2, cmd '/home/wenxuan/YOPO-tracker/.d0-runtime/controller/install/so3_control/lib/so3_control/network_control_node --ros-args -r __node:=network_controller_node --params-file /tmp/launch_params_a7a9epw7 -r odom:=/drone_0/odom -r imu:=/sim/imu -r position_cmd:=/so3_control/pos_cmd -r so3_cmd:=/so3_cmd'].
+[ERROR] [quadrotor_simulator_so3-1]: process has died [pid 3577938, exit code -2, cmd '/home/wenxuan/YOPO-tracker/.d0-runtime/controller/install/so3_quadrotor_simulator/lib/so3_quadrotor_simulator/quadrotor_simulator_so3 --ros-args -r __node:=quadrotor_simulator_so3 --params-file /tmp/launch_params_fui7bz7z -r odom:=/drone_0/odom -r imu:=/sim/imu -r cmd:=/so3_cmd -r force_disturbance:=/force_disturbance -r moment_disturbance:=/moment_disturbance'].
+[ERROR] [odom_paths.py-4]: process has died [pid 3577944, exit code -2, cmd '/home/wenxuan/YOPO-tracker/.d0-runtime/controller/install/so3_quadrotor_simulator/lib/so3_quadrotor_simulator/odom_paths.py --ros-args -r character_0/odom:=/character_0/odom -r drone_0/odom:=/drone_0/odom -r character_0/path:=/character_0/path -r drone_0/path:=/drone_0/path'].
