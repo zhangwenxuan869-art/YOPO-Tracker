@@ -31,7 +31,7 @@ def test_out_of_order_duplicate_and_slerp():
 def test_reset_rejects_queued_and_inflight_old_epoch_100_times():
     s=Synchronizer(config=SyncConfig(reset_guard_ns=0))
     stale=None
-    for epoch in range(100):
+    for epoch in range(101):
         t=(epoch+1)*1_000_000_000
         if epoch:s.reset(epoch,t)
         for m in [msg("rgb",t,epoch),msg("depth",t,epoch),msg("odom",t,epoch)]:s.push(m)
@@ -41,7 +41,7 @@ def test_reset_rejects_queued_and_inflight_old_epoch_100_times():
         stale=f
         assert not s.push(msg("depth",t-1,epoch-1 if epoch else 1))
         assert f.epoch==s.epoch
-    assert s.stats["paired"]==100 and s.stats["wrong_epoch"]==100
+    assert s.stats["paired"]==101 and s.stats["wrong_epoch"]==101 and s.stats["resets"]==100
 
 def test_reset_old_header_with_new_epoch_is_rejected():
     s=Synchronizer()
@@ -53,7 +53,7 @@ def test_reset_old_header_with_new_epoch_is_rejected():
 def test_pose_span_jump_and_extrapolation_are_explicit():
     s=Synchronizer(config=SyncConfig(reset_guard_ns=0))
     for m in [msg("odom",0,p=[0,0,0]),msg("odom",20_000_000,p=[10,0,0]),msg("rgb",10_000_000),msg("depth",10_000_000)]:s.push(m)
-    assert not s.drain(200_000_000,force=True)
+    assert not s.drain(40_000_000,force=True)
     assert s.stats["pose_unavailable"]==1
     t=Synchronizer(config=SyncConfig(reset_guard_ns=0,max_extrapolation_ns=10_000_000))
     t.push(msg("odom",0))
@@ -63,7 +63,7 @@ def test_pose_span_jump_and_extrapolation_are_explicit():
 def test_exact_depth_reserved_for_its_matching_rgb():
     s=Synchronizer(config=SyncConfig(reset_guard_ns=0,max_wait_ns=10))
     for m in [msg("rgb",1),msg("rgb",8_000_001),msg("depth",8_000_001),msg("odom",8_000_001)]:s.push(m)
-    f,=s.drain(100_000_000,force=True)
+    f,=s.drain(50_000_000,force=True)
     assert f.rgb.capture_ns==f.depth.capture_ns==8_000_001
     assert s.stats["older_unmatched"]==1
 

@@ -1,0 +1,1294 @@
+{
+  "dataset_root": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+  "preparation_root": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02",
+  "stage": "D2",
+  "status": "CHECKS_FINISHED_REQUIRES_REVIEW_AND_PACKAGING",
+  "steps": [
+    {
+      "name": "native_audit",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.native_audit",
+        "--runtime",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/native_audit"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797254534126980864,
+      "end_ns": 1797254534983099658,
+      "reused_from": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02",
+      "reused_without_rerun": true
+    },
+    {
+      "name": "d1_input_index",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.d1_input_index",
+        "--session",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D1-runtime/clean_frame_clock_06",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/d1_input_index"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797254534983502363,
+      "end_ns": 1797254537877398305,
+      "reused_from": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02",
+      "reused_without_rerun": true
+    },
+    {
+      "name": "geometry_figures",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.geometry_figure",
+        "--probe",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/native_world_probe_02",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/geometry_figures"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797254537877890406,
+      "end_ns": 1797254541524240850,
+      "reused_from": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02",
+      "reused_without_rerun": true
+    },
+    {
+      "name": "render_only",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.render_only",
+        "--runtime",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/render_only",
+        "--seconds",
+        "120"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797254541524794621,
+      "end_ns": 1797254670644361409,
+      "reused_from": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02",
+      "reused_without_rerun": true
+    },
+    {
+      "name": "render_attitude_audit",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.render_attitude_audit",
+        "--render",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/render_only",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/render_attitude_audit"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797254670644915320,
+      "end_ns": 1797254671282646442,
+      "reused_from": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02",
+      "reused_without_rerun": true
+    },
+    {
+      "name": "dataset",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.dataset",
+        "--runs",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_stability_30min",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--limit",
+        "2200"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797254671283271592,
+      "end_ns": 1797254803652392512,
+      "reused_from": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02",
+      "reused_without_rerun": true
+    },
+    {
+      "name": "fixed_S1_01",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "S1",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02/fixed_S1_01",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02/input_cache.json"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797255732044897583,
+      "end_ns": 1797255766377212091,
+      "reused_from": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02",
+      "reused_without_rerun": true
+    },
+    {
+      "name": "fixed_S3_01",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "S3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02/fixed_S3_01",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797255766377727031,
+      "end_ns": 1797255812163377297,
+      "reused_from": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02",
+      "reused_without_rerun": true
+    },
+    {
+      "name": "fixed_B3_01",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "B3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02/fixed_B3_01",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797255812163887767,
+      "end_ns": 1797255838271384876,
+      "reused_from": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_02",
+      "reused_without_rerun": true
+    },
+    {
+      "name": "fixed_P3_01",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "P3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_P3_01",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256500845791254,
+      "end_ns": 1797256548900571884
+    },
+    {
+      "name": "fixed_S3_02",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "S3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S3_02",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256548901215542,
+      "end_ns": 1797256595298892406
+    },
+    {
+      "name": "fixed_B3_02",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "B3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_B3_02",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256595299422780,
+      "end_ns": 1797256621249701654
+    },
+    {
+      "name": "fixed_P3_02",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "P3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_P3_02",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256621250530390,
+      "end_ns": 1797256667925930680
+    },
+    {
+      "name": "fixed_S1_02",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "S1",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_02",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256667926619036,
+      "end_ns": 1797256701269073799
+    },
+    {
+      "name": "fixed_B3_03",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "B3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_B3_03",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256701269687704,
+      "end_ns": 1797256727327897125
+    },
+    {
+      "name": "fixed_P3_03",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "P3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_P3_03",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256727328810229,
+      "end_ns": 1797256774766851581
+    },
+    {
+      "name": "fixed_S1_03",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "S1",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_03",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256774767490838,
+      "end_ns": 1797256809190767047
+    },
+    {
+      "name": "fixed_S3_03",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "S3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S3_03",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256809191345053,
+      "end_ns": 1797256856015951667
+    },
+    {
+      "name": "fixed_P3_04",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "P3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_P3_04",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256856016650429,
+      "end_ns": 1797256902987461588
+    },
+    {
+      "name": "fixed_S1_04",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "S1",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_04",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256902988374763,
+      "end_ns": 1797256936765557474
+    },
+    {
+      "name": "fixed_S3_04",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "S3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S3_04",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256936766470579,
+      "end_ns": 1797256983682254702
+    },
+    {
+      "name": "fixed_B3_04",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "B3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_B3_04",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797256983683055991,
+      "end_ns": 1797257010613415014
+    },
+    {
+      "name": "fixed_S1_05",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "S1",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_05",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257010614522138,
+      "end_ns": 1797257044294910214
+    },
+    {
+      "name": "fixed_B3_05",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "B3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_B3_05",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257044295700818,
+      "end_ns": 1797257071080938463
+    },
+    {
+      "name": "fixed_S3_05",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "S3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S3_05",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257071082051873,
+      "end_ns": 1797257118377054934
+    },
+    {
+      "name": "fixed_P3_05",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.benchmark",
+        "--mode",
+        "P3",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_P3_05",
+        "--warmup",
+        "200",
+        "--cycles",
+        "2000",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json",
+        "--reference",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/fixed_S1_01/reference"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257118377841766,
+      "end_ns": 1797257165181868250
+    },
+    {
+      "name": "replay_fault_0",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.replay",
+        "--trace",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/fault_loop_02/agent_0/callback_trace",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/replay_fault_0.json"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257165183539063,
+      "end_ns": 1797257172806732652
+    },
+    {
+      "name": "replay_fault_1",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.replay",
+        "--trace",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/fault_loop_02/agent_1/callback_trace",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/replay_fault_1.json"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257172807476182,
+      "end_ns": 1797257179696929590
+    },
+    {
+      "name": "replay_fault_2",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.replay",
+        "--trace",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/fault_loop_02/agent_2/callback_trace",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/replay_fault_2.json"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257179697698193,
+      "end_ns": 1797257185575844856
+    },
+    {
+      "name": "replay_current_0",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.replay",
+        "--trace",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_stability_30min/agent_0/callback_trace",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/replay_current_0.json"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257185576502481,
+      "end_ns": 1797257192934438755
+    },
+    {
+      "name": "replay_current_1",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.replay",
+        "--trace",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_stability_30min/agent_1/callback_trace",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/replay_current_1.json"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257192935229218,
+      "end_ns": 1797257199192937460
+    },
+    {
+      "name": "replay_current_2",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.replay",
+        "--trace",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_stability_30min/agent_2/callback_trace",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/replay_current_2.json"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257199193708228,
+      "end_ns": 1797257204715457919
+    },
+    {
+      "name": "forward_replay_single_0",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.replay",
+        "--trace",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_stability_30min/agent_0/callback_trace",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/forward_replay_single_0.json",
+        "--forward",
+        "single",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257204716267868,
+      "end_ns": 1797257218749548982
+    },
+    {
+      "name": "forward_replay_single_1",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.replay",
+        "--trace",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_stability_30min/agent_1/callback_trace",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/forward_replay_single_1.json",
+        "--forward",
+        "single",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257218750370665,
+      "end_ns": 1797257230644275825
+    },
+    {
+      "name": "forward_replay_single_2",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.replay",
+        "--trace",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_stability_30min/agent_2/callback_trace",
+        "--repo",
+        "/home/wenxuan/YOPO-tracker/YOPO-Tracker",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/forward_replay_single_2.json",
+        "--forward",
+        "single",
+        "--dataset",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset",
+        "--image-cache",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/input_cache.json"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257230645090803,
+      "end_ns": 1797257239639684179
+    },
+    {
+      "name": "pytest",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "--junitxml=/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/pytest.xml"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257239640531004,
+      "end_ns": 1797257242977456926
+    },
+    {
+      "name": "artifacts_D0",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.artifacts",
+        "verify",
+        "--stage-dir",
+        "delivery/D0"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257242978287478,
+      "end_ns": 1797257243138242515
+    },
+    {
+      "name": "artifacts_D1",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.artifacts",
+        "verify",
+        "--stage-dir",
+        "delivery/D1"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257243139068388,
+      "end_ns": 1797257243628770640
+    },
+    {
+      "name": "legacy_regression",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-c",
+        "from pathlib import Path; from experiments.d1_validate import legacy_regression; legacy_regression(Path('/home/wenxuan/YOPO-tracker/.d0-runtime'),Path('/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/legacy_regression'))"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257243629911358,
+      "end_ns": 1797257254683808290
+    },
+    {
+      "name": "analysis_S3_repeat_01",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_repeat_01",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/S3_repeat_01"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257254684890621,
+      "end_ns": 1797257261584220772
+    },
+    {
+      "name": "analysis_S3_repeat_02",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_repeat_02",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/S3_repeat_02"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257261585603001,
+      "end_ns": 1797257268428455723
+    },
+    {
+      "name": "analysis_S3_repeat_03",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_repeat_03",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/S3_repeat_03"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257268429475545,
+      "end_ns": 1797257275176329474
+    },
+    {
+      "name": "analysis_S3_repeat_04",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_repeat_04",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/S3_repeat_04"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257275177405100,
+      "end_ns": 1797257281895542530
+    },
+    {
+      "name": "analysis_S3_repeat_05",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_repeat_05",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/S3_repeat_05"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257281896427140,
+      "end_ns": 1797257288816659529
+    },
+    {
+      "name": "analysis_S1_repeat_01",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S1_repeat_01",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/S1_repeat_01"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257288817572703,
+      "end_ns": 1797257295140021226
+    },
+    {
+      "name": "analysis_S1_repeat_02",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S1_repeat_02",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/S1_repeat_02"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257295140957798,
+      "end_ns": 1797257301528612513
+    },
+    {
+      "name": "analysis_S1_repeat_03",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S1_repeat_03",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/S1_repeat_03"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257301529428608,
+      "end_ns": 1797257307832575097
+    },
+    {
+      "name": "analysis_S1_repeat_04",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S1_repeat_04",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/S1_repeat_04"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257307833372545,
+      "end_ns": 1797257314190897313
+    },
+    {
+      "name": "analysis_S1_repeat_05",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S1_repeat_05",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/S1_repeat_05"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257314191864196,
+      "end_ns": 1797257320768263290
+    },
+    {
+      "name": "analysis_B3_repeat_01",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/B3_repeat_01",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/B3_repeat_01"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257320769599005,
+      "end_ns": 1797257327527070135
+    },
+    {
+      "name": "analysis_B3_repeat_02",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/B3_repeat_02",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/B3_repeat_02"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257327527943221,
+      "end_ns": 1797257334139673342
+    },
+    {
+      "name": "analysis_B3_repeat_03",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/B3_repeat_03",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/B3_repeat_03"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257334140529317,
+      "end_ns": 1797257340702794213
+    },
+    {
+      "name": "analysis_B3_repeat_04",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/B3_repeat_04",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/B3_repeat_04"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257340703799718,
+      "end_ns": 1797257347354126435
+    },
+    {
+      "name": "analysis_B3_repeat_05",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/B3_repeat_05",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/B3_repeat_05"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257347355080048,
+      "end_ns": 1797257353961828460
+    },
+    {
+      "name": "analysis_P3_repeat_01",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/P3_repeat_01",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/P3_repeat_01"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257353962735489,
+      "end_ns": 1797257360614442269
+    },
+    {
+      "name": "analysis_P3_repeat_02",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/P3_repeat_02",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/P3_repeat_02"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257360615446727,
+      "end_ns": 1797257367025738607
+    },
+    {
+      "name": "analysis_P3_repeat_03",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/P3_repeat_03",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/P3_repeat_03"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257367026620842,
+      "end_ns": 1797257373091318030
+    },
+    {
+      "name": "analysis_P3_repeat_04",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/P3_repeat_04",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/P3_repeat_04"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257373092343510,
+      "end_ns": 1797257378690373915
+    },
+    {
+      "name": "analysis_P3_repeat_05",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/P3_repeat_05",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/P3_repeat_05"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257378691357001,
+      "end_ns": 1797257384351516741
+    },
+    {
+      "name": "analysis_S3_stability_30min",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.analyze_live",
+        "--run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_stability_30min",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses/S3_stability_30min"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257384352572253,
+      "end_ns": 1797257440907996329
+    },
+    {
+      "name": "visuals",
+      "command": [
+        "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+        "-m",
+        "experiments.d2.visualize",
+        "--protocol",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02",
+        "--analyses",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/analyses",
+        "--out",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_03/visuals",
+        "--video-run",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_stability_30min"
+      ],
+      "exit_code": 0,
+      "begin_ns": 1797257440909028583,
+      "end_ns": 1797257450451112073
+    }
+  ],
+  "D3_started": false,
+  "batch_numeric_diagnostic": {
+    "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/batch_numeric_diagnostic_01/diagnostic.json",
+    "qualification": "FAIL_ORIGINAL_FP32_TOLERANCE",
+    "dependency_policy": "no B3 admission; failed-mode timing may be recorded separately, never promoted to equivalence"
+  },
+  "fixed_input_order_schedule": [
+    [
+      "S1",
+      "S3",
+      "B3",
+      "P3"
+    ],
+    [
+      "S3",
+      "B3",
+      "P3",
+      "S1"
+    ],
+    [
+      "B3",
+      "P3",
+      "S1",
+      "S3"
+    ],
+    [
+      "P3",
+      "S1",
+      "S3",
+      "B3"
+    ],
+    [
+      "S1",
+      "B3",
+      "S3",
+      "P3"
+    ]
+  ],
+  "order_design": "first4 rounds balanced positions, fifth predeclared; first S1 supplies same GPU reference",
+  "failed_mode_qualifications": [
+    {
+      "run": "fixed_B3_01",
+      "mode": "B3",
+      "status": "FAIL_ORIGINAL_FP32_TOLERANCE",
+      "allclose_failed_samples": 3,
+      "selection_and_masks_equal": true
+    },
+    {
+      "run": "fixed_B3_02",
+      "mode": "B3",
+      "status": "FAIL_ORIGINAL_FP32_TOLERANCE",
+      "allclose_failed_samples": 3,
+      "selection_and_masks_equal": true
+    },
+    {
+      "run": "fixed_B3_03",
+      "mode": "B3",
+      "status": "FAIL_ORIGINAL_FP32_TOLERANCE",
+      "allclose_failed_samples": 3,
+      "selection_and_masks_equal": true
+    },
+    {
+      "run": "fixed_B3_04",
+      "mode": "B3",
+      "status": "FAIL_ORIGINAL_FP32_TOLERANCE",
+      "allclose_failed_samples": 3,
+      "selection_and_masks_equal": true
+    },
+    {
+      "run": "fixed_B3_05",
+      "mode": "B3",
+      "status": "FAIL_ORIGINAL_FP32_TOLERANCE",
+      "allclose_failed_samples": 3,
+      "selection_and_masks_equal": true
+    }
+  ],
+  "B3_acceptance_dependencies": "DEFERRED: original raw FP32 tolerance failed; no batch admission or continuous batch command-equivalence claim"
+}

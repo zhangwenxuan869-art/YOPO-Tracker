@@ -1,30 +1,23 @@
 
 # You Only Plan Once
 
-## Cooperative research: D0 supplement and D1
+## Cooperative research: D1 fixes and D2 evidence
 
-The research branch preserves the original network, weights, controller and D0
-records. Independent D0 re-audit and D1 scene/dynamics/camera/synchronization/
-stateless decoding are delivered together. **Stop at D1; D2 has not started.**
+D2 implementation and experimental evidence are provided for review. **B3 raw
+FP32 tolerance, real-time budgets and long-run tracking did not pass.** The
+original network, weights and previous deliveries are preserved. No D3 is started.
 
-- [D0 supplement and D1 report](delivery/D1/reports/stage_report.md)
-- [Independent D0 findings and corrections](delivery/D1/reports/d0_reaudit_report.md)
-- [Range-dependent localization errors](delivery/D1/reports/distance_report.md)
-- [Tests](delivery/D1/reports/test_report.md) and [reproduction](delivery/D1/reproducibility/run_instructions.md)
-- [100 reselected samples, continuous windows, complete callback/range packages](delivery/D1/samples/README.md)
-- [Original immutable D0 report](delivery/D0/reports/stage_report.md) (limitations corrected by the supplement)
+- [D1 fixes and D2 report](delivery/D2/reports/stage_report.md)
+- [Tests and failed gates](delivery/D2/reports/test_report.md)
+- [Downloadable raw/continuous review packages](delivery/D2/samples/README.md)
+- [Reproduction and data scope](delivery/D2/reproducibility/run_instructions.md)
+- [Actual acceptance flags](delivery/D2/metrics/summary.json)
+- [Previous D0 supplement and D1](delivery/D1/reports/stage_report.md)
 - [Task state](delivery/TASK_STATE.json) and [experiment ledger](experiments/ledger.md)
 
-52 tests pass. The pure adapter exactly reproduces all 49,485 original grid outputs.
-The new complete callback package reproduces 549 actually published command bytes.
-These checks do not establish three-agent performance or safety. The explicit Unity
-frame-clock variant is separate from the immutable official E0 player.
-
-```bash
-python -m pytest -q
-python -m experiments.artifacts verify --stage-dir delivery/D0
-python -m experiments.artifacts verify --stage-dir delivery/D1
-```
+77 tests pass; all 49,485 legacy grid outputs remain exact. This is not a claim
+that D2 met every acceptance gate. Review failed qualifications before any next
+stage. Original upstream material follows below.
 
 **Paper: [YOPOv2-Tracker: An End-to-End Agile Tracking and Navigation Framework](https://ieeexplore.ieee.org/abstract/document/11646866)**
 

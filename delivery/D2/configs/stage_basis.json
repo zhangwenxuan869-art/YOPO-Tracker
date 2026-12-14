@@ -1,0 +1,8 @@
+{
+  "stage": "D2",
+  "parent_sha": "d3769b6442339d77e355c9946ad0f359a2545d70",
+  "baseline_sha": "d313f8610195dc986caceff7a3616f63d7e6f31f",
+  "review_date": "2026-12-15",
+  "acceptance": "positive and negative evidence for review; B3, realtime and stable tracking not passed",
+  "D3_authorized": false
+}

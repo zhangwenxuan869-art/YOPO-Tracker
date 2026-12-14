@@ -1,0 +1,1987 @@
+[
+  {
+    "path": ".gitignore",
+    "pinned_sha256": "c6e89c0842a84510e9746f6d5d94f7c30343cccf9ae22de99b65b6945c4e0492",
+    "instrumented_sha256": "c6e89c0842a84510e9746f6d5d94f7c30343cccf9ae22de99b65b6945c4e0492"
+  },
+  {
+    "path": "readme.md",
+    "pinned_sha256": "aee44e915e54122c86b23e325da06dccf65c7c28faf3ceab5f96f2d0955c5fbc",
+    "instrumented_sha256": "aee44e915e54122c86b23e325da06dccf65c7c28faf3ceab5f96f2d0955c5fbc"
+  },
+  {
+    "path": "so3_control/CMakeLists.txt",
+    "pinned_sha256": "adfe0e36b8e474c4b0e935a8054688d9fb91e41a39504a689b045138dc7394fe",
+    "instrumented_sha256": "adfe0e36b8e474c4b0e935a8054688d9fb91e41a39504a689b045138dc7394fe"
+  },
+  {
+    "path": "so3_control/config/corrections_hummingbird.yaml",
+    "pinned_sha256": "4a1add00547f3f53f3e096f189f7d40cc41b487d30474bd0a5b1c0e0cea029cb",
+    "instrumented_sha256": "4a1add00547f3f53f3e096f189f7d40cc41b487d30474bd0a5b1c0e0cea029cb"
+  },
+  {
+    "path": "so3_control/config/gains_hummingbird.yaml",
+    "pinned_sha256": "c57bd11df3fe941f48e1385ab9b5802e312945ec4b3c784f9334349de9f5e865",
+    "instrumented_sha256": "c57bd11df3fe941f48e1385ab9b5802e312945ec4b3c784f9334349de9f5e865"
+  },
+  {
+    "path": "so3_control/include/so3_control/ADO.h",
+    "pinned_sha256": "f114db134a0f2af61ff90cbda1b2257425748887e93c7482395e335a0f1b6cc9",
+    "instrumented_sha256": "f114db134a0f2af61ff90cbda1b2257425748887e93c7482395e335a0f1b6cc9"
+  },
+  {
+    "path": "so3_control/include/so3_control/HGDO.h",
+    "pinned_sha256": "42d26b3d1750f02824ee85ff54ac9942b9b41187de2f963d56936e362b1a2ac5",
+    "instrumented_sha256": "42d26b3d1750f02824ee85ff54ac9942b9b41187de2f963d56936e362b1a2ac5"
+  },
+  {
+    "path": "so3_control/include/so3_control/NetworkControl.h",
+    "pinned_sha256": "473d28cb8fea16831a5fd68955b09b365fd96e256cdbde41ac58d7dbbf30a4c9",
+    "instrumented_sha256": "473d28cb8fea16831a5fd68955b09b365fd96e256cdbde41ac58d7dbbf30a4c9"
+  },
+  {
+    "path": "so3_control/include/so3_control/SO3Control.h",
+    "pinned_sha256": "86ad2fb732f60ffce40e2831e6c1b8ca2a83c39879d18e8a06acf791bbec099e",
+    "instrumented_sha256": "86ad2fb732f60ffce40e2831e6c1b8ca2a83c39879d18e8a06acf791bbec099e"
+  },
+  {
+    "path": "so3_control/include/so3_control/mavros_interface.h",
+    "pinned_sha256": "cbeb5e304fb6294da23026aa437dee09b8b3962f2db7a257c9f4b2b406babff6",
+    "instrumented_sha256": "cbeb5e304fb6294da23026aa437dee09b8b3962f2db7a257c9f4b2b406babff6"
+  },
+  {
+    "path": "so3_control/launch/controller_network.launch.py",
+    "pinned_sha256": "10e0d65115f8977dae1c4f72108355f38d0cefe08aed35ca5aba9e21ee1afe5f",
+    "instrumented_sha256": "10e0d65115f8977dae1c4f72108355f38d0cefe08aed35ca5aba9e21ee1afe5f"
+  },
+  {
+    "path": "so3_control/logger/log_plot.py",
+    "pinned_sha256": "a7e920765806604ca47a782219c0fe0fcde36eb71b68e207b4babe21905fb295",
+    "instrumented_sha256": "a7e920765806604ca47a782219c0fe0fcde36eb71b68e207b4babe21905fb295"
+  },
+  {
+    "path": "so3_control/package.xml",
+    "pinned_sha256": "76117eefde16c70377018dfdf570ee75268392bbda0527a7432e6dfd3b745b68",
+    "instrumented_sha256": "76117eefde16c70377018dfdf570ee75268392bbda0527a7432e6dfd3b745b68"
+  },
+  {
+    "path": "so3_control/src/NetworkControl.cpp",
+    "pinned_sha256": "caafa66758275f2299f66bd0b16a4562b6d7c99eb2e2fcaa25e4e7bb06d826db",
+    "instrumented_sha256": "762b25402796f2d8211b8e35b29f3b5e93db613760ecdf8fee2952c528be5fc4"
+  },
+  {
+    "path": "so3_control/src/SO3Control.cpp",
+    "pinned_sha256": "c614d0f182a14e7b3bf403f857e2d67aa6d5b85146aee7167b4eeb64f2f31393",
+    "instrumented_sha256": "c614d0f182a14e7b3bf403f857e2d67aa6d5b85146aee7167b4eeb64f2f31393"
+  },
+  {
+    "path": "so3_control/src/control_example.cpp",
+    "pinned_sha256": "a6f7fc7e2723d9e931add5dbbecb5e171a6fec33c1ead06f46f8a57ac76309e9",
+    "instrumented_sha256": "a6f7fc7e2723d9e931add5dbbecb5e171a6fec33c1ead06f46f8a57ac76309e9"
+  },
+  {
+    "path": "so3_control/src/network_control_node.cpp",
+    "pinned_sha256": "20cb3343e53ddc7f5dfd7176d175016e109516b640c044ace93937dc5c228e0d",
+    "instrumented_sha256": "20cb3343e53ddc7f5dfd7176d175016e109516b640c044ace93937dc5c228e0d"
+  },
+  {
+    "path": "so3_control/src/so3_control_node.cpp",
+    "pinned_sha256": "15f4b1154068f4bf1d3fd9a73bbcd9385dbe854eb506e816073005421d929e1e",
+    "instrumented_sha256": "15f4b1154068f4bf1d3fd9a73bbcd9385dbe854eb506e816073005421d929e1e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/CMakeLists.txt",
+    "pinned_sha256": "3fb29233d10e6de3fbc795eb055b272324b7e743f9587159c8f96ab619c4436a",
+    "instrumented_sha256": "3fb29233d10e6de3fbc795eb055b272324b7e743f9587159c8f96ab619c4436a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/config/rviz.rviz",
+    "pinned_sha256": "3b6b0ecb19115afa769454b10ef9f9de6956564ea89082bb6d60eda9e542395a",
+    "instrumented_sha256": "3b6b0ecb19115afa769454b10ef9f9de6956564ea89082bb6d60eda9e542395a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/config/uav.dae",
+    "pinned_sha256": "b4bdfc3ef148fbd2282bb7496599ed907fb472318d3b78f7d22168c62eb09635",
+    "instrumented_sha256": "b4bdfc3ef148fbd2282bb7496599ed907fb472318d3b78f7d22168c62eb09635"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/CHANGELOG",
+    "pinned_sha256": "207fa6d0100edba0c3949e391dccd78382369af53eb0bf323c4ddb5074322c63",
+    "instrumented_sha256": "207fa6d0100edba0c3949e391dccd78382369af53eb0bf323c4ddb5074322c63"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/Jamroot",
+    "pinned_sha256": "7d26a90389ed81707cd8329f881494f66d0e823c65cb189a197c662f243250e6",
+    "instrumented_sha256": "7d26a90389ed81707cd8329f881494f66d0e823c65cb189a197c662f243250e6"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/README",
+    "pinned_sha256": "af7299764274a7ad0cee96093986a9e3b37e5471c81db0147f458ea86588abe3",
+    "instrumented_sha256": "af7299764274a7ad0cee96093986a9e3b37e5471c81db0147f458ea86588abe3"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/algebra/array_algebra.hpp",
+    "pinned_sha256": "4fa716011e3be8e3d68e13ef3e7a2a454d443342c9a5c264b25d5e577a6cecdc",
+    "instrumented_sha256": "4fa716011e3be8e3d68e13ef3e7a2a454d443342c9a5c264b25d5e577a6cecdc"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/algebra/default_operations.hpp",
+    "pinned_sha256": "07d7d39201206d0f2b71cd04d9365953649cfcf9d04e50101efafcaee4be4368",
+    "instrumented_sha256": "07d7d39201206d0f2b71cd04d9365953649cfcf9d04e50101efafcaee4be4368"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/algebra/detail/for_each.hpp",
+    "pinned_sha256": "34bfef78a5c6b5f6723e19aeeefe63137f4087f8692d0a0fc2f63124d0d23fe7",
+    "instrumented_sha256": "34bfef78a5c6b5f6723e19aeeefe63137f4087f8692d0a0fc2f63124d0d23fe7"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/algebra/detail/macros.hpp",
+    "pinned_sha256": "b3db874b3a5a153bb4359e0d9706c1882707af941c000fa8e5fd017545372a7a",
+    "instrumented_sha256": "b3db874b3a5a153bb4359e0d9706c1882707af941c000fa8e5fd017545372a7a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/algebra/detail/reduce.hpp",
+    "pinned_sha256": "6864e81356cac8e2c2d8a3c7a088c89e3bb7dc89c82778c9c3a1bb4ebcfb5ce0",
+    "instrumented_sha256": "6864e81356cac8e2c2d8a3c7a088c89e3bb7dc89c82778c9c3a1bb4ebcfb5ce0"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/algebra/fusion_algebra.hpp",
+    "pinned_sha256": "627d41f4c2ac3f58e984bbdfd960a53b3618572b5b83e23c598b32e97e68043d",
+    "instrumented_sha256": "627d41f4c2ac3f58e984bbdfd960a53b3618572b5b83e23c598b32e97e68043d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/algebra/range_algebra.hpp",
+    "pinned_sha256": "b8dcf1bf1875a233c7bd18bfc094809307fb9f4471701615f6cc2a9f17b46208",
+    "instrumented_sha256": "b8dcf1bf1875a233c7bd18bfc094809307fb9f4471701615f6cc2a9f17b46208"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/algebra/vector_space_algebra.hpp",
+    "pinned_sha256": "2640489d29c584b573022549ec5044b888edb2083f35813bef823664fdd85629",
+    "instrumented_sha256": "2640489d29c584b573022549ec5044b888edb2083f35813bef823664fdd85629"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/config.hpp",
+    "pinned_sha256": "902e2c8e487d8b6af1125987e3aa5e038ef77e1d421bd1b1dc3ce31ace55a499",
+    "instrumented_sha256": "902e2c8e487d8b6af1125987e3aa5e038ef77e1d421bd1b1dc3ce31ace55a499"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/external/gsl/gsl_wrapper.hpp",
+    "pinned_sha256": "e642128e1dee86453bf819e2bfa921e1d913714fb35200e8ebd18316aa0dad70",
+    "instrumented_sha256": "e642128e1dee86453bf819e2bfa921e1d913714fb35200e8ebd18316aa0dad70"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/external/mkl/mkl_operations.hpp",
+    "pinned_sha256": "10891c99c603c655863b78f5719518cf87e6607e2d0e6486210eece283e956ca",
+    "instrumented_sha256": "10891c99c603c655863b78f5719518cf87e6607e2d0e6486210eece283e956ca"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/external/mtl4/implicit_euler_mtl4.hpp",
+    "pinned_sha256": "0590dfd498c153dc9e342014c05afb516e07fbf004f51dd161cd898478d163e4",
+    "instrumented_sha256": "0590dfd498c153dc9e342014c05afb516e07fbf004f51dd161cd898478d163e4"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/external/mtl4/mtl4_resize.hpp",
+    "pinned_sha256": "d8b59587a1e03d077543f6316320839ceac3d8da9ef5ea81c9d68cf9391d9a19",
+    "instrumented_sha256": "d8b59587a1e03d077543f6316320839ceac3d8da9ef5ea81c9d68cf9391d9a19"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/external/thrust/thrust_algebra.hpp",
+    "pinned_sha256": "9eaab2cc9388c6b1652cc036d73147a36b4da87fd275e815fcfeccaf1caf471d",
+    "instrumented_sha256": "9eaab2cc9388c6b1652cc036d73147a36b4da87fd275e815fcfeccaf1caf471d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/external/thrust/thrust_operations.hpp",
+    "pinned_sha256": "9a73cdc07927d5f6bfa401a1a91de92f4e3840b8c0d9950a60dbc4c9a6428d63",
+    "instrumented_sha256": "9a73cdc07927d5f6bfa401a1a91de92f4e3840b8c0d9950a60dbc4c9a6428d63"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/external/thrust/thrust_resize.hpp",
+    "pinned_sha256": "2384c63fa9bc72f5d7411d3b0c73ddced817860b34cf00816ccc562a58d05e3c",
+    "instrumented_sha256": "2384c63fa9bc72f5d7411d3b0c73ddced817860b34cf00816ccc562a58d05e3c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/external/vexcl/vexcl_resize.hpp",
+    "pinned_sha256": "b51f21fc755c95e816f972ed3e87ab6f0d4a5bea7c812e5518393324870ad9b3",
+    "instrumented_sha256": "b51f21fc755c95e816f972ed3e87ab6f0d4a5bea7c812e5518393324870ad9b3"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/external/viennacl/viennacl_operations.hpp",
+    "pinned_sha256": "deab978b8a8d9614f1025fdc084542958b0e3234b67def45e67c799ceb4db791",
+    "instrumented_sha256": "deab978b8a8d9614f1025fdc084542958b0e3234b67def45e67c799ceb4db791"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/external/viennacl/viennacl_resize.hpp",
+    "pinned_sha256": "cefcf724e40b4b5cfeb1ad45b8415d7885629010b16b78a810dfc5a7638377ae",
+    "instrumented_sha256": "cefcf724e40b4b5cfeb1ad45b8415d7885629010b16b78a810dfc5a7638377ae"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/integrate/detail/integrate_adaptive.hpp",
+    "pinned_sha256": "03c8e0e00ddf7ea5514455e60bbd5cb3d8f4bf340e0e6b40fbaaad8966b9994a",
+    "instrumented_sha256": "03c8e0e00ddf7ea5514455e60bbd5cb3d8f4bf340e0e6b40fbaaad8966b9994a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/integrate/detail/integrate_const.hpp",
+    "pinned_sha256": "49accc7397d330ac1059b5a5ae83e58ca82abd6a0c5d4cd95d5b1a398a4eae62",
+    "instrumented_sha256": "49accc7397d330ac1059b5a5ae83e58ca82abd6a0c5d4cd95d5b1a398a4eae62"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/integrate/detail/integrate_n_steps.hpp",
+    "pinned_sha256": "dfba8650200ca252376721368c72b100eb5e22a1d19976c15d65920892569d59",
+    "instrumented_sha256": "dfba8650200ca252376721368c72b100eb5e22a1d19976c15d65920892569d59"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/integrate/detail/integrate_times.hpp",
+    "pinned_sha256": "144c9eae3fc0bab931f3e1e7c851290c23d894fb9aec8b29fa50891c50a6c54c",
+    "instrumented_sha256": "144c9eae3fc0bab931f3e1e7c851290c23d894fb9aec8b29fa50891c50a6c54c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/integrate/integrate.hpp",
+    "pinned_sha256": "6c1e60eb9b659dc9e238856390c12f0cf803963759cd80922b5ab5a193ce30d9",
+    "instrumented_sha256": "6c1e60eb9b659dc9e238856390c12f0cf803963759cd80922b5ab5a193ce30d9"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/integrate/integrate_adaptive.hpp",
+    "pinned_sha256": "45c221f392bdf2dd9b8fc8162ef3f1461dfde6c89919cde7284aae5be0f6ea89",
+    "instrumented_sha256": "45c221f392bdf2dd9b8fc8162ef3f1461dfde6c89919cde7284aae5be0f6ea89"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/integrate/integrate_const.hpp",
+    "pinned_sha256": "c3328a231c4dcb7051184895b14ea58191de300ce0be809e58db4afdaa067806",
+    "instrumented_sha256": "c3328a231c4dcb7051184895b14ea58191de300ce0be809e58db4afdaa067806"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/integrate/integrate_n_steps.hpp",
+    "pinned_sha256": "c33ce80bdf5f6c1914a3c7f614c31009a55f65e73184e1509ec8a3c9f8739bff",
+    "instrumented_sha256": "c33ce80bdf5f6c1914a3c7f614c31009a55f65e73184e1509ec8a3c9f8739bff"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/integrate/integrate_times.hpp",
+    "pinned_sha256": "9ec482424d8f8a3cbb5ff3b623c8eae197b3fbf52cb1d919a2d6beb60cd8c946",
+    "instrumented_sha256": "9ec482424d8f8a3cbb5ff3b623c8eae197b3fbf52cb1d919a2d6beb60cd8c946"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/integrate/null_observer.hpp",
+    "pinned_sha256": "85dcf174a498291542a5cba57d7b3cf177882bb6d7d69d7618928168cd9521d6",
+    "instrumented_sha256": "85dcf174a498291542a5cba57d7b3cf177882bb6d7d69d7618928168cd9521d6"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/integrate/observer_collection.hpp",
+    "pinned_sha256": "6579fee0fbfcc9c705c080deb3712ecf0e362985ef302be3342708189af66473",
+    "instrumented_sha256": "6579fee0fbfcc9c705c080deb3712ecf0e362985ef302be3342708189af66473"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/adams_bashforth.hpp",
+    "pinned_sha256": "add1a48f11def0e8296c91bd8bd56243346a1d7c4617af42437fd087c2e2bf4f",
+    "instrumented_sha256": "add1a48f11def0e8296c91bd8bd56243346a1d7c4617af42437fd087c2e2bf4f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/adams_bashforth_moulton.hpp",
+    "pinned_sha256": "c104aa87a715e9fcee595c557f2cfc5599fb07be4ccaff87ba23f4cf0c8c9fdd",
+    "instrumented_sha256": "c104aa87a715e9fcee595c557f2cfc5599fb07be4ccaff87ba23f4cf0c8c9fdd"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/adams_moulton.hpp",
+    "pinned_sha256": "3e5fe0fce1e9607e6aa81afd331c7e27f759b55d02e67e3ed1afa29d0ba4fbb4",
+    "instrumented_sha256": "3e5fe0fce1e9607e6aa81afd331c7e27f759b55d02e67e3ed1afa29d0ba4fbb4"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/base/algebra_stepper_base.hpp",
+    "pinned_sha256": "f4862507b86d649e4f54ea316832cdf26c2c11ca250469f89181ce8f1d9f7444",
+    "instrumented_sha256": "f4862507b86d649e4f54ea316832cdf26c2c11ca250469f89181ce8f1d9f7444"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/base/explicit_error_stepper_base.hpp",
+    "pinned_sha256": "d5da62ce87eb2346c4c4d62858affd582f907591ea2e861f34838912c0ce532c",
+    "instrumented_sha256": "d5da62ce87eb2346c4c4d62858affd582f907591ea2e861f34838912c0ce532c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/base/explicit_error_stepper_fsal_base.hpp",
+    "pinned_sha256": "ba0621f4ab4930b75d8545f1c7ddf82da5b5dd63476e43b597097b261b37c171",
+    "instrumented_sha256": "ba0621f4ab4930b75d8545f1c7ddf82da5b5dd63476e43b597097b261b37c171"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/base/explicit_stepper_base.hpp",
+    "pinned_sha256": "f042e51003beeb791af352e7da8747feefb36cbee7f6243910aaefe340628182",
+    "instrumented_sha256": "f042e51003beeb791af352e7da8747feefb36cbee7f6243910aaefe340628182"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/base/symplectic_rkn_stepper_base.hpp",
+    "pinned_sha256": "854dfd968f5d3e90fd26ab1d0db94da4e15db39f730c191c75927267ee4ddc3c",
+    "instrumented_sha256": "854dfd968f5d3e90fd26ab1d0db94da4e15db39f730c191c75927267ee4ddc3c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/bulirsch_stoer.hpp",
+    "pinned_sha256": "c89c9bd867fcbbfe27a386775cd7a8165e18b956a2ef397ef3c56d2c72a1bfdd",
+    "instrumented_sha256": "c89c9bd867fcbbfe27a386775cd7a8165e18b956a2ef397ef3c56d2c72a1bfdd"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/bulirsch_stoer_dense_out.hpp",
+    "pinned_sha256": "5b85b3cde7bdd1bf013e6625d1a9c079fbaef8f69cf5d42966056e1ac9a96850",
+    "instrumented_sha256": "5b85b3cde7bdd1bf013e6625d1a9c079fbaef8f69cf5d42966056e1ac9a96850"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/controlled_runge_kutta.hpp",
+    "pinned_sha256": "df7becd66949baefe9b49147ba202f68c50a001427e942d10e56d41e5f3ab0ef",
+    "instrumented_sha256": "df7becd66949baefe9b49147ba202f68c50a001427e942d10e56d41e5f3ab0ef"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/controlled_step_result.hpp",
+    "pinned_sha256": "1aa1b0ac8efb326c95aaa3ccbd081410b543f0e85e1e745e1eb65d5b49c3cdde",
+    "instrumented_sha256": "1aa1b0ac8efb326c95aaa3ccbd081410b543f0e85e1e745e1eb65d5b49c3cdde"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/dense_output_runge_kutta.hpp",
+    "pinned_sha256": "cb9505e8eb619e81655c835d22ee28c1da1b3c91967b073644e1e40b5e3c2246",
+    "instrumented_sha256": "cb9505e8eb619e81655c835d22ee28c1da1b3c91967b073644e1e40b5e3c2246"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/detail/adams_bashforth_call_algebra.hpp",
+    "pinned_sha256": "a64024dec404f59088f0cce51f3f91b997834f560cb6ea5abb4b350424528283",
+    "instrumented_sha256": "a64024dec404f59088f0cce51f3f91b997834f560cb6ea5abb4b350424528283"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/detail/adams_bashforth_coefficients.hpp",
+    "pinned_sha256": "00c0d81d4180cb8837c3413eca2cfb02044ece228820ad79fb27ca0ba1f5bb95",
+    "instrumented_sha256": "00c0d81d4180cb8837c3413eca2cfb02044ece228820ad79fb27ca0ba1f5bb95"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/detail/adams_moulton_call_algebra.hpp",
+    "pinned_sha256": "d8189c9e6a7c034bfafdfd18097ced9df0fa9b9af63e5427246a74864827f1e1",
+    "instrumented_sha256": "d8189c9e6a7c034bfafdfd18097ced9df0fa9b9af63e5427246a74864827f1e1"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/detail/adams_moulton_coefficients.hpp",
+    "pinned_sha256": "066e7cca7c0239476439701faf4b45c6f3efe241189607577872a01f71178917",
+    "instrumented_sha256": "066e7cca7c0239476439701faf4b45c6f3efe241189607577872a01f71178917"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/detail/generic_rk_algorithm.hpp",
+    "pinned_sha256": "40ec8813a66e0d8343f9e7a5c98bbef263ebbcdccbfe78255acf86e75d28950d",
+    "instrumented_sha256": "40ec8813a66e0d8343f9e7a5c98bbef263ebbcdccbfe78255acf86e75d28950d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/detail/generic_rk_call_algebra.hpp",
+    "pinned_sha256": "dee6726a7a54a11d7d7848745bdbe39ad2e6960ab4a6f1d49aa7a426bf5279e7",
+    "instrumented_sha256": "dee6726a7a54a11d7d7848745bdbe39ad2e6960ab4a6f1d49aa7a426bf5279e7"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/detail/generic_rk_operations.hpp",
+    "pinned_sha256": "62a51da78b3770e49656d938a8b5d51922447de0c90032b24e298ed17ff5cfbb",
+    "instrumented_sha256": "62a51da78b3770e49656d938a8b5d51922447de0c90032b24e298ed17ff5cfbb"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/detail/rotating_buffer.hpp",
+    "pinned_sha256": "2a9d840be4db2163fd8118b0b1da1841a6da007088e2f566584405d70591a4b2",
+    "instrumented_sha256": "2a9d840be4db2163fd8118b0b1da1841a6da007088e2f566584405d70591a4b2"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/euler.hpp",
+    "pinned_sha256": "ba722419be7f99a2f03845b2ab85f2559b758c362ef4782fc70bd57b3aabb1cd",
+    "instrumented_sha256": "ba722419be7f99a2f03845b2ab85f2559b758c362ef4782fc70bd57b3aabb1cd"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/explicit_error_generic_rk.hpp",
+    "pinned_sha256": "572483e1356c8cfd4de12606f011f4aa512a815e1321cf0d46ee2ab252967185",
+    "instrumented_sha256": "572483e1356c8cfd4de12606f011f4aa512a815e1321cf0d46ee2ab252967185"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/explicit_generic_rk.hpp",
+    "pinned_sha256": "9e300e1eba20ed3694d812c8cdcfdd24f615fdbd4fef8e4fc7095c75eef901e3",
+    "instrumented_sha256": "9e300e1eba20ed3694d812c8cdcfdd24f615fdbd4fef8e4fc7095c75eef901e3"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/generation/generation_controlled_runge_kutta.hpp",
+    "pinned_sha256": "b0782fdff98f5bef703bf9f091328ca5fa068d6462f8fe8f3965ab716600cede",
+    "instrumented_sha256": "b0782fdff98f5bef703bf9f091328ca5fa068d6462f8fe8f3965ab716600cede"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/generation/generation_dense_output_runge_kutta.hpp",
+    "pinned_sha256": "a298fe2aa95613dd050e35b28c1630e8791343b02dc80c95968ddb8c922b712f",
+    "instrumented_sha256": "a298fe2aa95613dd050e35b28c1630e8791343b02dc80c95968ddb8c922b712f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/generation/generation_rosenbrock4.hpp",
+    "pinned_sha256": "bfa7da68c2aec43e1d39f6c8c02d698bf9301e83939b0cf3c498ab995e7fe8b8",
+    "instrumented_sha256": "bfa7da68c2aec43e1d39f6c8c02d698bf9301e83939b0cf3c498ab995e7fe8b8"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/generation/generation_runge_kutta_cash_karp54.hpp",
+    "pinned_sha256": "7de399b311233ce010fba46d59662f365db7aacfc67c9ec1286efa3756373641",
+    "instrumented_sha256": "7de399b311233ce010fba46d59662f365db7aacfc67c9ec1286efa3756373641"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/generation/generation_runge_kutta_cash_karp54_classic.hpp",
+    "pinned_sha256": "73815d00caad87341d600c5f003f29022a748fce65be1c2ed02bc77901e3b49b",
+    "instrumented_sha256": "73815d00caad87341d600c5f003f29022a748fce65be1c2ed02bc77901e3b49b"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/generation/generation_runge_kutta_dopri5.hpp",
+    "pinned_sha256": "ae34f5121c053d9e5b2c507ea4b42391b4ad66374cd1b712f08e6b7b2aba1c5d",
+    "instrumented_sha256": "ae34f5121c053d9e5b2c507ea4b42391b4ad66374cd1b712f08e6b7b2aba1c5d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/generation/generation_runge_kutta_fehlberg78.hpp",
+    "pinned_sha256": "0284a78259f4add895a368b4365d30ed5de1eb8213a01e3d251282a9a01e98fe",
+    "instrumented_sha256": "0284a78259f4add895a368b4365d30ed5de1eb8213a01e3d251282a9a01e98fe"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/generation/make_controlled.hpp",
+    "pinned_sha256": "5d6461d331d9e80a3c31453837fc95be9b6ba1f1c94172b4208ba16a2967506b",
+    "instrumented_sha256": "5d6461d331d9e80a3c31453837fc95be9b6ba1f1c94172b4208ba16a2967506b"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/generation/make_dense_output.hpp",
+    "pinned_sha256": "b1dfd2ee5373d881a7f5ac761319b9c2f6aea97e81b7a3ce352427fa5c06b3ec",
+    "instrumented_sha256": "b1dfd2ee5373d881a7f5ac761319b9c2f6aea97e81b7a3ce352427fa5c06b3ec"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/generation.hpp",
+    "pinned_sha256": "7161383a49e062b0f69b149c2d77e3006791fb01e193f820910d4e236cef74e5",
+    "instrumented_sha256": "7161383a49e062b0f69b149c2d77e3006791fb01e193f820910d4e236cef74e5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/implicit_euler.hpp",
+    "pinned_sha256": "07a7e48dc8bf9fd41e696d3ed0ddb12c59c8ca987a819a6028bc0e2c5543ccc4",
+    "instrumented_sha256": "07a7e48dc8bf9fd41e696d3ed0ddb12c59c8ca987a819a6028bc0e2c5543ccc4"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/modified_midpoint.hpp",
+    "pinned_sha256": "ebb6327905f7ee618e582452a6c11dfb8896c506f3dde7685def6398f519e51c",
+    "instrumented_sha256": "ebb6327905f7ee618e582452a6c11dfb8896c506f3dde7685def6398f519e51c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/rosenbrock4.hpp",
+    "pinned_sha256": "84a60464e21725b5534e3872547ba6070607b1534509997f6cd1386237bb8dd9",
+    "instrumented_sha256": "84a60464e21725b5534e3872547ba6070607b1534509997f6cd1386237bb8dd9"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/rosenbrock4_controller.hpp",
+    "pinned_sha256": "bcbfc7b9c25fe63e2ecd23c2ce6bf90bca8752f26db80c43571aaf676b39f35d",
+    "instrumented_sha256": "bcbfc7b9c25fe63e2ecd23c2ce6bf90bca8752f26db80c43571aaf676b39f35d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/rosenbrock4_dense_output.hpp",
+    "pinned_sha256": "ee58680bfe50c088138cae64f84fc199f9d0cc1700062585d9d4bbc4211a0a31",
+    "instrumented_sha256": "ee58680bfe50c088138cae64f84fc199f9d0cc1700062585d9d4bbc4211a0a31"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/runge_kutta4.hpp",
+    "pinned_sha256": "bf98addbcaae0210f01f65d33409dc66694eacfd50788efa578264beb9d000c9",
+    "instrumented_sha256": "bf98addbcaae0210f01f65d33409dc66694eacfd50788efa578264beb9d000c9"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/runge_kutta4_classic.hpp",
+    "pinned_sha256": "dd08a6ef63b75661c8411fa8dee500076909d72a535cc374f545e9f20b8c34c9",
+    "instrumented_sha256": "dd08a6ef63b75661c8411fa8dee500076909d72a535cc374f545e9f20b8c34c9"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/runge_kutta_cash_karp54.hpp",
+    "pinned_sha256": "d86c7cb4b4ea542f0ce2294a2cb882209b762b4c1e4e6642670eca34b85b6f81",
+    "instrumented_sha256": "d86c7cb4b4ea542f0ce2294a2cb882209b762b4c1e4e6642670eca34b85b6f81"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/runge_kutta_cash_karp54_classic.hpp",
+    "pinned_sha256": "a536a51189d0e5cd04c84aa09ebefe324d4d9ce42bfc643f73aab0cf5ed18203",
+    "instrumented_sha256": "a536a51189d0e5cd04c84aa09ebefe324d4d9ce42bfc643f73aab0cf5ed18203"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/runge_kutta_dopri5.hpp",
+    "pinned_sha256": "e58977beadf194b508ec2f545eb8279ffad8945715a4b4c33c3ea61128f3f433",
+    "instrumented_sha256": "e58977beadf194b508ec2f545eb8279ffad8945715a4b4c33c3ea61128f3f433"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/runge_kutta_fehlberg78.hpp",
+    "pinned_sha256": "81291f3c797163ab3782f9d5f0b102e58c011753011d1df983e775a593d8e7be",
+    "instrumented_sha256": "81291f3c797163ab3782f9d5f0b102e58c011753011d1df983e775a593d8e7be"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/stepper_categories.hpp",
+    "pinned_sha256": "065740d1da29580bccba3821b236aba80d55dafc3d648796ea67778b928e6f99",
+    "instrumented_sha256": "065740d1da29580bccba3821b236aba80d55dafc3d648796ea67778b928e6f99"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/symplectic_euler.hpp",
+    "pinned_sha256": "16bec5932473e3858baa799ff0a260fdc7fe423d5f636e9569482037630b25f5",
+    "instrumented_sha256": "16bec5932473e3858baa799ff0a260fdc7fe423d5f636e9569482037630b25f5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/symplectic_rkn_sb3a_m4_mclachlan.hpp",
+    "pinned_sha256": "597863fdf8718a73dd40caf89339893eb256dae328d4c6db7d553f17156eb8b6",
+    "instrumented_sha256": "597863fdf8718a73dd40caf89339893eb256dae328d4c6db7d553f17156eb8b6"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/stepper/symplectic_rkn_sb3a_mclachlan.hpp",
+    "pinned_sha256": "85ad54e241db186b3b1726c594485129eca0682cc8e10f9790c0fc3fb031b5ec",
+    "instrumented_sha256": "85ad54e241db186b3b1726c594485129eca0682cc8e10f9790c0fc3fb031b5ec"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/bind.hpp",
+    "pinned_sha256": "15cd8b44bcb47ea33314d16d8cfddb237441b704cc581081a1fa0f5e566ef295",
+    "instrumented_sha256": "15cd8b44bcb47ea33314d16d8cfddb237441b704cc581081a1fa0f5e566ef295"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/copy.hpp",
+    "pinned_sha256": "8a08be6f87bb3645957e6449c3114f1867f91f70011d7da7d9c9758cbd782ece",
+    "instrumented_sha256": "8a08be6f87bb3645957e6449c3114f1867f91f70011d7da7d9c9758cbd782ece"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/detail/is_range.hpp",
+    "pinned_sha256": "114e643bd5ac6d1a220a056ed9a64c2bb2e2714db40d6eb29b1ba80c20cf6b52",
+    "instrumented_sha256": "114e643bd5ac6d1a220a056ed9a64c2bb2e2714db40d6eb29b1ba80c20cf6b52"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/detail/less_with_sign.hpp",
+    "pinned_sha256": "150ffb2e0ae1ebb8c49c92c65d041fe8ed9995a92bb17ce86b780fb72aca0a67",
+    "instrumented_sha256": "150ffb2e0ae1ebb8c49c92c65d041fe8ed9995a92bb17ce86b780fb72aca0a67"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/is_pair.hpp",
+    "pinned_sha256": "160444a291ed4325341f8feca5d9194905c9f4bae54160df494a29244be4d7a2",
+    "instrumented_sha256": "160444a291ed4325341f8feca5d9194905c9f4bae54160df494a29244be4d7a2"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/is_resizeable.hpp",
+    "pinned_sha256": "177c62e9eaba90e21e7b0bc5e1a6b09b3beaf8adbe956963cf585d7d141bc24f",
+    "instrumented_sha256": "177c62e9eaba90e21e7b0bc5e1a6b09b3beaf8adbe956963cf585d7d141bc24f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/resize.hpp",
+    "pinned_sha256": "d09929082c1a3c8ca0adcad87de3615b290ec11823d05e1014dd63fbc485d2b6",
+    "instrumented_sha256": "d09929082c1a3c8ca0adcad87de3615b290ec11823d05e1014dd63fbc485d2b6"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/resizer.hpp",
+    "pinned_sha256": "e30707a8fb4e5b3ad601d208c5e59b4856a8eb9c82c66b3058f95625b5c4b16e",
+    "instrumented_sha256": "e30707a8fb4e5b3ad601d208c5e59b4856a8eb9c82c66b3058f95625b5c4b16e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/same_instance.hpp",
+    "pinned_sha256": "07326add84273441a4115461c638cbd3fe51b0a8730c7adf28856e9722ae5a6b",
+    "instrumented_sha256": "07326add84273441a4115461c638cbd3fe51b0a8730c7adf28856e9722ae5a6b"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/same_size.hpp",
+    "pinned_sha256": "25bdf11d377cfe804e304a472eaaa2f70035e3300931a4d54336947499ae7c27",
+    "instrumented_sha256": "25bdf11d377cfe804e304a472eaaa2f70035e3300931a4d54336947499ae7c27"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/state_wrapper.hpp",
+    "pinned_sha256": "36ef3705cc610df723fabb16a0f7a55e95061f7db243eeccc2ab2285b60c2ad3",
+    "instrumented_sha256": "36ef3705cc610df723fabb16a0f7a55e95061f7db243eeccc2ab2285b60c2ad3"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/ublas_wrapper.hpp",
+    "pinned_sha256": "90f74494464d27ef18b45e66bc32a94385e9127a4459339eddeb6ff0a430d25d",
+    "instrumented_sha256": "90f74494464d27ef18b45e66bc32a94385e9127a4459339eddeb6ff0a430d25d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/unit_helper.hpp",
+    "pinned_sha256": "1cf793cccc73d4f9c2b5c2535538b42ae63b8fe47a9b3352dc5da932dce7c51a",
+    "instrumented_sha256": "1cf793cccc73d4f9c2b5c2535538b42ae63b8fe47a9b3352dc5da932dce7c51a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/util/unwrap_reference.hpp",
+    "pinned_sha256": "7fc7fe0c073a029a8ea595f343f040b761a4e4f947bd2f65f0042240b284468d",
+    "instrumented_sha256": "7fc7fe0c073a029a8ea595f343f040b761a4e4f947bd2f65f0042240b284468d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint/version.hpp",
+    "pinned_sha256": "598e3ee2035aa7a878b58d67ad07caf5b89010aa4064c1a76961f0a126a3b4e7",
+    "instrumented_sha256": "598e3ee2035aa7a878b58d67ad07caf5b89010aa4064c1a76961f0a126a3b4e7"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/boost/numeric/odeint.hpp",
+    "pinned_sha256": "187a229cf1a66306e9b9fd7338c5f5085501ad3f7cba88c689b17179e3dd75d0",
+    "instrumented_sha256": "187a229cf1a66306e9b9fd7338c5f5085501ad3f7cba88c689b17179e3dd75d0"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/Jamfile.v2",
+    "pinned_sha256": "27bb8f3d146cdef7bb79ab16a80ae36e4f417a7c8356a14d190261c79960b063",
+    "instrumented_sha256": "27bb8f3d146cdef7bb79ab16a80ae36e4f417a7c8356a14d190261c79960b063"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/acknowledgements.qbk",
+    "pinned_sha256": "b2b239fc5d2993ebd4df79654d6c7af8adbb55ffb381fdc90b3367d5e31f4847",
+    "instrumented_sha256": "b2b239fc5d2993ebd4df79654d6c7af8adbb55ffb381fdc90b3367d5e31f4847"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/concepts/controlled_stepper.qbk",
+    "pinned_sha256": "49c20433ec4349580fe4fcfc2c96deffd52fded2dac3dd08520f675849276c1a",
+    "instrumented_sha256": "49c20433ec4349580fe4fcfc2c96deffd52fded2dac3dd08520f675849276c1a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/concepts/dense_output_stepper.qbk",
+    "pinned_sha256": "c020275358df998349dd78d8d4e77f41ffa0995a0680c1efcfb61ee91f6e6057",
+    "instrumented_sha256": "c020275358df998349dd78d8d4e77f41ffa0995a0680c1efcfb61ee91f6e6057"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/concepts/error_stepper.qbk",
+    "pinned_sha256": "db78e586a7fb3315aa0bc7846fdf04a6928d7773c1718e14c5cdd9299369c6c5",
+    "instrumented_sha256": "db78e586a7fb3315aa0bc7846fdf04a6928d7773c1718e14c5cdd9299369c6c5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/concepts/implicit_system.qbk",
+    "pinned_sha256": "69698f4decc1385fbd878938c31ebc00a68467f11323112c1494e72d66668f7d",
+    "instrumented_sha256": "69698f4decc1385fbd878938c31ebc00a68467f11323112c1494e72d66668f7d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/concepts/state_algebra_operations.qbk",
+    "pinned_sha256": "3bf586ebeb6f358fd0080e69d8e811ce2d2ab9e628a951924ce8d4b532b09ff7",
+    "instrumented_sha256": "3bf586ebeb6f358fd0080e69d8e811ce2d2ab9e628a951924ce8d4b532b09ff7"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/concepts/state_wrapper.qbk",
+    "pinned_sha256": "2f5e70073bfa475ed3b669ba694081c0133058d2c50b74b8439f448dd9445ba9",
+    "instrumented_sha256": "2f5e70073bfa475ed3b669ba694081c0133058d2c50b74b8439f448dd9445ba9"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/concepts/stepper.qbk",
+    "pinned_sha256": "21e877c5c28baffe3255030084ca5ba02f0eca00a9025a89927ad7deb320000e",
+    "instrumented_sha256": "21e877c5c28baffe3255030084ca5ba02f0eca00a9025a89927ad7deb320000e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/concepts/symplectic_system.qbk",
+    "pinned_sha256": "0b2ca5bb34616c282721ada4a2edf003aba2fc27ec13b7bdd187cc1a5885d6af",
+    "instrumented_sha256": "0b2ca5bb34616c282721ada4a2edf003aba2fc27ec13b7bdd187cc1a5885d6af"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/concepts/system.qbk",
+    "pinned_sha256": "00c07ce2d52bfaaa3967fd8bd5a8aa7c8ea78581616edfb80b4787c16a060451",
+    "instrumented_sha256": "00c07ce2d52bfaaa3967fd8bd5a8aa7c8ea78581616edfb80b4787c16a060451"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/concepts.qbk",
+    "pinned_sha256": "f083d35e6341a504ecda88b7c7bb32836a2aaf217bb40309bf3ca6fcadac46f3",
+    "instrumented_sha256": "f083d35e6341a504ecda88b7c7bb32836a2aaf217bb40309bf3ca6fcadac46f3"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/controlled_stepper_table.qbk",
+    "pinned_sha256": "5ff415059cda142cf0046175c289f3664c43323641e8c5d6b3b74b91e1c7a9b3",
+    "instrumented_sha256": "5ff415059cda142cf0046175c289f3664c43323641e8c5d6b3b74b91e1c7a9b3"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/details.qbk",
+    "pinned_sha256": "bf09fc5900552c3c775f89b76844700398ea9a20d6f6066d8c3ee073aba7cb34",
+    "instrumented_sha256": "bf09fc5900552c3c775f89b76844700398ea9a20d6f6066d8c3ee073aba7cb34"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/details_bind_member_functions.qbk",
+    "pinned_sha256": "fd83c5d11c6da8f25a98ac3dc452b5e1f97610a6a7f83cb8772ce9f6535067e5",
+    "instrumented_sha256": "fd83c5d11c6da8f25a98ac3dc452b5e1f97610a6a7f83cb8772ce9f6535067e5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/details_boost_range.qbk",
+    "pinned_sha256": "c241d52aa52699c86bc02435e62de1ec95b1b088bd4135f1b8d1ce347a504d04",
+    "instrumented_sha256": "c241d52aa52699c86bc02435e62de1ec95b1b088bd4135f1b8d1ce347a504d04"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/details_boost_ref.qbk",
+    "pinned_sha256": "09e555d8979603fe8838f3b85e4611febf2f0c12663cc8ccc3c5bff74783ad10",
+    "instrumented_sha256": "09e555d8979603fe8838f3b85e4611febf2f0c12663cc8ccc3c5bff74783ad10"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/details_generation_functions.qbk",
+    "pinned_sha256": "549e11f3b06e98bb479fbd13a9c8663ab465c3d4eab58edf1050700ac428e3f8",
+    "instrumented_sha256": "549e11f3b06e98bb479fbd13a9c8663ab465c3d4eab58edf1050700ac428e3f8"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/details_integrate_functions.qbk",
+    "pinned_sha256": "c64aad74445f1b20ab730a60ed0b96b05caf1d853cd51713441fb43dbcb584e7",
+    "instrumented_sha256": "c64aad74445f1b20ab730a60ed0b96b05caf1d853cd51713441fb43dbcb584e7"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/details_state_types_algebras_operations.qbk",
+    "pinned_sha256": "0d4f2a5334da63854b84fad51c9e2a27f8e99406ab9aa8110cd63d584a7227a5",
+    "instrumented_sha256": "0d4f2a5334da63854b84fad51c9e2a27f8e99406ab9aa8110cd63d584a7227a5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/details_steppers.qbk",
+    "pinned_sha256": "78269552813bdfae97a75b31b0fb7c8f835b9082f41fb562569bb93448101cab",
+    "instrumented_sha256": "78269552813bdfae97a75b31b0fb7c8f835b9082f41fb562569bb93448101cab"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/examples_table.qbk",
+    "pinned_sha256": "0b0478b5f7cdb11646b9314c15d6b19deae9f96514e487ee40cccd81cee91193",
+    "instrumented_sha256": "0b0478b5f7cdb11646b9314c15d6b19deae9f96514e487ee40cccd81cee91193"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/getting_started.qbk",
+    "pinned_sha256": "c992873a6b0aa32806836e1d6cb809b2e91a850fb2f7df3c596d573b10214c66",
+    "instrumented_sha256": "c992873a6b0aa32806836e1d6cb809b2e91a850fb2f7df3c596d573b10214c66"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/boostbook.css",
+    "pinned_sha256": "9bc10c5cd709f56dfd555adc53ecc3a8c21fb643729c522a63d693be62d7c9cf",
+    "instrumented_sha256": "9bc10c5cd709f56dfd555adc53ecc3a8c21fb643729c522a63d693be62d7c9cf"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/alert.png",
+    "pinned_sha256": "51e8749aa82b71f721983b50b0f9678b689def96b5ef4af2de4b5be5dcbd34b4",
+    "instrumented_sha256": "51e8749aa82b71f721983b50b0f9678b689def96b5ef4af2de4b5be5dcbd34b4"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/blank.png",
+    "pinned_sha256": "405a1291d17d2dbe9e9466e954bd6eb4003ea548e1e54bb5e08618c4634a0712",
+    "instrumented_sha256": "405a1291d17d2dbe9e9466e954bd6eb4003ea548e1e54bb5e08618c4634a0712"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/1.png",
+    "pinned_sha256": "dfe2250d81240b45c240bd0ddee8a3c46c06718dd7b099a92bc270e3a00bb5f2",
+    "instrumented_sha256": "dfe2250d81240b45c240bd0ddee8a3c46c06718dd7b099a92bc270e3a00bb5f2"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/1.svg",
+    "pinned_sha256": "11a2e118a945d92d02d21258b26bf992b4aa1bd81fd4f92d5595342cdeb3e19f",
+    "instrumented_sha256": "11a2e118a945d92d02d21258b26bf992b4aa1bd81fd4f92d5595342cdeb3e19f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/10.png",
+    "pinned_sha256": "5cfff3548a0daa8f9ae802c1af4915d4d935bbdfd16a1d62511a8fc78c17d569",
+    "instrumented_sha256": "5cfff3548a0daa8f9ae802c1af4915d4d935bbdfd16a1d62511a8fc78c17d569"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/10.svg",
+    "pinned_sha256": "48dc83d59cc2968c4c80f453d6931a2ac36e7365003cfe6f07d86c211b973bd9",
+    "instrumented_sha256": "48dc83d59cc2968c4c80f453d6931a2ac36e7365003cfe6f07d86c211b973bd9"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/11.png",
+    "pinned_sha256": "2040079d483c48071e2d8554fc20efe42d0cc873b0169fcdfbf8c73d56d498b6",
+    "instrumented_sha256": "2040079d483c48071e2d8554fc20efe42d0cc873b0169fcdfbf8c73d56d498b6"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/11.svg",
+    "pinned_sha256": "a688e11a55a4b6d38531c56eaf3ad10f21b3b93efce438a36d023461a6481b87",
+    "instrumented_sha256": "a688e11a55a4b6d38531c56eaf3ad10f21b3b93efce438a36d023461a6481b87"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/12.png",
+    "pinned_sha256": "f56e1a41223ab9f4da3f7ebd5b445bf3d4193501c0d8c69bc0e24066ea1e52de",
+    "instrumented_sha256": "f56e1a41223ab9f4da3f7ebd5b445bf3d4193501c0d8c69bc0e24066ea1e52de"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/12.svg",
+    "pinned_sha256": "c9cda834b31d516c0037cdff6487d6b7997eac1bde1cc8d2d2b1b7c19412ed5e",
+    "instrumented_sha256": "c9cda834b31d516c0037cdff6487d6b7997eac1bde1cc8d2d2b1b7c19412ed5e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/13.png",
+    "pinned_sha256": "a1f9d416c82b3a5625916250124a1a721d7979ed0bd39cd99f0380eb8dfe215f",
+    "instrumented_sha256": "a1f9d416c82b3a5625916250124a1a721d7979ed0bd39cd99f0380eb8dfe215f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/13.svg",
+    "pinned_sha256": "61c86c29ef60230e8fdba1c6a5a6d422945fc6a7880c6deeb3074eb4a96ff68f",
+    "instrumented_sha256": "61c86c29ef60230e8fdba1c6a5a6d422945fc6a7880c6deeb3074eb4a96ff68f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/14.png",
+    "pinned_sha256": "18890c3cb047f54aca4ae35e16eb8fe55855390d84f5819e9f5f4c54e64ba240",
+    "instrumented_sha256": "18890c3cb047f54aca4ae35e16eb8fe55855390d84f5819e9f5f4c54e64ba240"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/14.svg",
+    "pinned_sha256": "d1fae5d438c33909d34190ce684e1f646420c7cafd402008a6b251e1b0910e76",
+    "instrumented_sha256": "d1fae5d438c33909d34190ce684e1f646420c7cafd402008a6b251e1b0910e76"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/15.png",
+    "pinned_sha256": "e54eed6e14bfb67ec4b660c6aaad1542a2bee2fb208c474789ed5ab5c72336d3",
+    "instrumented_sha256": "e54eed6e14bfb67ec4b660c6aaad1542a2bee2fb208c474789ed5ab5c72336d3"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/15.svg",
+    "pinned_sha256": "0563f30bacef9fa713949eaefeca4ecff9b45fdb0fe6b6ec64d9dd81fc69e0f2",
+    "instrumented_sha256": "0563f30bacef9fa713949eaefeca4ecff9b45fdb0fe6b6ec64d9dd81fc69e0f2"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/16.svg",
+    "pinned_sha256": "907275144601233158275428fc3f886d3c501f939d62b296e352dcae40bb53f9",
+    "instrumented_sha256": "907275144601233158275428fc3f886d3c501f939d62b296e352dcae40bb53f9"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/17.svg",
+    "pinned_sha256": "ab2430679d33a3195599e927cb590afb68bae35fe81a33e6f4fa3ddb788cb335",
+    "instrumented_sha256": "ab2430679d33a3195599e927cb590afb68bae35fe81a33e6f4fa3ddb788cb335"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/18.svg",
+    "pinned_sha256": "afae58250fa5bb92656ddd486b45d6007f2eb9c6d12714e539c1006eb393360a",
+    "instrumented_sha256": "afae58250fa5bb92656ddd486b45d6007f2eb9c6d12714e539c1006eb393360a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/19.svg",
+    "pinned_sha256": "ed446cebcaafb93b3b5823010fa2acffcac982d32cde77c9639593c6a3b2c8b8",
+    "instrumented_sha256": "ed446cebcaafb93b3b5823010fa2acffcac982d32cde77c9639593c6a3b2c8b8"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/2.png",
+    "pinned_sha256": "2c1376f5481465c05dca338cbd36afcedf271f0ecd141e6fe2eef532f624dd18",
+    "instrumented_sha256": "2c1376f5481465c05dca338cbd36afcedf271f0ecd141e6fe2eef532f624dd18"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/2.svg",
+    "pinned_sha256": "580fd69cfe2e009ae6f6a4d8055f23ceae8f9b8f70c48888c0870575cfd3bd23",
+    "instrumented_sha256": "580fd69cfe2e009ae6f6a4d8055f23ceae8f9b8f70c48888c0870575cfd3bd23"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/20.svg",
+    "pinned_sha256": "c245eaaf55abb47b50eec0fd1e734766d54480befb37368bd788378dc772f348",
+    "instrumented_sha256": "c245eaaf55abb47b50eec0fd1e734766d54480befb37368bd788378dc772f348"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/21.svg",
+    "pinned_sha256": "454046357ae9f6fe58e428b3392481f63b19d4124edf8a8e4be29fca526aad55",
+    "instrumented_sha256": "454046357ae9f6fe58e428b3392481f63b19d4124edf8a8e4be29fca526aad55"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/22.svg",
+    "pinned_sha256": "283302fb83e70941d2ef5829a82fd40cbdac95f706b943cf702d4563c4cd6b17",
+    "instrumented_sha256": "283302fb83e70941d2ef5829a82fd40cbdac95f706b943cf702d4563c4cd6b17"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/23.svg",
+    "pinned_sha256": "730c85d96a14b370dedb62ea0d4897f8508b0712f0a5b5a2bd268a623d3f551a",
+    "instrumented_sha256": "730c85d96a14b370dedb62ea0d4897f8508b0712f0a5b5a2bd268a623d3f551a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/24.svg",
+    "pinned_sha256": "e1fda58d0d4eeb62eb790f7e23594eac460db03a2d2373bfd13e94860dcf38b7",
+    "instrumented_sha256": "e1fda58d0d4eeb62eb790f7e23594eac460db03a2d2373bfd13e94860dcf38b7"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/25.svg",
+    "pinned_sha256": "c5bec41cf09f196558dd562dc223fade4c6de35cb01846dc7decb7a9db4e13df",
+    "instrumented_sha256": "c5bec41cf09f196558dd562dc223fade4c6de35cb01846dc7decb7a9db4e13df"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/26.svg",
+    "pinned_sha256": "9e3641ed276a521c02d7947dcc1f6053298a26e2f6c4815563cfa2aa36a0902e",
+    "instrumented_sha256": "9e3641ed276a521c02d7947dcc1f6053298a26e2f6c4815563cfa2aa36a0902e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/27.svg",
+    "pinned_sha256": "24da4b75797e1df0fd1c01d94c7e588ae2a23cb37dd617ead1977011ff2d56b2",
+    "instrumented_sha256": "24da4b75797e1df0fd1c01d94c7e588ae2a23cb37dd617ead1977011ff2d56b2"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/28.svg",
+    "pinned_sha256": "cafadb57b1d5701a8f48cee5960f4cb12dbff5dc12bff2ceace2f5a10e02e6e3",
+    "instrumented_sha256": "cafadb57b1d5701a8f48cee5960f4cb12dbff5dc12bff2ceace2f5a10e02e6e3"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/29.svg",
+    "pinned_sha256": "90048fff3fa8f0f662e85a5ab5f4ce9c37107ced3f7e328506ba11fcd9631703",
+    "instrumented_sha256": "90048fff3fa8f0f662e85a5ab5f4ce9c37107ced3f7e328506ba11fcd9631703"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/3.png",
+    "pinned_sha256": "56a37168c308b644e57bee033a531cf4eb74683431cef384ba9d3927eb893780",
+    "instrumented_sha256": "56a37168c308b644e57bee033a531cf4eb74683431cef384ba9d3927eb893780"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/3.svg",
+    "pinned_sha256": "aee9cfdce84f534199885405d90f980d294fff3ad065da380c8696a992ba40cd",
+    "instrumented_sha256": "aee9cfdce84f534199885405d90f980d294fff3ad065da380c8696a992ba40cd"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/30.svg",
+    "pinned_sha256": "f697360cd82919d15fd6b3f8b9bddc7fadbb0609e2a5ce5e0768bfa3c049396a",
+    "instrumented_sha256": "f697360cd82919d15fd6b3f8b9bddc7fadbb0609e2a5ce5e0768bfa3c049396a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/4.png",
+    "pinned_sha256": "6b148b6954363bb825c766f2fa0e397b05888f8b96de216638ecd6bfb00c3772",
+    "instrumented_sha256": "6b148b6954363bb825c766f2fa0e397b05888f8b96de216638ecd6bfb00c3772"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/4.svg",
+    "pinned_sha256": "4b45cdac17fd09042c185d4f9c6423e790d5c53a4d15f92189bbdf2bf9d3038e",
+    "instrumented_sha256": "4b45cdac17fd09042c185d4f9c6423e790d5c53a4d15f92189bbdf2bf9d3038e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/5.png",
+    "pinned_sha256": "ec8ed6dc08481757d3b635c7de79b759d99ad5b0b22121e20d83da727490196a",
+    "instrumented_sha256": "ec8ed6dc08481757d3b635c7de79b759d99ad5b0b22121e20d83da727490196a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/5.svg",
+    "pinned_sha256": "84ebb2d82c7a1ceabdd698fe823cf23c1eaff7c73458b410fb1ce76c8fbb9b48",
+    "instrumented_sha256": "84ebb2d82c7a1ceabdd698fe823cf23c1eaff7c73458b410fb1ce76c8fbb9b48"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/6.png",
+    "pinned_sha256": "7c632e839d6ddfdbf16fca3c1113d0f79a2a7254e24d4737a244f6ba2d703c18",
+    "instrumented_sha256": "7c632e839d6ddfdbf16fca3c1113d0f79a2a7254e24d4737a244f6ba2d703c18"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/6.svg",
+    "pinned_sha256": "e2dfdc137375838426d1daec92036bcc648bca38374428f66fea299901126fd7",
+    "instrumented_sha256": "e2dfdc137375838426d1daec92036bcc648bca38374428f66fea299901126fd7"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/7.png",
+    "pinned_sha256": "2b370978477fafb6ac2bd19bb576d3dd5758d030ea666e8284e62876a2137fed",
+    "instrumented_sha256": "2b370978477fafb6ac2bd19bb576d3dd5758d030ea666e8284e62876a2137fed"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/7.svg",
+    "pinned_sha256": "b77145d3f8f053daef82a995a204fe952e0e9077c40b39e3930f371818cef63d",
+    "instrumented_sha256": "b77145d3f8f053daef82a995a204fe952e0e9077c40b39e3930f371818cef63d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/8.png",
+    "pinned_sha256": "fa1b742ab6a182c227bd2ae723f0ec718d8c5adee968fa3422fa0008925bb8bd",
+    "instrumented_sha256": "fa1b742ab6a182c227bd2ae723f0ec718d8c5adee968fa3422fa0008925bb8bd"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/8.svg",
+    "pinned_sha256": "78d63c278c7fa44219603bc5df6840fff820ef743d1da4a35b6f676607e73946",
+    "instrumented_sha256": "78d63c278c7fa44219603bc5df6840fff820ef743d1da4a35b6f676607e73946"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/9.png",
+    "pinned_sha256": "7d8b24174c1b3cde52328c12392fbbb64e9bd507b8226b974fe676ebe92d213c",
+    "instrumented_sha256": "7d8b24174c1b3cde52328c12392fbbb64e9bd507b8226b974fe676ebe92d213c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/callouts/9.svg",
+    "pinned_sha256": "f8c6d85db9a7e8eda2e85e4d0430c030244bdf96acf10017665217291209cadd",
+    "instrumented_sha256": "f8c6d85db9a7e8eda2e85e4d0430c030244bdf96acf10017665217291209cadd"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/caution.png",
+    "pinned_sha256": "46751d5258726b4a656aa124a9503f5a5dfbfaafb30a751b4dd28e0a81bd8584",
+    "instrumented_sha256": "46751d5258726b4a656aa124a9503f5a5dfbfaafb30a751b4dd28e0a81bd8584"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/caution.svg",
+    "pinned_sha256": "0251d52984152c41eb89ae9199641dc2b5a0dce174e76008ceb99cfa04811a7d",
+    "instrumented_sha256": "0251d52984152c41eb89ae9199641dc2b5a0dce174e76008ceb99cfa04811a7d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/draft.png",
+    "pinned_sha256": "26bc0751ae926095ca0bebd8cabcfd37c60403eee82ec5bcf377bccd087fa17d",
+    "instrumented_sha256": "26bc0751ae926095ca0bebd8cabcfd37c60403eee82ec5bcf377bccd087fa17d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/home.png",
+    "pinned_sha256": "f4257740ef9f217908bc808a4941063eb187dfce850932168673e0cb50b697fe",
+    "instrumented_sha256": "f4257740ef9f217908bc808a4941063eb187dfce850932168673e0cb50b697fe"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/home.svg",
+    "pinned_sha256": "a8e7802aded0d085ca13cb306d27697398bdb04a12235cae38794a0947b1e38b",
+    "instrumented_sha256": "a8e7802aded0d085ca13cb306d27697398bdb04a12235cae38794a0947b1e38b"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/important.png",
+    "pinned_sha256": "0e9c96a5bffb8cf85e60f04013cee92c2c6fe035c433c6cf3b34675b68317325",
+    "instrumented_sha256": "0e9c96a5bffb8cf85e60f04013cee92c2c6fe035c433c6cf3b34675b68317325"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/important.svg",
+    "pinned_sha256": "771c91ef9c3fd1491aa2074df42ff204cdbda2ae2ad93b4ad6697ba198869072",
+    "instrumented_sha256": "771c91ef9c3fd1491aa2074df42ff204cdbda2ae2ad93b4ad6697ba198869072"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/next.png",
+    "pinned_sha256": "039a763682088d78c9f037177c8c0dd3482d49c39fd0a3207fdf7f143b3a64bc",
+    "instrumented_sha256": "039a763682088d78c9f037177c8c0dd3482d49c39fd0a3207fdf7f143b3a64bc"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/next.svg",
+    "pinned_sha256": "167d09a5417b3a8260ddfab304bc348dd5301e1016da20dfa23d75ebe1c7547a",
+    "instrumented_sha256": "167d09a5417b3a8260ddfab304bc348dd5301e1016da20dfa23d75ebe1c7547a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/next_disabled.png",
+    "pinned_sha256": "4a222a142c3ac6bbc72b2f98460bebcd0c4431aeca6e9beb16eec4cb86db88aa",
+    "instrumented_sha256": "4a222a142c3ac6bbc72b2f98460bebcd0c4431aeca6e9beb16eec4cb86db88aa"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/note.png",
+    "pinned_sha256": "50b70e6738703b77c37e69c92453c272ac4d4f5fb0af660096c705fe3b3bb7ea",
+    "instrumented_sha256": "50b70e6738703b77c37e69c92453c272ac4d4f5fb0af660096c705fe3b3bb7ea"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/note.svg",
+    "pinned_sha256": "8c400e938b9f5ac91acf6c40c71dd974f7a9e086cc5ae9e1476c88960b168f40",
+    "instrumented_sha256": "8c400e938b9f5ac91acf6c40c71dd974f7a9e086cc5ae9e1476c88960b168f40"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/prev.png",
+    "pinned_sha256": "2042da79d110f81e03f0eab428e7ca5cca5df4f873b03709e018127ed63fb23c",
+    "instrumented_sha256": "2042da79d110f81e03f0eab428e7ca5cca5df4f873b03709e018127ed63fb23c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/prev.svg",
+    "pinned_sha256": "327ecfd3afe06fc4379baa3a47face1f09b64d92c2c57bea9257446781e50c0e",
+    "instrumented_sha256": "327ecfd3afe06fc4379baa3a47face1f09b64d92c2c57bea9257446781e50c0e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/prev_disabled.png",
+    "pinned_sha256": "64dd416ea117e22f1577c316eafce3b609433772fd8412827f48615f7d818369",
+    "instrumented_sha256": "64dd416ea117e22f1577c316eafce3b609433772fd8412827f48615f7d818369"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/smiley.png",
+    "pinned_sha256": "dec1695e16f0f30355a8044464843241762483bf4ef74493e94b67e4a8ac8de8",
+    "instrumented_sha256": "dec1695e16f0f30355a8044464843241762483bf4ef74493e94b67e4a8ac8de8"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/tip.png",
+    "pinned_sha256": "2b15a81dcbbe904f31cb02de791c7c3ddc4ea641ad47a1a76ee17a4a78298d53",
+    "instrumented_sha256": "2b15a81dcbbe904f31cb02de791c7c3ddc4ea641ad47a1a76ee17a4a78298d53"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/tip.svg",
+    "pinned_sha256": "9cd4321ab267acfb44b8eb77d803b6f60fa0c8254dd6190114de5ce9738070f8",
+    "instrumented_sha256": "9cd4321ab267acfb44b8eb77d803b6f60fa0c8254dd6190114de5ce9738070f8"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/toc-blank.png",
+    "pinned_sha256": "3d2532562e3857fcd4b6dab8a2d26899dd176c3e5e02acc923e93376c409419a",
+    "instrumented_sha256": "3d2532562e3857fcd4b6dab8a2d26899dd176c3e5e02acc923e93376c409419a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/toc-minus.png",
+    "pinned_sha256": "4e8db41e0362fd6e2d4a245669e1e690551efb410730188424a523d978d0a984",
+    "instrumented_sha256": "4e8db41e0362fd6e2d4a245669e1e690551efb410730188424a523d978d0a984"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/toc-plus.png",
+    "pinned_sha256": "c3d13f969c5fc93db1bbdf1a0a20049f37745d9cf75c3a1a6b2ae1913d70c52f",
+    "instrumented_sha256": "c3d13f969c5fc93db1bbdf1a0a20049f37745d9cf75c3a1a6b2ae1913d70c52f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/up.png",
+    "pinned_sha256": "0d061328ccbfeb187c6d6e3919946243074620b013fac093df5c55a6521c3979",
+    "instrumented_sha256": "0d061328ccbfeb187c6d6e3919946243074620b013fac093df5c55a6521c3979"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/up.svg",
+    "pinned_sha256": "74189b5cc1433b4cffc1c59c3c2cb3d1e30b0311591c30a4161a63223219b60c",
+    "instrumented_sha256": "74189b5cc1433b4cffc1c59c3c2cb3d1e30b0311591c30a4161a63223219b60c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/up_disabled.png",
+    "pinned_sha256": "6376b54e31a8d2937c08672230cd8725d22769a49b107edfcc90ce168746f887",
+    "instrumented_sha256": "6376b54e31a8d2937c08672230cd8725d22769a49b107edfcc90ce168746f887"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/warning.png",
+    "pinned_sha256": "5de66420a0c84b49d14caff2d305b28b035a1603a114db4b52f0d83f5e7f9580",
+    "instrumented_sha256": "5de66420a0c84b49d14caff2d305b28b035a1603a114db4b52f0d83f5e7f9580"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/images/warning.svg",
+    "pinned_sha256": "89bf26e14c13194503e8c6bc65c05c23e5239aac51156fbbd234d44cd82fb38f",
+    "instrumented_sha256": "89bf26e14c13194503e8c6bc65c05c23e5239aac51156fbbd234d44cd82fb38f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/logo.jpg",
+    "pinned_sha256": "28a09f7498f5c48322da4911043276850ec93fa9400769f55d7bf4e33fad7441",
+    "instrumented_sha256": "28a09f7498f5c48322da4911043276850ec93fa9400769f55d7bf4e33fad7441"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/phase_lattice_2d_0000.jpg",
+    "pinned_sha256": "f808d020fc9fd2049a0a721212cf273ccd61445a638c308cb4df0be1ace0689f",
+    "instrumented_sha256": "f808d020fc9fd2049a0a721212cf273ccd61445a638c308cb4df0be1ace0689f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/phase_lattice_2d_0100.jpg",
+    "pinned_sha256": "91c62679635f8e0e60a2b3c3e5c9639e71e5a66207792673944aec64077cd2da",
+    "instrumented_sha256": "91c62679635f8e0e60a2b3c3e5c9639e71e5a66207792673944aec64077cd2da"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/phase_lattice_2d_1000.jpg",
+    "pinned_sha256": "b61f9d5e50f851002d5d9b250d0079866fa83359a668da15b2f0ac7cc9b2ed97",
+    "instrumented_sha256": "b61f9d5e50f851002d5d9b250d0079866fa83359a668da15b2f0ac7cc9b2ed97"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/html/solar_system.jpg",
+    "pinned_sha256": "fffecc111810228c8f0076d928041d986db85831c4194080e3bd2c1882860c58",
+    "instrumented_sha256": "fffecc111810228c8f0076d928041d986db85831c4194080e3bd2c1882860c58"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/literature.qbk",
+    "pinned_sha256": "c55586f009c5e4e47f263d0bf59a17d970550ef355b19666162ff676d3c3063c",
+    "instrumented_sha256": "c55586f009c5e4e47f263d0bf59a17d970550ef355b19666162ff676d3c3063c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/make_controlled_table.qbk",
+    "pinned_sha256": "32bcd837453a25b07c0e933abd24a3cb29b37f8c3659ec012e703c4200e7d444",
+    "instrumented_sha256": "32bcd837453a25b07c0e933abd24a3cb29b37f8c3659ec012e703c4200e7d444"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/make_dense_output_table.qbk",
+    "pinned_sha256": "00f9c8c8c7bc8bae2e79504cc25bc908cd507cacc6fe7cbed1363cbbd3ff8c31",
+    "instrumented_sha256": "00f9c8c8c7bc8bae2e79504cc25bc908cd507cacc6fe7cbed1363cbbd3ff8c31"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/odeint.idx",
+    "pinned_sha256": "4bf2913f7bb2ce1f54f2d06ea170c77e45cbf8b11c8e4c48046909eb86fc9411",
+    "instrumented_sha256": "4bf2913f7bb2ce1f54f2d06ea170c77e45cbf8b11c8e4c48046909eb86fc9411"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/odeint.qbk",
+    "pinned_sha256": "3447e333ec1511cf63fda4b3a47998338790201dfaa5d87e9977170caaefa299",
+    "instrumented_sha256": "3447e333ec1511cf63fda4b3a47998338790201dfaa5d87e9977170caaefa299"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/range_table.qbk",
+    "pinned_sha256": "7daad2965a8363bd8f20d8780d73886589fb337849b8dafa15b0b97ad1460fa0",
+    "instrumented_sha256": "7daad2965a8363bd8f20d8780d73886589fb337849b8dafa15b0b97ad1460fa0"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/stepper_table.qbk",
+    "pinned_sha256": "ce9757851d3d6cd7ec83123efc3d195f7bb5d5f3de238f88c0b77be8aaed5c4d",
+    "instrumented_sha256": "ce9757851d3d6cd7ec83123efc3d195f7bb5d5f3de238f88c0b77be8aaed5c4d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/tutorial.qbk",
+    "pinned_sha256": "1cf8029d1bd476efb630ec743f9656a996deeec94ddbd4b8e0a2a0fdaea5e17e",
+    "instrumented_sha256": "1cf8029d1bd476efb630ec743f9656a996deeec94ddbd4b8e0a2a0fdaea5e17e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/tutorial_chaotic_system.qbk",
+    "pinned_sha256": "2d5a6cf5e8d8ae024ce14d0e8bd97b36745fd58fa2b622325abae95a3dd2126e",
+    "instrumented_sha256": "2d5a6cf5e8d8ae024ce14d0e8bd97b36745fd58fa2b622325abae95a3dd2126e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/tutorial_harmonic_oscillator.qbk",
+    "pinned_sha256": "55a7d7f620a3780222eea7089883862e8643bccc2b93cff71bf2d8476788a393",
+    "instrumented_sha256": "55a7d7f620a3780222eea7089883862e8643bccc2b93cff71bf2d8476788a393"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/tutorial_solar_system.qbk",
+    "pinned_sha256": "1d03e90385ed9065e9b290345bb67ae8baf238333acb8b22d340d5f7932ab07d",
+    "instrumented_sha256": "1d03e90385ed9065e9b290345bb67ae8baf238333acb8b22d340d5f7932ab07d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/tutorial_special_topics.qbk",
+    "pinned_sha256": "ee0128a5bed0ea349e91d1a60168d8b0990393949ab52bec85f0299baf1aaa1e",
+    "instrumented_sha256": "ee0128a5bed0ea349e91d1a60168d8b0990393949ab52bec85f0299baf1aaa1e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/tutorial_stiff_systems.qbk",
+    "pinned_sha256": "33bf15282fb3b30968ed6263b9c2041580668422efb19c3ac7ed1eec1dabb03c",
+    "instrumented_sha256": "33bf15282fb3b30968ed6263b9c2041580668422efb19c3ac7ed1eec1dabb03c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/tutorial_thrust_cuda.qbk",
+    "pinned_sha256": "f6286ed087b6caa10bf59d77695ded366c6d0556fc1f046d50be38d1ca325b1c",
+    "instrumented_sha256": "f6286ed087b6caa10bf59d77695ded366c6d0556fc1f046d50be38d1ca325b1c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/doc/tutorial_vexcl_opencl.qbk",
+    "pinned_sha256": "0b65c6292838f666815df73e3f2173b674ecce70a3575d62fa795b0e3724c0ac",
+    "instrumented_sha256": "0b65c6292838f666815df73e3f2173b674ecce70a3575d62fa795b0e3724c0ac"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/2d_lattice/Jamfile.v2",
+    "pinned_sha256": "251f66d7a41eb7452073fe0a53c0b6bd29fc5ae6a42239352e75de1a7873bb6a",
+    "instrumented_sha256": "251f66d7a41eb7452073fe0a53c0b6bd29fc5ae6a42239352e75de1a7873bb6a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/2d_lattice/lattice2d.hpp",
+    "pinned_sha256": "5d837e7f5c36082eba8c6b396df15c5fec73a3742ac1dfd7156a45431515d414",
+    "instrumented_sha256": "5d837e7f5c36082eba8c6b396df15c5fec73a3742ac1dfd7156a45431515d414"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/2d_lattice/nested_range_algebra.hpp",
+    "pinned_sha256": "dc2d26e0b4de9782e933a574a65c595fc18d4b84e1da8ca487c68273fdff1c8e",
+    "instrumented_sha256": "dc2d26e0b4de9782e933a574a65c595fc18d4b84e1da8ca487c68273fdff1c8e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/2d_lattice/spreading.cpp",
+    "pinned_sha256": "cc9e92bc4061aec926741b951b09d2d08cc08fd76fe2dac31cd8564d4a1d4a19",
+    "instrumented_sha256": "cc9e92bc4061aec926741b951b09d2d08cc08fd76fe2dac31cd8564d4a1d4a19"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/2d_lattice/vector_vector_resize.hpp",
+    "pinned_sha256": "2c28ee83989715ae44ba18ada198b344f884c3844825ed87515dd6c6cbaf02c5",
+    "instrumented_sha256": "2c28ee83989715ae44ba18ada198b344f884c3844825ed87515dd6c6cbaf02c5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/Jamfile.v2",
+    "pinned_sha256": "c01ec8b1aff6cfcbc120d68399b97dbc93b9ca7baeebf94d4d0bf8f645e49090",
+    "instrumented_sha256": "c01ec8b1aff6cfcbc120d68399b97dbc93b9ca7baeebf94d4d0bf8f645e49090"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/bind_member_functions.cpp",
+    "pinned_sha256": "9f1f852635570764ffc05cbad2d226c1617d9031844c2ce0e06f6e68045a244b",
+    "instrumented_sha256": "9f1f852635570764ffc05cbad2d226c1617d9031844c2ce0e06f6e68045a244b"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/bind_member_functions_cpp11.cpp",
+    "pinned_sha256": "07e5c634dfa552956fcc329ccbd4116eb0c29e70bc6c05ff1dcb306c59dd2b87",
+    "instrumented_sha256": "07e5c634dfa552956fcc329ccbd4116eb0c29e70bc6c05ff1dcb306c59dd2b87"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/bulirsch_stoer.cpp",
+    "pinned_sha256": "41ba4be0d511513d7d95949ce093ab8de4215cff7ee4e0ff70483bdddcd2e8ff",
+    "instrumented_sha256": "41ba4be0d511513d7d95949ce093ab8de4215cff7ee4e0ff70483bdddcd2e8ff"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/chaotic_system.cpp",
+    "pinned_sha256": "cbc21b08b5e189409e1dc7b8fd61c9fb55ae5e39663413e214891007d39aa8d0",
+    "instrumented_sha256": "cbc21b08b5e189409e1dc7b8fd61c9fb55ae5e39663413e214891007d39aa8d0"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/elliptic.py",
+    "pinned_sha256": "23939cd801881af4778a701b4ffbafdeaa85d06999cc6e00962605eb0083a994",
+    "instrumented_sha256": "23939cd801881af4778a701b4ffbafdeaa85d06999cc6e00962605eb0083a994"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/elliptic_functions.cpp",
+    "pinned_sha256": "1efd002c4c8005a1c6107b2a611c66e80ec8ebb65c5a701ac86062ea6fe0f619",
+    "instrumented_sha256": "1efd002c4c8005a1c6107b2a611c66e80ec8ebb65c5a701ac86062ea6fe0f619"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/fpu.cpp",
+    "pinned_sha256": "7f84f3da33dc5cf16dc1e43e7250afd560d2b8787e7aacb33cb6cdeb0dbacb9f",
+    "instrumented_sha256": "7f84f3da33dc5cf16dc1e43e7250afd560d2b8787e7aacb33cb6cdeb0dbacb9f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/generation_functions.cpp",
+    "pinned_sha256": "6054927ccca4c26f70bb6eb8bac285123d9b0dc706f244cfa3421883a42b3cb8",
+    "instrumented_sha256": "6054927ccca4c26f70bb6eb8bac285123d9b0dc706f244cfa3421883a42b3cb8"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/gmpxx/lorenz_gmpxx.cpp",
+    "pinned_sha256": "6d7b436b4f3b3d9b037dc4b9d27bd7d2d184d99900a737f54248946d9ee38e28",
+    "instrumented_sha256": "6d7b436b4f3b3d9b037dc4b9d27bd7d2d184d99900a737f54248946d9ee38e28"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/gram_schmidt.hpp",
+    "pinned_sha256": "ff5422568f5f0eba8be2c017d4f27b926c51ca4783e9d799841f01fe3453429c",
+    "instrumented_sha256": "ff5422568f5f0eba8be2c017d4f27b926c51ca4783e9d799841f01fe3453429c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/harmonic_oscillator.cpp",
+    "pinned_sha256": "ddd8b6000d39d2aeeb98b60da156d7256773bb028de9c00bb4a55861328ad030",
+    "instrumented_sha256": "ddd8b6000d39d2aeeb98b60da156d7256773bb028de9c00bb4a55861328ad030"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/harmonic_oscillator_units.cpp",
+    "pinned_sha256": "1f81eb69b1bb8ae29acf28d40a7a18ece8e993a298d2656d723d272823d27684",
+    "instrumented_sha256": "1f81eb69b1bb8ae29acf28d40a7a18ece8e993a298d2656d723d272823d27684"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/heun.cpp",
+    "pinned_sha256": "16d50e3a8805121ba3db6e30471583cafce5e1c8b541ee2640ed57fd06b851f8",
+    "instrumented_sha256": "16d50e3a8805121ba3db6e30471583cafce5e1c8b541ee2640ed57fd06b851f8"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/list_lattice.cpp",
+    "pinned_sha256": "6848c04ebe76eaba842783a2af39733fed23aea7f339dc0889814f349aaa4f19",
+    "instrumented_sha256": "6848c04ebe76eaba842783a2af39733fed23aea7f339dc0889814f349aaa4f19"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/lorenz_point.cpp",
+    "pinned_sha256": "eca2f27ea236fa4c23f0f5e6f5ecb3397c503b738cf4bc6548c1ec2c1ca7fc46",
+    "instrumented_sha256": "eca2f27ea236fa4c23f0f5e6f5ecb3397c503b738cf4bc6548c1ec2c1ca7fc46"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/mtl/Jamfile.v2",
+    "pinned_sha256": "53a6eeb80b90ca6370b011483e9308a22e0eee5c8458fe78238c16718fe5bc5f",
+    "instrumented_sha256": "53a6eeb80b90ca6370b011483e9308a22e0eee5c8458fe78238c16718fe5bc5f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/mtl/gauss_packet.cpp",
+    "pinned_sha256": "6a3c558edb123d1d1b1e603d985890597c8cae1670a95127290d5ac5fba5273d",
+    "instrumented_sha256": "6a3c558edb123d1d1b1e603d985890597c8cae1670a95127290d5ac5fba5273d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/mtl/implicit_euler_mtl.cpp",
+    "pinned_sha256": "6fe3623ea92e34c819d737eae2cea91d97808e0de46a72ec0118ea34e259ac91",
+    "instrumented_sha256": "6fe3623ea92e34c819d737eae2cea91d97808e0de46a72ec0118ea34e259ac91"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/my_vector.cpp",
+    "pinned_sha256": "c7f207bad56370623a34e58e0c3ed7f3dbce7a4699ea1fa5960910c165faa5e6",
+    "instrumented_sha256": "c7f207bad56370623a34e58e0c3ed7f3dbce7a4699ea1fa5960910c165faa5e6"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/phase_oscillator_ensemble.cpp",
+    "pinned_sha256": "86a9cb7084418935dbdaaebf4f2e61da25cc2343532b92957e4092e4bdca1f1a",
+    "instrumented_sha256": "86a9cb7084418935dbdaaebf4f2e61da25cc2343532b92957e4092e4bdca1f1a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/point_type.hpp",
+    "pinned_sha256": "0f34826ccf78032340dfd432194625ca81005390f197848bc1da146d5e27e3a6",
+    "instrumented_sha256": "0f34826ccf78032340dfd432194625ca81005390f197848bc1da146d5e27e3a6"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/quadmath/Jamfile.v2",
+    "pinned_sha256": "64218ce7850b230bbce5d17e3ce3965ed3b07860a62eeffc7f26e704f364d337",
+    "instrumented_sha256": "64218ce7850b230bbce5d17e3ce3965ed3b07860a62eeffc7f26e704f364d337"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/quadmath/black_hole.cpp",
+    "pinned_sha256": "eef585613a87356c70b84f570943829faf69c2ee38c832b102e61b61f8e5aeb8",
+    "instrumented_sha256": "eef585613a87356c70b84f570943829faf69c2ee38c832b102e61b61f8e5aeb8"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/resizing_lattice.cpp",
+    "pinned_sha256": "3a3e4ec3f8fcb3b57b6504df87a05f52516b32f2466f5e1d47b551b3ef4c2ffe",
+    "instrumented_sha256": "3a3e4ec3f8fcb3b57b6504df87a05f52516b32f2466f5e1d47b551b3ef4c2ffe"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/simple1d.cpp",
+    "pinned_sha256": "7a9196e85613329c89ac046abcd9e601a0afd35283b3dcdea6156393e5cb9992",
+    "instrumented_sha256": "7a9196e85613329c89ac046abcd9e601a0afd35283b3dcdea6156393e5cb9992"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/solar_system.agr",
+    "pinned_sha256": "835f48030556635eabfb91f158086ead54d2c4cd3ef5e4281aa5d24d2d22f1cb",
+    "instrumented_sha256": "835f48030556635eabfb91f158086ead54d2c4cd3ef5e4281aa5d24d2d22f1cb"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/solar_system.cpp",
+    "pinned_sha256": "f81b8a77e66a71ad8e16723dc04c943d9932c2cafcb64f84dec0bd0ee34d40b4",
+    "instrumented_sha256": "f81b8a77e66a71ad8e16723dc04c943d9932c2cafcb64f84dec0bd0ee34d40b4"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/stepper_details.cpp",
+    "pinned_sha256": "5e5535da81f8e03da6adaa100aa7159061341d1b6ccf9e9d8ae3384d099f78d2",
+    "instrumented_sha256": "5e5535da81f8e03da6adaa100aa7159061341d1b6ccf9e9d8ae3384d099f78d2"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/stiff_system.cpp",
+    "pinned_sha256": "3a668b9e5c398988bf72a7b3c349ee13bce9a6303821e812fc8aa9fe3fcb44be",
+    "instrumented_sha256": "3a668b9e5c398988bf72a7b3c349ee13bce9a6303821e812fc8aa9fe3fcb44be"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/stochastic_euler.cpp",
+    "pinned_sha256": "86e8b93842fef93c73b024507da7b8742d9d007cf4a3355062db57254260f40f",
+    "instrumented_sha256": "86e8b93842fef93c73b024507da7b8742d9d007cf4a3355062db57254260f40f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/stuart_landau.cpp",
+    "pinned_sha256": "29cf77b7eedb55c986e22b95eeaf058ba9105caacf5e26e66ef6a1a67e0e663c",
+    "instrumented_sha256": "29cf77b7eedb55c986e22b95eeaf058ba9105caacf5e26e66ef6a1a67e0e663c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/thrust/Makefile",
+    "pinned_sha256": "ca3babaada241d129c64db1a043b8b1661fd95d4198a4d3c83e64af7f66e8bed",
+    "instrumented_sha256": "ca3babaada241d129c64db1a043b8b1661fd95d4198a4d3c83e64af7f66e8bed"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/thrust/lorenz_parameters.cu",
+    "pinned_sha256": "12c73c8b4a5ba413c56e1085f1ebd0f62ec28b0aaea0ae5234b15b618adf5526",
+    "instrumented_sha256": "12c73c8b4a5ba413c56e1085f1ebd0f62ec28b0aaea0ae5234b15b618adf5526"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/thrust/phase_oscillator_chain.cu",
+    "pinned_sha256": "d1d9acf47bb9b9d9494d4bfe8ff8239e992f6c5604cbf2a3fdabee1da59ed09c",
+    "instrumented_sha256": "d1d9acf47bb9b9d9494d4bfe8ff8239e992f6c5604cbf2a3fdabee1da59ed09c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/thrust/phase_oscillator_ensemble.cu",
+    "pinned_sha256": "2c5a7bf4a7e80ac6105c8bfee9c7123271170bd0432144e931a00ec946c304c5",
+    "instrumented_sha256": "2c5a7bf4a7e80ac6105c8bfee9c7123271170bd0432144e931a00ec946c304c5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/thrust/relaxation.cu",
+    "pinned_sha256": "4d2128eed791142942531a7edbbda9dc52526bc7239dea810d94ebae26d05e7b",
+    "instrumented_sha256": "4d2128eed791142942531a7edbbda9dc52526bc7239dea810d94ebae26d05e7b"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/two_dimensional_phase_lattice.cpp",
+    "pinned_sha256": "e2294e5a5de952fc997c41b12d5e04088b26f7437898eb0441da7935bde1cd46",
+    "instrumented_sha256": "e2294e5a5de952fc997c41b12d5e04088b26f7437898eb0441da7935bde1cd46"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/ublas/Jamfile.v2",
+    "pinned_sha256": "d80002019aff98b931429048449652fe55db789febd051cb13651d0eb2acd5c2",
+    "instrumented_sha256": "d80002019aff98b931429048449652fe55db789febd051cb13651d0eb2acd5c2"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/ublas/lorenz_ublas.cpp",
+    "pinned_sha256": "e7b06cc8d2865d3dd798ba5ce7a52d237c2deee743cdd188006e17a1dd54b8e3",
+    "instrumented_sha256": "e7b06cc8d2865d3dd798ba5ce7a52d237c2deee743cdd188006e17a1dd54b8e3"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/van_der_pol_stiff.cpp",
+    "pinned_sha256": "639f623359967156f2f9ef0eef6095c2fb725bcb485445c8ca1cc7583f4cd2f4",
+    "instrumented_sha256": "639f623359967156f2f9ef0eef6095c2fb725bcb485445c8ca1cc7583f4cd2f4"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/vexcl/Jamfile.v2",
+    "pinned_sha256": "39ec0c94407f7bd2f46b40485ce06b3174ffe1b5826bf6cf834b0aa4328f0a3d",
+    "instrumented_sha256": "39ec0c94407f7bd2f46b40485ce06b3174ffe1b5826bf6cf834b0aa4328f0a3d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/vexcl/lorenz_ensemble.cpp",
+    "pinned_sha256": "e07717185c38013b469f766d31260e58530208cdb9877753c5ab75c907c90c38",
+    "instrumented_sha256": "e07717185c38013b469f766d31260e58530208cdb9877753c5ab75c907c90c38"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/index.html",
+    "pinned_sha256": "f35c25b93286ab0730bf5f098d4c3b07ac9d0c61f289f3b40ce31d2dda9e3789",
+    "instrumented_sha256": "f35c25b93286ab0730bf5f098d4c3b07ac9d0c61f289f3b40ce31d2dda9e3789"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/Jamfile.v2",
+    "pinned_sha256": "f0ef90c03e350d1a5773527378ceafe8452885bdb136a8ee7769ce156bbe5c47",
+    "instrumented_sha256": "f0ef90c03e350d1a5773527378ceafe8452885bdb136a8ee7769ce156bbe5c47"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/fusion_algebra.hpp",
+    "pinned_sha256": "f6842f15bd79c55f43b2d2b12bd574987795b04c8f95ef895ebf6a7418c1785a",
+    "instrumented_sha256": "f6842f15bd79c55f43b2d2b12bd574987795b04c8f95ef895ebf6a7418c1785a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/fusion_explicit_error_rk.hpp",
+    "pinned_sha256": "0823801cf48dce0c4c522e00c3a636face1b8fdb1836c546b3aeec46bbf9fbf7",
+    "instrumented_sha256": "0823801cf48dce0c4c522e00c3a636face1b8fdb1836c546b3aeec46bbf9fbf7"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/fusion_explicit_rk_new.hpp",
+    "pinned_sha256": "b872b559252be0d8584af5ca2bd49af0e3e6c2dd928d8e49c498b8e54ae49a3c",
+    "instrumented_sha256": "b872b559252be0d8584af5ca2bd49af0e3e6c2dd928d8e49c498b8e54ae49a3c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/generic_odeint_rk4_lorenz.cpp",
+    "pinned_sha256": "3b511760d6deafd198ca74192801672566ba8866e6fefce1b07032eb5cd419f1",
+    "instrumented_sha256": "3b511760d6deafd198ca74192801672566ba8866e6fefce1b07032eb5cd419f1"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/gsl_rk4_lorenz.cpp",
+    "pinned_sha256": "38806cd343f29ff39c8c5f055c1322a7dfa2f7f2d7f21ed7606a8d1948e76fe2",
+    "instrumented_sha256": "38806cd343f29ff39c8c5f055c1322a7dfa2f7f2d7f21ed7606a8d1948e76fe2"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/lorenz.hpp",
+    "pinned_sha256": "a678745e1caf2b0036f19f0fb33f478b2bbd80bde20fff5afc7b0e1c6030b35b",
+    "instrumented_sha256": "a678745e1caf2b0036f19f0fb33f478b2bbd80bde20fff5afc7b0e1c6030b35b"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/lorenz_gsl.hpp",
+    "pinned_sha256": "b57f0bed3c6805d84c559feaa1be05e079fe45dc42d58432c7bb951eb44bd414",
+    "instrumented_sha256": "b57f0bed3c6805d84c559feaa1be05e079fe45dc42d58432c7bb951eb44bd414"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/nr_rk4_lorenz.cpp",
+    "pinned_sha256": "1c2c2c829f47cdbb6f91489f459b2c5cefcfafa79b14f04e3515e6fdd6205cd1",
+    "instrumented_sha256": "1c2c2c829f47cdbb6f91489f459b2c5cefcfafa79b14f04e3515e6fdd6205cd1"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/nr_rk4_phase_lattice.cpp",
+    "pinned_sha256": "c7a82455581889d906f276926277421710d4a151646cb1975812d686791e872e",
+    "instrumented_sha256": "c7a82455581889d906f276926277421710d4a151646cb1975812d686791e872e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/odeint_rk4_lorenz_array.cpp",
+    "pinned_sha256": "8a74dceea69b397e1c65897450fa4fb24b20e2d6ebb6db77002aaa2ddd69adc1",
+    "instrumented_sha256": "8a74dceea69b397e1c65897450fa4fb24b20e2d6ebb6db77002aaa2ddd69adc1"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/odeint_rk4_lorenz_range.cpp",
+    "pinned_sha256": "984eec908c734889004099330384ec8bc69e1468750d4aa084b4847998cbae94",
+    "instrumented_sha256": "984eec908c734889004099330384ec8bc69e1468750d4aa084b4847998cbae94"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/odeint_rk4_phase_lattice.cpp",
+    "pinned_sha256": "ce1eb231dea28b1bbf772ff6020a668fb84d27f0f0cbee1bc52417594820d099",
+    "instrumented_sha256": "ce1eb231dea28b1bbf772ff6020a668fb84d27f0f0cbee1bc52417594820d099"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/odeint_rk4_phase_lattice_mkl.cpp",
+    "pinned_sha256": "b55a654503cf23622804e9d45512ae6f93945dca94829257dfcab04837ae15c4",
+    "instrumented_sha256": "b55a654503cf23622804e9d45512ae6f93945dca94829257dfcab04837ae15c4"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/performance.py",
+    "pinned_sha256": "a1702cb69de1ce7d95b02c177687d396d2b4d92ab78bbdc89edbabd321cef8f1",
+    "instrumented_sha256": "a1702cb69de1ce7d95b02c177687d396d2b4d92ab78bbdc89edbabd321cef8f1"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/phase_lattice.hpp",
+    "pinned_sha256": "d67a6e1e920e4869c7dbd2d9bd7e51f671b532046feb0e58a547508ced86ec21",
+    "instrumented_sha256": "d67a6e1e920e4869c7dbd2d9bd7e51f671b532046feb0e58a547508ced86ec21"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/phase_lattice_mkl.hpp",
+    "pinned_sha256": "08a1c6c20f4b216d0198e9f36bd99ddd9c514aad21f9896f4ce68177056e504a",
+    "instrumented_sha256": "08a1c6c20f4b216d0198e9f36bd99ddd9c514aad21f9896f4ce68177056e504a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/plot_result.py",
+    "pinned_sha256": "f8767732080ed9841aec96715e37a4a569fa7e82a62b458e95709e1fb75e33b3",
+    "instrumented_sha256": "f8767732080ed9841aec96715e37a4a569fa7e82a62b458e95709e1fb75e33b3"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/rk4_lorenz.f",
+    "pinned_sha256": "ae97cde1a6082104322c68148c27fe433ed8bd7e2b40025bab453a4f886f2267",
+    "instrumented_sha256": "ae97cde1a6082104322c68148c27fe433ed8bd7e2b40025bab453a4f886f2267"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/rk_performance_test_case.hpp",
+    "pinned_sha256": "c05f8d7da364c005956f3458ee90b3e3e4e891b4f7532b5d056b3748a08d726b",
+    "instrumented_sha256": "c05f8d7da364c005956f3458ee90b3e3e4e891b4f7532b5d056b3748a08d726b"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/rt_algebra.hpp",
+    "pinned_sha256": "dc56eb00e15e1a86abda9624b8364f81d28df3e08c7dc5c7034d05a736bf92b4",
+    "instrumented_sha256": "dc56eb00e15e1a86abda9624b8364f81d28df3e08c7dc5c7034d05a736bf92b4"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/rt_explicit_rk.hpp",
+    "pinned_sha256": "9c0e371bdd2ddac039e5cdb33ded2a338841bac85f48a450cc2b316e1645feab",
+    "instrumented_sha256": "9c0e371bdd2ddac039e5cdb33ded2a338841bac85f48a450cc2b316e1645feab"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/rt_generic_rk4_lorenz.cpp",
+    "pinned_sha256": "5f93831604825ef6510446f4d74fe197126397588f5a1d25d14247199023a07e",
+    "instrumented_sha256": "5f93831604825ef6510446f4d74fe197126397588f5a1d25d14247199023a07e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/performance/rt_generic_rk4_phase_lattice.cpp",
+    "pinned_sha256": "c0d4dac92afba74029511c2c7cbd7388f9bd260eba34d0128a4201dcaa05b0b2",
+    "instrumented_sha256": "c0d4dac92afba74029511c2c7cbd7388f9bd260eba34d0128a4201dcaa05b0b2"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/Jamfile.v2",
+    "pinned_sha256": "39395385da0e403bf560a0d50d328928d298670803d01c3edc515a9ffbcec50a",
+    "instrumented_sha256": "39395385da0e403bf560a0d50d328928d298670803d01c3edc515a9ffbcec50a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/adams_bashforth.cpp",
+    "pinned_sha256": "8b59e5163b93527bf3b2c6cebf890e9e0a8e4586bcc6446c0c0976b0bf648b22",
+    "instrumented_sha256": "8b59e5163b93527bf3b2c6cebf890e9e0a8e4586bcc6446c0c0976b0bf648b22"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/adams_bashforth_moulton.cpp",
+    "pinned_sha256": "e1fddd6bf11f06c089f69f50a7f2cbcc6626dcb0545452dc3b8503bc6f29f5d5",
+    "instrumented_sha256": "e1fddd6bf11f06c089f69f50a7f2cbcc6626dcb0545452dc3b8503bc6f29f5d5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/adams_moulton.cpp",
+    "pinned_sha256": "d66cabd09bbdb317b0f0528c52bd64a1204f5a03354d5e01f79700d532a13428",
+    "instrumented_sha256": "d66cabd09bbdb317b0f0528c52bd64a1204f5a03354d5e01f79700d532a13428"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/boost_units_helpers.hpp",
+    "pinned_sha256": "42c87b88e7c3f3ddc9001e9ea1072a47ed288baf0ae6b0b701f90ee9603e7daa",
+    "instrumented_sha256": "42c87b88e7c3f3ddc9001e9ea1072a47ed288baf0ae6b0b701f90ee9603e7daa"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/bulirsch_stoer.cpp",
+    "pinned_sha256": "fb8d507b856779dc1065b5d720bdc31ffcc1a4fbebfe454cfebeb60c4eabaf1d",
+    "instrumented_sha256": "fb8d507b856779dc1065b5d720bdc31ffcc1a4fbebfe454cfebeb60c4eabaf1d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/const_range.hpp",
+    "pinned_sha256": "8c6bb3f8e970748b799034532d3f09ea453e2725f1dfd291cefc22a7f35b7bbb",
+    "instrumented_sha256": "8c6bb3f8e970748b799034532d3f09ea453e2725f1dfd291cefc22a7f35b7bbb"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/default_operations.cpp",
+    "pinned_sha256": "24b30a922fa8de0fe97b49492eef409e5a0e0d2423c4e05b0d0e1eac5db339fe",
+    "instrumented_sha256": "24b30a922fa8de0fe97b49492eef409e5a0e0d2423c4e05b0d0e1eac5db339fe"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/diagnostic_state_type.hpp",
+    "pinned_sha256": "0f655b88656c1785d0525ec5e53d5978e6c34fd3e10d5ed1eb2147ebf10acf2c",
+    "instrumented_sha256": "0f655b88656c1785d0525ec5e53d5978e6c34fd3e10d5ed1eb2147ebf10acf2c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/dummy_odes.hpp",
+    "pinned_sha256": "3f9251e5583e07db4ce320ce431423014e2a2826918026e993492b968efc79d5",
+    "instrumented_sha256": "3f9251e5583e07db4ce320ce431423014e2a2826918026e993492b968efc79d5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/dummy_steppers.hpp",
+    "pinned_sha256": "0c12832c4c02fd94d26f53dea0be89f6137a8c1ffb7f382b0b5dce578228c36f",
+    "instrumented_sha256": "0c12832c4c02fd94d26f53dea0be89f6137a8c1ffb7f382b0b5dce578228c36f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/euler_stepper.cpp",
+    "pinned_sha256": "4eb827505a83d26ae974a680e87cd2a5d6f63359ba637ed6336849ef032e2c00",
+    "instrumented_sha256": "4eb827505a83d26ae974a680e87cd2a5d6f63359ba637ed6336849ef032e2c00"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/fusion_algebra.cpp",
+    "pinned_sha256": "93b62d5cbd89de92239ecc008d19fa66eb5449a2d9dce69efe11950a8e45f026",
+    "instrumented_sha256": "93b62d5cbd89de92239ecc008d19fa66eb5449a2d9dce69efe11950a8e45f026"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/generation.cpp",
+    "pinned_sha256": "1cf6302991cda9ce957f793a8e9e2c5a5185f7123537e21ea05008f2aef1ce27",
+    "instrumented_sha256": "1cf6302991cda9ce957f793a8e9e2c5a5185f7123537e21ea05008f2aef1ce27"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/generic_error_stepper.cpp",
+    "pinned_sha256": "8e90f19127110d9fae732126864e9cb580bc08c1be0ea01e4f95078c48da0308",
+    "instrumented_sha256": "8e90f19127110d9fae732126864e9cb580bc08c1be0ea01e4f95078c48da0308"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/generic_stepper.cpp",
+    "pinned_sha256": "918b26a346372ba5b1077a92f73b1864105269fed635b075b32c2cbe47514a54",
+    "instrumented_sha256": "918b26a346372ba5b1077a92f73b1864105269fed635b075b32c2cbe47514a54"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/implicit_euler.cpp",
+    "pinned_sha256": "6f17537a409c06c39c0219500aa56351915bfc110095f222a4c314464a5ed6b3",
+    "instrumented_sha256": "6f17537a409c06c39c0219500aa56351915bfc110095f222a4c314464a5ed6b3"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/integrate.cpp",
+    "pinned_sha256": "49472d3d72e2c73b278be131f7032c8ab0ff82aae0c0aa6a2270e1e2400321f6",
+    "instrumented_sha256": "49472d3d72e2c73b278be131f7032c8ab0ff82aae0c0aa6a2270e1e2400321f6"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/integrate_implicit.cpp",
+    "pinned_sha256": "74ff1295f9dd4206388c43237c3cd85c3911733042e838bf02ca686324561549",
+    "instrumented_sha256": "74ff1295f9dd4206388c43237c3cd85c3911733042e838bf02ca686324561549"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/integrate_times.cpp",
+    "pinned_sha256": "a18961755a9404b0466b774b39d7b320f625addc5c51a1007cc5185d3531cfee",
+    "instrumented_sha256": "a18961755a9404b0466b774b39d7b320f625addc5c51a1007cc5185d3531cfee"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/is_pair.cpp",
+    "pinned_sha256": "2d0da8cb68329a75ac9ed44ea4a4e34be86f7a817afcd6b3cd02d127808eb962",
+    "instrumented_sha256": "2d0da8cb68329a75ac9ed44ea4a4e34be86f7a817afcd6b3cd02d127808eb962"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/is_resizeable.cpp",
+    "pinned_sha256": "ef7fa1ecc8fc62010017642774b0eaeb6ec147f202c3305949f6ad2368355825",
+    "instrumented_sha256": "ef7fa1ecc8fc62010017642774b0eaeb6ec147f202c3305949f6ad2368355825"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/numeric/Jamfile.v2",
+    "pinned_sha256": "21ddf0962f4e6e33a90df111db0f24f4c0a9e943ebab72e4a22424661e725ea6",
+    "instrumented_sha256": "21ddf0962f4e6e33a90df111db0f24f4c0a9e943ebab72e4a22424661e725ea6"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/numeric/rosenbrock.cpp",
+    "pinned_sha256": "34bcc0ad9a8158afc010a0345faa95d8dd793c5f67efa5500829d3b839bb8e89",
+    "instrumented_sha256": "34bcc0ad9a8158afc010a0345faa95d8dd793c5f67efa5500829d3b839bb8e89"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/numeric/runge_kutta.cpp",
+    "pinned_sha256": "240db38dc42ab4a20c0643f5ff47c486d163dd23afcac6c12e9808abb3aec1ae",
+    "instrumented_sha256": "240db38dc42ab4a20c0643f5ff47c486d163dd23afcac6c12e9808abb3aec1ae"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/numeric/symplectic.cpp",
+    "pinned_sha256": "07b340d90cd1f2bd675972a6191035bdbdf7520da493ce9d88ae59680ad3f923",
+    "instrumented_sha256": "07b340d90cd1f2bd675972a6191035bdbdf7520da493ce9d88ae59680ad3f923"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/prepare_stepper_testing.hpp",
+    "pinned_sha256": "e07c3f143f332ffe7b0f405d845cf41a60ccc363ba1a3517bf1aeb07566b51df",
+    "instrumented_sha256": "e07c3f143f332ffe7b0f405d845cf41a60ccc363ba1a3517bf1aeb07566b51df"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/range_algebra.cpp",
+    "pinned_sha256": "a539bb622fc8a3dcbd2a778cbe067122998f62c3a293f6a2962e07302e681c11",
+    "instrumented_sha256": "a539bb622fc8a3dcbd2a778cbe067122998f62c3a293f6a2962e07302e681c11"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/resize.cpp",
+    "pinned_sha256": "34293c88fe7f0fc43b460549975412ce1a62eab6fd3b7f2c1ec3fcb47875f89e",
+    "instrumented_sha256": "34293c88fe7f0fc43b460549975412ce1a62eab6fd3b7f2c1ec3fcb47875f89e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/resizing.cpp",
+    "pinned_sha256": "6ff0ec0844f4a7d0335fd014fa1d5e770784b8df64cadd20b70972ec59ea0604",
+    "instrumented_sha256": "6ff0ec0844f4a7d0335fd014fa1d5e770784b8df64cadd20b70972ec59ea0604"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/rosenbrock4.cpp",
+    "pinned_sha256": "0fa38127b8c337a953737bfe5ad7d92efdb6eae5e89f3b3e6d5fb9e19bf07097",
+    "instrumented_sha256": "0fa38127b8c337a953737bfe5ad7d92efdb6eae5e89f3b3e6d5fb9e19bf07097"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/runge_kutta_concepts.cpp",
+    "pinned_sha256": "533f3f4f3eaa3e5442c0e96b05e74c531610c4a91ad8332ae7624af2bfa8208a",
+    "instrumented_sha256": "533f3f4f3eaa3e5442c0e96b05e74c531610c4a91ad8332ae7624af2bfa8208a"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/runge_kutta_controlled_concepts.cpp",
+    "pinned_sha256": "cec96156b4e5ef5cea152bbb5378a7ed016b6f8e633cc527f4a19eda8cb01ede",
+    "instrumented_sha256": "cec96156b4e5ef5cea152bbb5378a7ed016b6f8e633cc527f4a19eda8cb01ede"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/runge_kutta_error_concepts.cpp",
+    "pinned_sha256": "88edd0adbfd12ddc9a600e80bc3a16d0ba23fb5593b836ab195c1bb528bfb535",
+    "instrumented_sha256": "88edd0adbfd12ddc9a600e80bc3a16d0ba23fb5593b836ab195c1bb528bfb535"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/same_size.cpp",
+    "pinned_sha256": "f1a1c73405f5bb20c5ea650b2da048e923589246e83d1c9b7512e348e214721c",
+    "instrumented_sha256": "f1a1c73405f5bb20c5ea650b2da048e923589246e83d1c9b7512e348e214721c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/stepper_copying.cpp",
+    "pinned_sha256": "b1fcc9eaacd926628aa09866be580614f6b993b62749160589fa24eb6e6e7620",
+    "instrumented_sha256": "b1fcc9eaacd926628aa09866be580614f6b993b62749160589fa24eb6e6e7620"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/stepper_with_ranges.cpp",
+    "pinned_sha256": "4c9a1fb0445b3183f9f480cb2e1d1715273250b52281507149d9ea9911ca9e1c",
+    "instrumented_sha256": "4c9a1fb0445b3183f9f480cb2e1d1715273250b52281507149d9ea9911ca9e1c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/stepper_with_units.cpp",
+    "pinned_sha256": "e4c662a07bccb1ed66d918436cd2b718086643f670d0d3c51ec4c0e649e99038",
+    "instrumented_sha256": "e4c662a07bccb1ed66d918436cd2b718086643f670d0d3c51ec4c0e649e99038"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/symplectic_steppers.cpp",
+    "pinned_sha256": "64975077081f8007a383f0fabfb6f3ade75d9192ee43fae092a8e2765af958c4",
+    "instrumented_sha256": "64975077081f8007a383f0fabfb6f3ade75d9192ee43fae092a8e2765af958c4"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/trivial_state.cpp",
+    "pinned_sha256": "440bf0f3185466b75aac87e44f6d8ed2af1b7ba31140efb731b19c96e2d4619d",
+    "instrumented_sha256": "440bf0f3185466b75aac87e44f6d8ed2af1b7ba31140efb731b19c96e2d4619d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test/vector_space_1d.hpp",
+    "pinned_sha256": "8a5a33bc2fc3746b3d5fd0cc06742ae90eb0bd2ff17d1a7265e67aeb341322d2",
+    "instrumented_sha256": "8a5a33bc2fc3746b3d5fd0cc06742ae90eb0bd2ff17d1a7265e67aeb341322d2"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/gmp/Jamfile.v2",
+    "pinned_sha256": "c9919ddc0db9a28e65158810021d7942ee7a1b7f25389134c532086ada392c4e",
+    "instrumented_sha256": "c9919ddc0db9a28e65158810021d7942ee7a1b7f25389134c532086ada392c4e"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/gmp/check_gmp.cpp",
+    "pinned_sha256": "6ff8087992ca8630062b1f7238103b2edb5f77d0b75cfe3a1ea39ab956b7894b",
+    "instrumented_sha256": "6ff8087992ca8630062b1f7238103b2edb5f77d0b75cfe3a1ea39ab956b7894b"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/gmp/gmp_integrate.cpp",
+    "pinned_sha256": "75e7d805c8a93a5820a8917c259bb666c0693226c9d13d77994e01bbc414a0b2",
+    "instrumented_sha256": "75e7d805c8a93a5820a8917c259bb666c0693226c9d13d77994e01bbc414a0b2"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/gsl/Jamfile.v2",
+    "pinned_sha256": "b6dd01a6ff55860db7f5abd58c0eeddc033fac92dd06b8efed3566bf701b4c41",
+    "instrumented_sha256": "b6dd01a6ff55860db7f5abd58c0eeddc033fac92dd06b8efed3566bf701b4c41"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/gsl/check_gsl.cpp",
+    "pinned_sha256": "5f8b8d78c482169b8956232ed29483634e4cc67ea640fb11af52c79b4ab4d827",
+    "instrumented_sha256": "5f8b8d78c482169b8956232ed29483634e4cc67ea640fb11af52c79b4ab4d827"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/mkl/Jamfile.v2",
+    "pinned_sha256": "848bf5b78b70f6df44dccb24c76947b31bdfe5c86dcb4ab389f3d0e5541198c5",
+    "instrumented_sha256": "848bf5b78b70f6df44dccb24c76947b31bdfe5c86dcb4ab389f3d0e5541198c5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/mkl/check_mkl.cpp",
+    "pinned_sha256": "e34f2e533e27e5a366ef3de324f43881dd53f3703184b90ea4f6c0780a3a48d3",
+    "instrumented_sha256": "e34f2e533e27e5a366ef3de324f43881dd53f3703184b90ea4f6c0780a3a48d3"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/mtl4/Jamfile.v2",
+    "pinned_sha256": "7920fe774e3f468cb0891a957a9e5d73e6930f40efbfbf4d275fdcbf0e41b5cf",
+    "instrumented_sha256": "7920fe774e3f468cb0891a957a9e5d73e6930f40efbfbf4d275fdcbf0e41b5cf"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/mtl4/mtl4_resize.cpp",
+    "pinned_sha256": "42d47e35e8d6a1203946ae416a1f966db788fa4835bf7831b7c85f963bee7c46",
+    "instrumented_sha256": "42d47e35e8d6a1203946ae416a1f966db788fa4835bf7831b7c85f963bee7c46"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/thrust/Makefile",
+    "pinned_sha256": "ca4fb39426ae389966c93e85d78d2bd8ee5abc1ef58099e93a28580335025ce5",
+    "instrumented_sha256": "ca4fb39426ae389966c93e85d78d2bd8ee5abc1ef58099e93a28580335025ce5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/thrust/check_thrust.cu",
+    "pinned_sha256": "c1fab9d1173de1d04c37faca9a1de4f1858f06558f886a50c88e76522d9b72b5",
+    "instrumented_sha256": "c1fab9d1173de1d04c37faca9a1de4f1858f06558f886a50c88e76522d9b72b5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/vexcl/Jamfile.v2",
+    "pinned_sha256": "47d10e49fe58e66e677bf59a241d950738db6d0a6a0dcfc85a3e25df1b9fd0c5",
+    "instrumented_sha256": "47d10e49fe58e66e677bf59a241d950738db6d0a6a0dcfc85a3e25df1b9fd0c5"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/ode/libs/numeric/odeint/test_external/vexcl/lorenz.cpp",
+    "pinned_sha256": "e4a8e2f75b5a82f04a91cc799d9b68f3bea4f8b038cadbe082fa7a5dec46184f",
+    "instrumented_sha256": "e4a8e2f75b5a82f04a91cc799d9b68f3bea4f8b038cadbe082fa7a5dec46184f"
+  },
+  {
+    "path": "so3_quadrotor_simulator/include/quadrotor_simulator/Quadrotor.h",
+    "pinned_sha256": "86652b16839d503bc0fc7a21d8420926af5b7488383112f6acb89d76d02fb222",
+    "instrumented_sha256": "86652b16839d503bc0fc7a21d8420926af5b7488383112f6acb89d76d02fb222"
+  },
+  {
+    "path": "so3_quadrotor_simulator/launch/simulator_attitude_control.launch.py",
+    "pinned_sha256": "504460da9d4c2f254d129339e9a6ced1a3242ceafb122fe9fce8f50a11c78a85",
+    "instrumented_sha256": "504460da9d4c2f254d129339e9a6ced1a3242ceafb122fe9fce8f50a11c78a85"
+  },
+  {
+    "path": "so3_quadrotor_simulator/launch/simulator_position_control.launch.py",
+    "pinned_sha256": "280045af4f0c004c853efbce8bd0b7b3da5e30a88e3a761bdb0319b0f5b7083d",
+    "instrumented_sha256": "280045af4f0c004c853efbce8bd0b7b3da5e30a88e3a761bdb0319b0f5b7083d"
+  },
+  {
+    "path": "so3_quadrotor_simulator/package.xml",
+    "pinned_sha256": "014243cc6c16d9644dc906217c478d3e699d578c66bbf3865b4cf2f227c8cb0c",
+    "instrumented_sha256": "014243cc6c16d9644dc906217c478d3e699d578c66bbf3865b4cf2f227c8cb0c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/scripts/odom_paths.py",
+    "pinned_sha256": "39ff9f33b2f8227ea851e5724ce811faabdb219762e38697355e63a5b866916c",
+    "instrumented_sha256": "39ff9f33b2f8227ea851e5724ce811faabdb219762e38697355e63a5b866916c"
+  },
+  {
+    "path": "so3_quadrotor_simulator/src/dynamics/Quadrotor.cpp",
+    "pinned_sha256": "a4e6ab7e7b9e166e06735ab021b35277c238749d4f8d926ad4e139373f062a42",
+    "instrumented_sha256": "a4e6ab7e7b9e166e06735ab021b35277c238749d4f8d926ad4e139373f062a42"
+  },
+  {
+    "path": "so3_quadrotor_simulator/src/quadrotor_simulator_so3.cpp",
+    "pinned_sha256": "daaeea6ed8273884f1b3bce55b1b49aab76b40fc26808c7d3093df791aebdcd8",
+    "instrumented_sha256": "dcaf8ebdf39fdf2ab032b0c1a0fecd016e961a3da2d6c180d07635a937ae45e9"
+  },
+  {
+    "path": "utils/mavros_msgs/CMakeLists.txt",
+    "pinned_sha256": "2566273a02c903ff0fd03fb9ed3888cfd7b0639724374d0f379b247ab02e7b32",
+    "instrumented_sha256": "2566273a02c903ff0fd03fb9ed3888cfd7b0639724374d0f379b247ab02e7b32"
+  },
+  {
+    "path": "utils/mavros_msgs/msg/AttitudeTarget.msg",
+    "pinned_sha256": "d2676f202dc36225f30a1d7658bb3c2039556152f53c3efe66f1b4eabacb51ad",
+    "instrumented_sha256": "d2676f202dc36225f30a1d7658bb3c2039556152f53c3efe66f1b4eabacb51ad"
+  },
+  {
+    "path": "utils/mavros_msgs/msg/State.msg",
+    "pinned_sha256": "e506dd9391bc151e801c81a0121cb4a5835dae5fc9e3ce5f88bcee4009e2a801",
+    "instrumented_sha256": "e506dd9391bc151e801c81a0121cb4a5835dae5fc9e3ce5f88bcee4009e2a801"
+  },
+  {
+    "path": "utils/mavros_msgs/package.xml",
+    "pinned_sha256": "956826af99a4f7911cb2bf9a5d8337813181dc6dcba8f6b27d11bb1160e00b2b",
+    "instrumented_sha256": "956826af99a4f7911cb2bf9a5d8337813181dc6dcba8f6b27d11bb1160e00b2b"
+  },
+  {
+    "path": "utils/mavros_msgs/srv/CommandBool.srv",
+    "pinned_sha256": "d440b557e9c876394e4a725919658017dc1dc821f14cfcc9f02ee80acf763719",
+    "instrumented_sha256": "d440b557e9c876394e4a725919658017dc1dc821f14cfcc9f02ee80acf763719"
+  },
+  {
+    "path": "utils/mavros_msgs/srv/SetMode.srv",
+    "pinned_sha256": "26608dddf3eb4ae5c8bcc8ac94c81404fbabafc4430a5c1f0eaf4d507c82fc0a",
+    "instrumented_sha256": "26608dddf3eb4ae5c8bcc8ac94c81404fbabafc4430a5c1f0eaf4d507c82fc0a"
+  },
+  {
+    "path": "utils/quadrotor_msgs/CMakeLists.txt",
+    "pinned_sha256": "5c03a8fe343d9ecdbed0defab7dd06c1ed04f836b4a29af05a230f9208d74e00",
+    "instrumented_sha256": "5c03a8fe343d9ecdbed0defab7dd06c1ed04f836b4a29af05a230f9208d74e00"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/AuxCommand.msg",
+    "pinned_sha256": "db426875e85bbe6a333ecc2970e87b9f209ac4be3209d794a593af3046f3c073",
+    "instrumented_sha256": "db426875e85bbe6a333ecc2970e87b9f209ac4be3209d794a593af3046f3c073"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/Corrections.msg",
+    "pinned_sha256": "465b4e298d5a693dc0a03b2bf99d7fcb0a671875c68d6cb39e09704fe2329948",
+    "instrumented_sha256": "465b4e298d5a693dc0a03b2bf99d7fcb0a671875c68d6cb39e09704fe2329948"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/Gains.msg",
+    "pinned_sha256": "748f662027812b34fabbf9356222637729f0103e4e6a12c538dc468b785f2c8d",
+    "instrumented_sha256": "748f662027812b34fabbf9356222637729f0103e4e6a12c538dc468b785f2c8d"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/LQRTrajectory.msg",
+    "pinned_sha256": "d7ad7c645c96c99d259d9350560bd0f8128ef4a46168ec97ca02aeb4c6019002",
+    "instrumented_sha256": "d7ad7c645c96c99d259d9350560bd0f8128ef4a46168ec97ca02aeb4c6019002"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/Odometry.msg",
+    "pinned_sha256": "9c0aded5c3cc619c7a47d9ddde865907f81b7c45841b75be9e7a5fc446980772",
+    "instrumented_sha256": "9c0aded5c3cc619c7a47d9ddde865907f81b7c45841b75be9e7a5fc446980772"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/OutputData.msg",
+    "pinned_sha256": "e758534426785e8668c62b7ef347d990249cfe07f7034b200b2d0b05f43dbe43",
+    "instrumented_sha256": "e758534426785e8668c62b7ef347d990249cfe07f7034b200b2d0b05f43dbe43"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/PPROutputData.msg",
+    "pinned_sha256": "43f25e4fa62c359aff568b1efa40a46cb86124a67717eff271f7688c1aa2680d",
+    "instrumented_sha256": "43f25e4fa62c359aff568b1efa40a46cb86124a67717eff271f7688c1aa2680d"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/PolynomialTrajectory.msg",
+    "pinned_sha256": "81870339ef514b5cb8ac9aab7ce540d5da86e1a2b47680e8f1d5c8442ee07fbe",
+    "instrumented_sha256": "81870339ef514b5cb8ac9aab7ce540d5da86e1a2b47680e8f1d5c8442ee07fbe"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/PositionCommand.msg",
+    "pinned_sha256": "46686785e7b959947f8622e6871a9f64c0e80a112ac8ad664a0b0457104b39a4",
+    "instrumented_sha256": "46686785e7b959947f8622e6871a9f64c0e80a112ac8ad664a0b0457104b39a4"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/SO3Command.msg",
+    "pinned_sha256": "72cae1b8e9bb8e5c32ae9c8bc8e64f9507874fa1b41c33a15a4ac1093cfce88f",
+    "instrumented_sha256": "72cae1b8e9bb8e5c32ae9c8bc8e64f9507874fa1b41c33a15a4ac1093cfce88f"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/Serial.msg",
+    "pinned_sha256": "9beaf2b2883884ed1c6eb8ec25b6261bb7e98d7fd0b6c9a8bd7a70c2dbba4fbd",
+    "instrumented_sha256": "9beaf2b2883884ed1c6eb8ec25b6261bb7e98d7fd0b6c9a8bd7a70c2dbba4fbd"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/StatusData.msg",
+    "pinned_sha256": "4b6b5bbb98e606c578aa7f42058498425b2b7351d6e2c08d17cc3abe214775df",
+    "instrumented_sha256": "4b6b5bbb98e606c578aa7f42058498425b2b7351d6e2c08d17cc3abe214775df"
+  },
+  {
+    "path": "utils/quadrotor_msgs/msg/TRPYCommand.msg",
+    "pinned_sha256": "0935f2f08f5cd90e4cecdd3af45c48dc112ada87f67cec053d28a5db51ab4298",
+    "instrumented_sha256": "0935f2f08f5cd90e4cecdd3af45c48dc112ada87f67cec053d28a5db51ab4298"
+  },
+  {
+    "path": "utils/quadrotor_msgs/package.xml",
+    "pinned_sha256": "5759794f639c95b30d0f69d437a380172cbbe69431216b704bc902ede73d10fd",
+    "instrumented_sha256": "5759794f639c95b30d0f69d437a380172cbbe69431216b704bc902ede73d10fd"
+  },
+  {
+    "path": "utils/quadrotor_msgs/srv/SetTakeoffLand.srv",
+    "pinned_sha256": "8762b378a2867cd9c5b959251957ad5dda96286df5414e5f8a1fd85db010391e",
+    "instrumented_sha256": "8762b378a2867cd9c5b959251957ad5dda96286df5414e5f8a1fd85db010391e"
+  },
+  {
+    "path": "utils/uav_utils/CMakeLists.txt",
+    "pinned_sha256": "75f8857fc90a0919a22b7ed4d0709c35a871c32c1f6cdea8c5f6874f00740b35",
+    "instrumented_sha256": "75f8857fc90a0919a22b7ed4d0709c35a871c32c1f6cdea8c5f6874f00740b35"
+  },
+  {
+    "path": "utils/uav_utils/include/uav_utils/converters.h",
+    "pinned_sha256": "b8138308334e326f35458df692e942d1f673090bf869ba34fc91ceee68eec13c",
+    "instrumented_sha256": "b8138308334e326f35458df692e942d1f673090bf869ba34fc91ceee68eec13c"
+  },
+  {
+    "path": "utils/uav_utils/include/uav_utils/geometry_utils.h",
+    "pinned_sha256": "f689982428c20d0e592fb9dae192e952109f7ac09e336b98302894ed864caee2",
+    "instrumented_sha256": "f689982428c20d0e592fb9dae192e952109f7ac09e336b98302894ed864caee2"
+  },
+  {
+    "path": "utils/uav_utils/include/uav_utils/utils.h",
+    "pinned_sha256": "19a30e688a760811c1e95b5b08da641d7edca7774e1b2ca4564106c519287a8f",
+    "instrumented_sha256": "19a30e688a760811c1e95b5b08da641d7edca7774e1b2ca4564106c519287a8f"
+  },
+  {
+    "path": "utils/uav_utils/package.xml",
+    "pinned_sha256": "e90b057f4a1f352a41e04add893341832cf02b2ae793d495bd6ea4135a5a2735",
+    "instrumented_sha256": "e90b057f4a1f352a41e04add893341832cf02b2ae793d495bd6ea4135a5a2735"
+  }
+]

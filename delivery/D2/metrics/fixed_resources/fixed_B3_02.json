@@ -1,0 +1,317 @@
+[
+  {
+    "cycle_including_warmup": 0,
+    "wall_ns": 1797256600073402573,
+    "elapsed_s": 0.051178083,
+    "processes": {
+      "38345": {
+        "rss": 775409664,
+        "pss": 760085504,
+        "cpu_percent": 0.0
+      }
+    },
+    "gpu_csv": "95, 747, 67, 1807, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 107,
+    "wall_ns": 1797256601083911730,
+    "elapsed_s": 1.061686262,
+    "processes": {
+      "38345": {
+        "rss": 1094402048,
+        "pss": 921291776,
+        "cpu_percent": 97.9
+      }
+    },
+    "gpu_csv": "59, 747, 68, 1957, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 218,
+    "wall_ns": 1797256602093201039,
+    "elapsed_s": 2.07097606,
+    "processes": {
+      "38345": {
+        "rss": 1422151680,
+        "pss": 1085365248,
+        "cpu_percent": 99.1
+      }
+    },
+    "gpu_csv": "57, 747, 68, 1957, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 328,
+    "wall_ns": 1797256603105200749,
+    "elapsed_s": 3.082975769,
+    "processes": {
+      "38345": {
+        "rss": 1747066880,
+        "pss": 1248078848,
+        "cpu_percent": 98.8
+      }
+    },
+    "gpu_csv": "61, 747, 68, 1957, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 437,
+    "wall_ns": 1797256604112715880,
+    "elapsed_s": 4.090492297,
+    "processes": {
+      "38345": {
+        "rss": 2069078016,
+        "pss": 1409362944,
+        "cpu_percent": 98.3
+      }
+    },
+    "gpu_csv": "60, 747, 68, 1957, 0x0000000000000000, Not Active, Not Active, Not Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 547,
+    "wall_ns": 1797256605115596413,
+    "elapsed_s": 5.093371504,
+    "processes": {
+      "38345": {
+        "rss": 2393939968,
+        "pss": 1572023296,
+        "cpu_percent": 97.7
+      }
+    },
+    "gpu_csv": "62, 747, 68, 1957, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 655,
+    "wall_ns": 1797256606123806255,
+    "elapsed_s": 6.101581276,
+    "processes": {
+      "38345": {
+        "rss": 2712911872,
+        "pss": 1731742720,
+        "cpu_percent": 98.2
+      }
+    },
+    "gpu_csv": "57, 747, 69, 1957, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 764,
+    "wall_ns": 1797256607135375533,
+    "elapsed_s": 7.113150553,
+    "processes": {
+      "38345": {
+        "rss": 3034959872,
+        "pss": 1893063680,
+        "cpu_percent": 98.9
+      }
+    },
+    "gpu_csv": "59, 747, 69, 1950, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 873,
+    "wall_ns": 1797256608140558733,
+    "elapsed_s": 8.118333754,
+    "processes": {
+      "38345": {
+        "rss": 3356938240,
+        "pss": 2054315008,
+        "cpu_percent": 98.4
+      }
+    },
+    "gpu_csv": "61, 747, 69, 1957, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 981,
+    "wall_ns": 1797256609152757141,
+    "elapsed_s": 9.130532162,
+    "processes": {
+      "38345": {
+        "rss": 3675848704,
+        "pss": 2213972992,
+        "cpu_percent": 98.9
+      }
+    },
+    "gpu_csv": "57, 747, 69, 1950, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 1089,
+    "wall_ns": 1797256610158454932,
+    "elapsed_s": 10.136230512,
+    "processes": {
+      "38345": {
+        "rss": 3994943488,
+        "pss": 2373815296,
+        "cpu_percent": 97.3
+      }
+    },
+    "gpu_csv": "55, 747, 69, 1957, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 1196,
+    "wall_ns": 1797256611166370533,
+    "elapsed_s": 11.144145554,
+    "processes": {
+      "38345": {
+        "rss": 4311035904,
+        "pss": 2532129792,
+        "cpu_percent": 98.3
+      }
+    },
+    "gpu_csv": "46, 747, 69, 1957, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 1304,
+    "wall_ns": 1797256612177570630,
+    "elapsed_s": 12.155345231,
+    "processes": {
+      "38345": {
+        "rss": 4629934080,
+        "pss": 2691775488,
+        "cpu_percent": 98.8
+      }
+    },
+    "gpu_csv": "41, 747, 69, 1942, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 1410,
+    "wall_ns": 1797256613183269259,
+    "elapsed_s": 13.161044279,
+    "processes": {
+      "38345": {
+        "rss": 4943204352,
+        "pss": 2848742400,
+        "cpu_percent": 98.5
+      }
+    },
+    "gpu_csv": "41, 747, 69, 1942, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 1516,
+    "wall_ns": 1797256614192383615,
+    "elapsed_s": 14.170158636,
+    "processes": {
+      "38345": {
+        "rss": 5256278016,
+        "pss": 3005512704,
+        "cpu_percent": 98.1
+      }
+    },
+    "gpu_csv": "33, 747, 69, 1957, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 1622,
+    "wall_ns": 1797256615204187280,
+    "elapsed_s": 15.18196279,
+    "processes": {
+      "38345": {
+        "rss": 5569212416,
+        "pss": 3162143744,
+        "cpu_percent": 98.9
+      }
+    },
+    "gpu_csv": "31, 747, 69, 1957, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 1726,
+    "wall_ns": 1797256616208360297,
+    "elapsed_s": 16.186135247,
+    "processes": {
+      "38345": {
+        "rss": 5876445184,
+        "pss": 3316022272,
+        "cpu_percent": 97.6
+      }
+    },
+    "gpu_csv": "26, 747, 69, 1957, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 1832,
+    "wall_ns": 1797256617218891803,
+    "elapsed_s": 17.196666893,
+    "processes": {
+      "38345": {
+        "rss": 6189645824,
+        "pss": 3472919552,
+        "cpu_percent": 99.0
+      }
+    },
+    "gpu_csv": "18, 747, 69, 1957, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 1936,
+    "wall_ns": 1797256618227923467,
+    "elapsed_s": 18.205698488,
+    "processes": {
+      "38345": {
+        "rss": 6496813056,
+        "pss": 3626736640,
+        "cpu_percent": 99.1
+      }
+    },
+    "gpu_csv": "16, 747, 69, 1957, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 2037,
+    "wall_ns": 1797256619234115385,
+    "elapsed_s": 19.211889917,
+    "processes": {
+      "38345": {
+        "rss": 6795071488,
+        "pss": 3776060416,
+        "cpu_percent": 97.4
+      }
+    },
+    "gpu_csv": "13, 747, 70, 1957, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  },
+  {
+    "cycle_including_warmup": 2142,
+    "wall_ns": 1797256620239025506,
+    "elapsed_s": 20.216800527,
+    "processes": {
+      "38345": {
+        "rss": 7105171456,
+        "pss": 3931335680,
+        "cpu_percent": 98.5
+      }
+    },
+    "gpu_csv": "8, 747, 70, 1942, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+    "gpu_query_status": 0,
+    "gpu_query_error": ""
+  }
+]

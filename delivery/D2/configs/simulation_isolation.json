@@ -1,0 +1,18 @@
+{
+  "scope": "software simulation only",
+  "physical_vehicle_drivers_launched": false,
+  "serial_devices_opened_by_launcher": false,
+  "controller_is_simulation": true,
+  "arming": "manual internal simulator flags; external arming services not called",
+  "mavros_endpoints": "remapped to dedicated unconnected simulation-only topics and services",
+  "ROS_DOMAIN_ID": 96,
+  "ROS_LOCALHOST_ONLY": 1,
+  "discovery_peers": [
+    "127.0.0.1"
+  ],
+  "multicast": false,
+  "Unity_TCP_endpoint": "127.0.0.1:10000",
+  "native_plant": "so3_quadrotor_simulator/quadrotor_simulator_so3",
+  "source_launch_sha256": "d2cf572dbc1805f4b069d65d5e60de462fcf62697bdb22ff46d3ea8885ef56a5",
+  "evidence": "recorded ROS graphs have no MAVROS/PX4 bridge nodes; original is_simulation branch verified in NetworkControl.cpp"
+}

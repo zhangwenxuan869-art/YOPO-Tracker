@@ -1,0 +1,20 @@
+{
+  "positions": [
+    [
+      45.0,
+      -50.0,
+      2.0
+    ],
+    [
+      45.0,
+      -53.0,
+      2.0
+    ],
+    [
+      44.5,
+      -48.5,
+      2.0
+    ]
+  ],
+  "selection": "pre-registered visual-clearance refinement after source2 tree occlusion in native default; no algorithm tuning"
+}

@@ -1,0 +1,904 @@
+{
+  "status": "EVIDENCE_AUDITED_WITH_FAILED_QUALIFICATIONS",
+  "tests": {
+    "tests": 77,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "runtime_runs_checked": 21,
+  "baseline_interface_checks_pass": true,
+  "all_modes_numeric_qualification_pass": false,
+  "mode_numeric_qualification": {
+    "S1": true,
+    "S3": true,
+    "P3": true,
+    "B3": false
+  },
+  "numeric_failures": [
+    {
+      "run": "fixed_B3_01",
+      "failed_samples": 3,
+      "max_abs": {
+        "endstate": 2.25752592086792e-05,
+        "target": 9.5367431640625e-06,
+        "cost": 1.6689300537109375e-05,
+        "score": 4.172325134277344e-06,
+        "time": 2.4437904357910156e-06
+      }
+    },
+    {
+      "run": "fixed_B3_02",
+      "failed_samples": 3,
+      "max_abs": {
+        "endstate": 2.25752592086792e-05,
+        "target": 9.5367431640625e-06,
+        "cost": 1.6689300537109375e-05,
+        "score": 4.172325134277344e-06,
+        "time": 2.4437904357910156e-06
+      }
+    },
+    {
+      "run": "fixed_B3_03",
+      "failed_samples": 3,
+      "max_abs": {
+        "endstate": 2.25752592086792e-05,
+        "target": 9.5367431640625e-06,
+        "cost": 1.6689300537109375e-05,
+        "score": 4.172325134277344e-06,
+        "time": 2.4437904357910156e-06
+      }
+    },
+    {
+      "run": "fixed_B3_04",
+      "failed_samples": 3,
+      "max_abs": {
+        "endstate": 2.25752592086792e-05,
+        "target": 9.5367431640625e-06,
+        "cost": 1.6689300537109375e-05,
+        "score": 4.172325134277344e-06,
+        "time": 2.4437904357910156e-06
+      }
+    },
+    {
+      "run": "fixed_B3_05",
+      "failed_samples": 3,
+      "max_abs": {
+        "endstate": 2.25752592086792e-05,
+        "target": 9.5367431640625e-06,
+        "cost": 1.6689300537109375e-05,
+        "score": 4.172325134277344e-06,
+        "time": 2.4437904357910156e-06
+      }
+    }
+  ],
+  "B3_admission_allowed": false,
+  "at_least_one_true_three_source_loop": true,
+  "strict_realtime_pass_all_runs": false,
+  "tracking_stability_pass_all_runs": false,
+  "negative_outcomes_preserved": true,
+  "runs": [
+    {
+      "name": "S3_repeat_01",
+      "mode": "S3",
+      "origin_ns": 1797248033300000000,
+      "world_id": "native-E1-96beb6ee-fb95-4e86-b1a7-a0ee26b85644",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 2134,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 2040,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 1832,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "S3_repeat_02",
+      "mode": "S3",
+      "origin_ns": 1797248265700000000,
+      "world_id": "native-E1-2ee51344-4ae0-417f-b635-317225c8ae05",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 2120,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1744,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 1162,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "S3_repeat_03",
+      "mode": "S3",
+      "origin_ns": 1797248498100000000,
+      "world_id": "native-E1-4afef943-19d0-4461-a9c8-d5fdcd830fa8",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 2079,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1616,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 1056,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "S3_repeat_04",
+      "mode": "S3",
+      "origin_ns": 1797248730400000000,
+      "world_id": "native-E1-d524fb7c-1d80-4d56-bbf5-06e5561b9474",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 2116,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1628,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 1041,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "S3_repeat_05",
+      "mode": "S3",
+      "origin_ns": 1797248962700000000,
+      "world_id": "native-E1-9190a260-eccb-4d7e-ba2e-59876ce69675",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 2095,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1907,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 1343,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "S1_repeat_01",
+      "mode": "S1",
+      "origin_ns": 1797249194900000000,
+      "world_id": "native-E1-eba98047-5cd9-4423-86d9-884eeb8773e5",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1582,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 863,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 292,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "S1_repeat_02",
+      "mode": "S1",
+      "origin_ns": 1797249427100000000,
+      "world_id": "native-E1-aadd095c-834b-4b2d-830c-b1cc791eb5a5",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1649,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1029,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 223,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "S1_repeat_03",
+      "mode": "S1",
+      "origin_ns": 1797249659400000000,
+      "world_id": "native-E1-0afa2e03-d76f-4aae-a941-3407328d53ed",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1447,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 978,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 391,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "S1_repeat_04",
+      "mode": "S1",
+      "origin_ns": 1797249891700000000,
+      "world_id": "native-E1-80cc6778-820c-4813-a020-5c64d2a24327",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1551,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1191,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 462,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "S1_repeat_05",
+      "mode": "S1",
+      "origin_ns": 1797250123900000000,
+      "world_id": "native-E1-4b2726b1-c001-44a9-8b6b-3602c0cc22b9",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1574,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1112,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 425,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "B3_repeat_01",
+      "mode": "B3",
+      "origin_ns": 1797250356100000000,
+      "world_id": "native-E1-980c59dd-a9de-4558-89dd-b62897125418",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1982,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1379,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 469,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "B3_repeat_02",
+      "mode": "B3",
+      "origin_ns": 1797250588300000000,
+      "world_id": "native-E1-057be3eb-4ff4-4dac-ac0f-e1ec3d00e724",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1821,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1376,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 390,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "B3_repeat_03",
+      "mode": "B3",
+      "origin_ns": 1797250820500000000,
+      "world_id": "native-E1-0c9a473d-b927-42cd-9807-f0ad2bc6d68e",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 2007,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1412,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 402,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "B3_repeat_04",
+      "mode": "B3",
+      "origin_ns": 1797251052700000000,
+      "world_id": "native-E1-9d316caf-03c6-4aa2-8846-a36ff4650ea2",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1984,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1398,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 339,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "B3_repeat_05",
+      "mode": "B3",
+      "origin_ns": 1797251285000000000,
+      "world_id": "native-E1-16ed60f7-0050-4677-aada-fc559bb424d2",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1899,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1302,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 371,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "P3_repeat_01",
+      "mode": "P3",
+      "origin_ns": 1797251517300000000,
+      "world_id": "native-E1-0adc9332-bad6-489d-a8a4-33a84b6ec908",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 2093,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1615,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 989,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "P3_repeat_02",
+      "mode": "P3",
+      "origin_ns": 1797251749800000000,
+      "world_id": "native-E1-c2c2c54e-504b-48cf-b1a4-bfb1b0f93bb9",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1957,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1321,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 650,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "P3_repeat_03",
+      "mode": "P3",
+      "origin_ns": 1797251982300000000,
+      "world_id": "native-E1-f3ae4191-4c25-4e58-a5d9-ecda55099c8a",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1815,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 1280,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 796,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "P3_repeat_04",
+      "mode": "P3",
+      "origin_ns": 1797252214900000000,
+      "world_id": "native-E1-2f87848c-f45c-45c6-9ec4-4e78a2798b69",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1582,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 915,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 505,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "P3_repeat_05",
+      "mode": "P3",
+      "origin_ns": 1797252447700000000,
+      "world_id": "native-E1-127ef2fb-5d29-4897-b573-2cdee7ee8912",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 1475,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 933,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 475,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    },
+    {
+      "name": "S3_stability_30min",
+      "mode": "S3",
+      "origin_ns": 1797252680600000000,
+      "world_id": "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+      "single_Unity_connection": true,
+      "private_truth_blind_actors": 3,
+      "sources": [
+        {
+          "source": 0,
+          "adopted_records": 14793,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 1,
+          "adopted_records": 13691,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        },
+        {
+          "source": 2,
+          "adopted_records": 12956,
+          "duplicate_key_count": 0,
+          "input_accounting_balanced": true
+        }
+      ]
+    }
+  ],
+  "replays": [
+    {
+      "file": "replay_current_0.json",
+      "status": "PASS",
+      "source": 0,
+      "world_id": "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+      "callbacks": 2868,
+      "policy_calls": 124,
+      "actual_commands_equal_bytes": 1089,
+      "candidate_commits": 123,
+      "candidate_rollbacks_recomputed": 1,
+      "per_frame_checkpoint_restoration": false,
+      "state_restoration": "only locally computed active/pending buffers and rejected speculative rollback; never loaded recorded frame checkpoints",
+      "network_outputs": "recorded actual GPU service outputs; live/benchmark forward checks are separate",
+      "errors": [],
+      "adopted_nms_discrete_checks": 123,
+      "pending_candidate_at_prefix_end": false,
+      "prefix_boundary_contract": "after_callback_and_candidate_decision"
+    },
+    {
+      "file": "replay_current_1.json",
+      "status": "PASS",
+      "source": 1,
+      "world_id": "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+      "callbacks": 2770,
+      "policy_calls": 68,
+      "actual_commands_equal_bytes": 1089,
+      "candidate_commits": 68,
+      "candidate_rollbacks_recomputed": 0,
+      "per_frame_checkpoint_restoration": false,
+      "state_restoration": "only locally computed active/pending buffers and rejected speculative rollback; never loaded recorded frame checkpoints",
+      "network_outputs": "recorded actual GPU service outputs; live/benchmark forward checks are separate",
+      "errors": [],
+      "adopted_nms_discrete_checks": 68,
+      "pending_candidate_at_prefix_end": false,
+      "prefix_boundary_contract": "after_callback_and_candidate_decision"
+    },
+    {
+      "file": "replay_current_2.json",
+      "status": "PASS",
+      "source": 2,
+      "world_id": "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+      "callbacks": 2675,
+      "policy_calls": 21,
+      "actual_commands_equal_bytes": 696,
+      "candidate_commits": 21,
+      "candidate_rollbacks_recomputed": 0,
+      "per_frame_checkpoint_restoration": false,
+      "state_restoration": "only locally computed active/pending buffers and rejected speculative rollback; never loaded recorded frame checkpoints",
+      "network_outputs": "recorded actual GPU service outputs; live/benchmark forward checks are separate",
+      "errors": [],
+      "adopted_nms_discrete_checks": 21,
+      "pending_candidate_at_prefix_end": false,
+      "prefix_boundary_contract": "after_callback_and_candidate_decision"
+    },
+    {
+      "file": "replay_fault_0.json",
+      "status": "PASS",
+      "source": 0,
+      "world_id": "native-E1-e197f096-dafe-4146-b68c-2688fbd26686",
+      "callbacks": 2629,
+      "policy_calls": 162,
+      "actual_commands_equal_bytes": 783,
+      "candidate_commits": 158,
+      "candidate_rollbacks_recomputed": 4,
+      "per_frame_checkpoint_restoration": false,
+      "state_restoration": "only locally computed active/pending buffers and rejected speculative rollback; never loaded recorded frame checkpoints",
+      "network_outputs": "recorded actual GPU service outputs; live/benchmark forward checks are separate",
+      "errors": [],
+      "adopted_nms_discrete_checks": 158,
+      "pending_candidate_at_prefix_end": false,
+      "prefix_boundary_contract": "legacy callback boundary"
+    },
+    {
+      "file": "replay_fault_1.json",
+      "status": "PASS",
+      "source": 1,
+      "world_id": "native-E1-e197f096-dafe-4146-b68c-2688fbd26686",
+      "callbacks": 2615,
+      "policy_calls": 123,
+      "actual_commands_equal_bytes": 821,
+      "candidate_commits": 121,
+      "candidate_rollbacks_recomputed": 2,
+      "per_frame_checkpoint_restoration": false,
+      "state_restoration": "only locally computed active/pending buffers and rejected speculative rollback; never loaded recorded frame checkpoints",
+      "network_outputs": "recorded actual GPU service outputs; live/benchmark forward checks are separate",
+      "errors": [],
+      "adopted_nms_discrete_checks": 121,
+      "pending_candidate_at_prefix_end": false,
+      "prefix_boundary_contract": "legacy callback boundary"
+    },
+    {
+      "file": "replay_fault_2.json",
+      "status": "PASS",
+      "source": 2,
+      "world_id": "native-E1-e197f096-dafe-4146-b68c-2688fbd26686",
+      "callbacks": 2623,
+      "policy_calls": 51,
+      "actual_commands_equal_bytes": 883,
+      "candidate_commits": 51,
+      "candidate_rollbacks_recomputed": 0,
+      "per_frame_checkpoint_restoration": false,
+      "state_restoration": "only locally computed active/pending buffers and rejected speculative rollback; never loaded recorded frame checkpoints",
+      "network_outputs": "recorded actual GPU service outputs; live/benchmark forward checks are separate",
+      "errors": [],
+      "adopted_nms_discrete_checks": 51,
+      "pending_candidate_at_prefix_end": false,
+      "prefix_boundary_contract": "legacy callback boundary"
+    },
+    {
+      "file": "forward_replay_single_0.json",
+      "status": "PASS",
+      "source": 0,
+      "world_id": "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+      "callbacks": 2868,
+      "policy_calls": 124,
+      "actual_commands_equal_bytes": 327,
+      "candidate_commits": 123,
+      "candidate_rollbacks_recomputed": 1,
+      "per_frame_checkpoint_restoration": false,
+      "state_restoration": "only locally computed active/pending buffers and rejected speculative rollback; never loaded recorded frame checkpoints",
+      "network_outputs": "actual GPU recomputation supplied into the original continuously evolving callbacks",
+      "errors": [],
+      "adopted_nms_discrete_checks": 123,
+      "pending_candidate_at_prefix_end": false,
+      "prefix_boundary_contract": "after_callback_and_candidate_decision",
+      "forward_audit": {
+        "mode": "single",
+        "actual_GPU_forwards": 124,
+        "all_five_heads_max_abs": {
+          "endstate": 3.5762786865234375e-07,
+          "target": 1.430511474609375e-06,
+          "cost": 4.76837158203125e-07,
+          "score": 1.862645149230957e-08,
+          "time": 8.940696716308594e-08
+        },
+        "score_masks_exact": true,
+        "recorded_callback_discrete_states_exact": true,
+        "actual_commands_compared": 1089,
+        "numeric_command_max_abs": 9.015393120925808e-07,
+        "state_numeric_max_abs": 3.41394122937988e-06,
+        "actual_evolved_history_obs_max_abs": 0.0,
+        "actual_callback_computed_obs_used": true,
+        "atol": 1e-05,
+        "rtol": 0.0001,
+        "batch_companions": null,
+        "source_row_order": null,
+        "state_source": "computed continuously from original callbacks; no frame checkpoints loaded"
+      }
+    },
+    {
+      "file": "forward_replay_single_1.json",
+      "status": "PASS",
+      "source": 1,
+      "world_id": "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+      "callbacks": 2770,
+      "policy_calls": 68,
+      "actual_commands_equal_bytes": 105,
+      "candidate_commits": 68,
+      "candidate_rollbacks_recomputed": 0,
+      "per_frame_checkpoint_restoration": false,
+      "state_restoration": "only locally computed active/pending buffers and rejected speculative rollback; never loaded recorded frame checkpoints",
+      "network_outputs": "actual GPU recomputation supplied into the original continuously evolving callbacks",
+      "errors": [],
+      "adopted_nms_discrete_checks": 68,
+      "pending_candidate_at_prefix_end": false,
+      "prefix_boundary_contract": "after_callback_and_candidate_decision",
+      "forward_audit": {
+        "mode": "single",
+        "actual_GPU_forwards": 68,
+        "all_five_heads_max_abs": {
+          "endstate": 8.940696716308594e-07,
+          "target": 1.9073486328125e-06,
+          "cost": 9.5367431640625e-07,
+          "score": 8.940696716308594e-08,
+          "time": 1.1920928955078125e-07
+        },
+        "score_masks_exact": true,
+        "recorded_callback_discrete_states_exact": true,
+        "actual_commands_compared": 1089,
+        "numeric_command_max_abs": 6.0121293499193484e-06,
+        "state_numeric_max_abs": 5.116232671298349e-06,
+        "actual_evolved_history_obs_max_abs": 0.0,
+        "actual_callback_computed_obs_used": true,
+        "atol": 1e-05,
+        "rtol": 0.0001,
+        "batch_companions": null,
+        "source_row_order": null,
+        "state_source": "computed continuously from original callbacks; no frame checkpoints loaded"
+      }
+    },
+    {
+      "file": "forward_replay_single_2.json",
+      "status": "PASS",
+      "source": 2,
+      "world_id": "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+      "callbacks": 2675,
+      "policy_calls": 21,
+      "actual_commands_equal_bytes": 182,
+      "candidate_commits": 21,
+      "candidate_rollbacks_recomputed": 0,
+      "per_frame_checkpoint_restoration": false,
+      "state_restoration": "only locally computed active/pending buffers and rejected speculative rollback; never loaded recorded frame checkpoints",
+      "network_outputs": "actual GPU recomputation supplied into the original continuously evolving callbacks",
+      "errors": [],
+      "adopted_nms_discrete_checks": 21,
+      "pending_candidate_at_prefix_end": false,
+      "prefix_boundary_contract": "after_callback_and_candidate_decision",
+      "forward_audit": {
+        "mode": "single",
+        "actual_GPU_forwards": 21,
+        "all_five_heads_max_abs": {
+          "endstate": 1.0132789611816406e-06,
+          "target": 1.9073486328125e-06,
+          "cost": 9.5367431640625e-07,
+          "score": 1.1175870895385742e-08,
+          "time": 1.1920928955078125e-07
+        },
+        "score_masks_exact": true,
+        "recorded_callback_discrete_states_exact": true,
+        "actual_commands_compared": 696,
+        "numeric_command_max_abs": 3.0166274589404907e-06,
+        "state_numeric_max_abs": 1.4181685541458933e-06,
+        "actual_evolved_history_obs_max_abs": 0.0,
+        "actual_callback_computed_obs_used": true,
+        "atol": 1e-05,
+        "rtol": 0.0001,
+        "batch_companions": null,
+        "source_row_order": null,
+        "state_source": "computed continuously from original callbacks; no frame checkpoints loaded"
+      }
+    }
+  ],
+  "D3_started": false
+}

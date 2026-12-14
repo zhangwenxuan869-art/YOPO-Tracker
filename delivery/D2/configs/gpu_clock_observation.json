@@ -1,0 +1,18 @@
+{
+  "wall_ns": 1797251990427454608,
+  "context": "P3_repeat_02 live protocol; one observational sample, not entire-run attribution",
+  "fields": [
+    "utilization.gpu",
+    "memory.used",
+    "temperature.gpu",
+    "clocks.sm",
+    "clocks_event_reasons.active",
+    "clocks_event_reasons.sw_thermal_slowdown",
+    "clocks_event_reasons.hw_thermal_slowdown",
+    "clocks_event_reasons.sw_power_cap",
+    "clocks_event_reasons.hw_power_brake_slowdown"
+  ],
+  "values": "69, 1931, 87, 1770, 0x0000000000000004, Not Active, Not Active, Active, Not Active",
+  "exit_code": 0,
+  "stderr": ""
+}

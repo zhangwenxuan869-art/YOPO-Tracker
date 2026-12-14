@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "source": 2,
+  "world_id": "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+  "callbacks": 2675,
+  "policy_calls": 21,
+  "actual_commands_equal_bytes": 182,
+  "candidate_commits": 21,
+  "candidate_rollbacks_recomputed": 0,
+  "per_frame_checkpoint_restoration": false,
+  "state_restoration": "only locally computed active/pending buffers and rejected speculative rollback; never loaded recorded frame checkpoints",
+  "network_outputs": "actual GPU recomputation supplied into the original continuously evolving callbacks",
+  "errors": [],
+  "adopted_nms_discrete_checks": 21,
+  "pending_candidate_at_prefix_end": false,
+  "prefix_boundary_contract": "after_callback_and_candidate_decision",
+  "forward_audit": {
+    "mode": "single",
+    "actual_GPU_forwards": 21,
+    "all_five_heads_max_abs": {
+      "endstate": 1.0132789611816406e-06,
+      "target": 1.9073486328125e-06,
+      "cost": 9.5367431640625e-07,
+      "score": 1.1175870895385742e-08,
+      "time": 1.1920928955078125e-07
+    },
+    "score_masks_exact": true,
+    "recorded_callback_discrete_states_exact": true,
+    "actual_commands_compared": 696,
+    "numeric_command_max_abs": 3.0166274589404907e-06,
+    "state_numeric_max_abs": 1.4181685541458933e-06,
+    "actual_evolved_history_obs_max_abs": 0.0,
+    "actual_callback_computed_obs_used": true,
+    "atol": 1e-05,
+    "rtol": 0.0001,
+    "batch_companions": null,
+    "source_row_order": null,
+    "state_source": "computed continuously from original callbacks; no frame checkpoints loaded"
+  }
+}

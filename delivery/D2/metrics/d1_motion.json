@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "basis": "original CDR and five outputs, independent E0 estimator chain; reviewer CSV not used",
+  "full_frames": 300,
+  "filter_state_max_abs": 0.0,
+  "same_epoch_truth": {
+    "frames": 300,
+    "truth_valid": 298,
+    "accepted": 269,
+    "within05": 222,
+    "error_median_p95": [
+      0.32517243873087026,
+      0.7438315290480556
+    ],
+    "oracle_depth_within05": 269,
+    "oracle_direction_within05": 227
+  },
+  "motion": {
+    "frames": 76,
+    "truth_valid": 76,
+    "accepted": 74,
+    "within05": 54,
+    "error_median_p95": [
+      0.38389722214873223,
+      1.2512153737705123
+    ],
+    "oracle_depth_within05": 74,
+    "oracle_direction_within05": 57
+  },
+  "high_score_depth_segment_232_246": {
+    "frames": 15,
+    "truth_valid": 15,
+    "accepted": 15,
+    "within05": 0,
+    "error_median_p95": [
+      1.107764807490728,
+      1.5459436548772194
+    ],
+    "oracle_depth_within05": 15,
+    "oracle_direction_within05": 1
+  },
+  "segment_min_selected_score": 0.9999008178710938,
+  "segment_depth_bias_median": 1.1051722465525797,
+  "segment_bearing_xy_median_deg": 0.6573931130317294,
+  "limits": "oracle replacements evaluator only; no fusion, no localization gain claim, no IID statistics"
+}

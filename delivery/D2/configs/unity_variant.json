@@ -1,0 +1,30 @@
+{
+  "observer_only": true,
+  "truth_to_policy": false,
+  "files": [
+    {
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/snapshots/Assembly-CSharp.original.dll",
+      "sha256": "d473efcfb961f89ace31f64442444fb52af17631d1fb07c6d1862064a449daf6"
+    },
+    {
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/unity_three/Tracker_Data/Managed/Assembly-CSharp.dll",
+      "sha256": "b3ead9c3062499a968d156abb4004e138276a7a8129cdd1a18d29a512dde3775"
+    },
+    {
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/unity_three/Tracker_Data/Managed/D2.Observer.dll",
+      "sha256": "765e3af94b081ac595a04a798aba3179d0e194cbf7bc3ffbf249708739edb411"
+    },
+    {
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/unity_three/Tracker_Data/Managed/UnitySensorsROSRuntime.dll",
+      "sha256": "3c44c23d2655acbaaf3bcf72610ad826c09a924b8f1fbb8c9579907f81af19d3"
+    },
+    {
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/YOPO-Tracker-Coop/experiments/d2/D2Observer.cs",
+      "sha256": "feb76d4f317bc075205368b52fcd3381ad5671e2c82ffe75b3fcb8ec0902eb9e"
+    },
+    {
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/YOPO-Tracker-Coop/experiments/d2/InjectD2Observer.cs",
+      "sha256": "24daab1ba896b629c610794e449a5e530ea5fabd55890e2e65d6b82c4aa26765"
+    }
+  ]
+}

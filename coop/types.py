@@ -1,6 +1,7 @@
 """Timestamped immutable sensor interfaces; evaluation labels have a separate type."""
 from dataclasses import dataclass,field
 import numpy as np
+import hashlib,json
 
 def frozen_array(value, shape=None):
     a=np.array(value,dtype=np.float64,copy=True)
@@ -50,14 +51,45 @@ class Message:
     capture_ns:int
     arrival_ns:int
     payload:object
+    calib_id:str="legacy"
+    world_epoch:int=0
     def __post_init__(self):
-        if self.epoch<0 or self.seq<0 or self.capture_ns<0 or self.arrival_ns<0:raise ValueError("negative clock/identity")
+        if self.world_epoch<0 or self.epoch<0 or self.seq<0 or self.capture_ns<0 or self.arrival_ns<0:raise ValueError("negative clock/identity")
         if self.kind not in ("rgb","depth","odom"):raise ValueError("unknown stream")
         if self.kind=="odom" and not isinstance(self.payload,Pose):raise TypeError("odometry payload")
         if self.kind!="odom" and not isinstance(self.payload,Image):raise TypeError("image payload")
         if self.kind=="odom" and self.payload.stamp_ns!=self.capture_ns:raise ValueError("pose timestamp mismatch")
     @property
-    def exposure_key(self):return (self.world_id,self.epoch,self.source,self.kind,self.capture_ns)
+    def exposure_key(self):return (self.world_id,self.world_epoch,self.epoch,self.source,self.kind,self.capture_ns)
+
+@dataclass(frozen=True,slots=True)
+class Stamp:
+    world_id:str
+    source:str
+    epoch:int
+    seq:int
+    capture_ns:int
+    calib_id:str="legacy"
+    world_epoch:int=0
+    @property
+    def key(self):return (self.world_id,self.world_epoch,self.epoch,self.source,self.seq)
+
+@dataclass(frozen=True,slots=True)
+class PoseSnapshot:
+    tag:Stamp
+    value:Pose
+    def __post_init__(self):
+        if self.tag.capture_ns!=self.value.stamp_ns:raise ValueError("snapshot clock mismatch")
+    @property
+    def stamp_ns(self):return self.value.stamp_ns
+    @property
+    def position(self):return self.value.position
+    @property
+    def quaternion_xyzw(self):return self.value.quaternion_xyzw
+    @property
+    def velocity(self):return self.value.velocity
+    @property
+    def position_covariance(self):return self.value.position_covariance
 
 @dataclass(frozen=True,slots=True)
 class Frame:
@@ -66,16 +98,29 @@ class Frame:
     epoch:int
     rgb:Message
     depth:Message
-    pose:Pose
+    pose:PoseSnapshot
     bracket_ns:tuple
     ready_ns:int
     extrapolated:bool=False
     def __post_init__(self):
         if any((m.world_id,m.source,m.epoch)!=(self.world_id,self.source,self.epoch) for m in (self.rgb,self.depth)):
             raise ValueError("mixed identity")
-        if self.pose.stamp_ns!=self.rgb.capture_ns:raise ValueError("pose must be at RGB time")
+        if not isinstance(self.pose,PoseSnapshot) or self.pose.tag!=self.tag:
+            raise ValueError("pose provenance differs from exposure")
+        if self.depth.world_epoch!=self.rgb.world_epoch:raise ValueError("mixed world epoch")
+        if self.depth.calib_id!=self.rgb.calib_id:raise ValueError("mixed calibration")
+        if self.ready_ns<max(self.rgb.arrival_ns,self.depth.arrival_ns):raise ValueError("frame ready before input arrived")
     @property
-    def key(self):return (self.world_id,self.epoch,self.source,self.rgb.seq)
+    def tag(self):return Stamp(self.world_id,self.source,self.epoch,self.rgb.seq,self.rgb.capture_ns,self.rgb.calib_id,self.rgb.world_epoch)
+    @property
+    def world_epoch(self):return self.rgb.world_epoch
+    @property
+    def key(self):return self.tag.key
+    @property
+    def fingerprint(self):
+        h=hashlib.sha256(json.dumps([self.key,self.rgb.capture_ns,self.depth.capture_ns,self.rgb.calib_id,self.rgb.payload.encoding,self.depth.payload.encoding,self.bracket_ns]).encode())
+        for a in (self.rgb.payload.pixels,self.depth.payload.pixels,self.pose.position,self.pose.quaternion_xyzw,self.pose.velocity,self.pose.position_covariance):h.update(a.tobytes())
+        return h.hexdigest()
 
 @dataclass(frozen=True,slots=True)
 class EvalLabels:

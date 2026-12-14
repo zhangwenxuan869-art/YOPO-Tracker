@@ -1,0 +1,36 @@
+{
+  "status": "CAPTURED_REQUIRES_ATTITUDE_AUDIT",
+  "seconds": 120.0,
+  "origin_ns": 1797254548793653931,
+  "mode": "render_only",
+  "genuine_shared_world": true,
+  "neural_models": 0,
+  "native_flight_controllers": 0,
+  "pose_source": "explicit analytic slow translation plus roll/pitch/yaw, not a closed-loop policy",
+  "rates": {
+    "0_rgb": 4.875,
+    "0_depth": 4.875,
+    "1_rgb": 4.841666666666667,
+    "1_depth": 4.875,
+    "2_rgb": 4.841666666666667,
+    "2_depth": 4.875
+  },
+  "source_header_to_DDS_publish_ms": {
+    "0": {
+      "p50": 61.822301,
+      "p95": 71.08009759999999,
+      "max": 76.935701
+    },
+    "1": {
+      "p50": 122.983968,
+      "p95": 139.634298,
+      "max": 158.047101
+    },
+    "2": {
+      "p50": 184.037417,
+      "p95": 208.798297,
+      "max": 222.156889
+    }
+  },
+  "D3_started": false
+}

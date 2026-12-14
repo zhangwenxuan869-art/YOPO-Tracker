@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "source_events_sha256": "1e2ad012c2b99093eb92b53e973e5ea6cf0186eb8e4ae53f287084252716eb6e",
+  "source_messages_sha256": "218324a7b689e8a7c247faf003b710f7b54de196a0e17f3394cd39c048abad7f",
+  "input_events": 2236,
+  "strict_pairs": 530,
+  "actual_resets": 1,
+  "stats": {
+    "input_odom": 1160,
+    "received_odom": 1150,
+    "input_depth": 539,
+    "push_rejected_depth": 6,
+    "stale_on_arrival": 2,
+    "diagnostic_events_total": 26,
+    "pose_queue_overflow": 894,
+    "evicted_odom": 1022,
+    "input_rgb": 537,
+    "push_rejected_rgb": 6,
+    "received_depth": 533,
+    "received_rgb": 531,
+    "paired": 530,
+    "exact_pairs": 530,
+    "consumed_rgb": 530,
+    "consumed_depth": 530,
+    "dropped_depth": 3,
+    "expired_depth": 3,
+    "flushed_images": 0,
+    "flushed_poses": 128,
+    "resets": 1,
+    "reset_guard": 20,
+    "push_rejected_odom": 10,
+    "dropped_rgb": 1,
+    "older_unmatched": 1
+  },
+  "accounting": {
+    "rgb": {
+      "offered": 537,
+      "admitted": 531,
+      "push_rejected": 6,
+      "consumed": 530,
+      "dropped": 1,
+      "queued": 0,
+      "balanced": true
+    },
+    "depth": {
+      "offered": 539,
+      "admitted": 533,
+      "push_rejected": 6,
+      "consumed": 530,
+      "dropped": 3,
+      "queued": 0,
+      "balanced": true
+    }
+  },
+  "scope": "complete arrival/source/reset metadata and actual content hashes; all sensor bytes read for this audit; only startup-stale/reset-neighbourhood raw images included here; full policy callback package remains in D1",
+  "software_source_time_not_hardware_exposure": true,
+  "D3_started": false
+}

@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "three_native_streams": [
+    178,
+    169,
+    144
+  ],
+  "independent_projection_max_px": 0.00016756699493108404,
+  "rgb_depth_center_max_m": 0.0,
+  "measured_mount_median_body_flu": [
+    0.15999984741210938,
+    0.0,
+    0.0
+  ],
+  "measured_mount_max_error_m": 1.5986494658381714e-07,
+  "declared_legacy_mount": [
+    0,
+    0,
+    0.1
+  ],
+  "network_equivalent_mount": [
+    0,
+    0,
+    0
+  ],
+  "perturbations": [
+    {
+      "perturbed_source": 0,
+      "observed_source": 0,
+      "translation_m": 0.5
+    },
+    {
+      "perturbed_source": 0,
+      "observed_source": 1,
+      "translation_m": 0.0
+    },
+    {
+      "perturbed_source": 0,
+      "observed_source": 2,
+      "translation_m": 0.0
+    },
+    {
+      "perturbed_source": 1,
+      "observed_source": 0,
+      "translation_m": 0.0
+    },
+    {
+      "perturbed_source": 1,
+      "observed_source": 1,
+      "translation_m": 0.5
+    },
+    {
+      "perturbed_source": 1,
+      "observed_source": 2,
+      "translation_m": 0.0
+    },
+    {
+      "perturbed_source": 2,
+      "observed_source": 0,
+      "translation_m": 0.0
+    },
+    {
+      "perturbed_source": 2,
+      "observed_source": 1,
+      "translation_m": 0.0
+    },
+    {
+      "perturbed_source": 2,
+      "observed_source": 2,
+      "translation_m": 0.5
+    }
+  ],
+  "peer_occlusion_depth_roi": {
+    "baseline": {
+      "pixels": 1125,
+      "median_m": 4.747,
+      "fraction_under3m": 0.0
+    },
+    "peer_blocks_target": {
+      "pixels": 1125,
+      "median_m": 2.32,
+      "fraction_under3m": 0.6266666666666667
+    },
+    "restore_peer": {
+      "pixels": 1125,
+      "median_m": 4.742,
+      "fraction_under3m": 0.0
+    }
+  },
+  "pixel_identity_labelled": false,
+  "truth_to_policy": false,
+  "limits": "static native translations and projected supervision reference; dynamic loop/video evidence recorded separately; no hardware exposure metrology"
+}

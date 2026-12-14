@@ -4,6 +4,8 @@ from pathlib import Path
 import numpy as np
 from .trace import read_blob,read_array
 from .cdr import image,odometry,CDR
+from coop.truth import bracket
+from collections import Counter
 from coop.types import Message,Pose,Image as SensorImage
 from coop.sync import Synchronizer,SyncConfig
 from experiments.baseline_probe import write_json,load_policy
@@ -22,21 +24,18 @@ def truth_coverage(primary,evaluation):
         # Argument ordering is exactly the original depth,rgb callback.
         times=[image(read_blob(truth_coverage.policy_root,e["arguments"][1]["blob"]))["stamp_ns"] for e in starts]
     else:times=[e["capture_ns"] for e in primary if e["kind"]=="diagnostic_frame"]
-    coverage={}
+    coverage={};resets=sorted(e.get("dds_source_ns",e["wall_ns"]) for e in evaluation if e.get("topic")=="/respawn")
     for topic in ("/character_0/odom","/drone_0/odom"):
         t=np.array(sorted({e["sender_header_ns"] for e in evaluation if e.get("topic")==topic}),dtype=np.int64)
-        matched=0;gaps=[]
-        for stamp in times:
-            i=int(np.searchsorted(t,stamp))
-            if i<len(t) and t[i]==stamp:matched+=1;gaps.append(0);continue
-            if 0<i<len(t):
-                gap=int(t[i]-t[i-1])
-                if gap <= (150_000_000 if topic=="/character_0/odom" else 40_000_000):
-                    matched+=1;gaps.append(gap/1e6)
+        matched=0;gaps=[];reasons=Counter();missing_frames=[]
+        for ordinal,stamp in enumerate(times):
+            result,reason=bracket(t,stamp,resets,150_000_000 if topic=="/character_0/odom" else 40_000_000)
+            if result is None:reasons[reason]+=1;missing_frames.append(ordinal);continue
+            lo,hi,_=result;matched+=1;gaps.append((int(t[hi])-int(t[lo]))/1e6)
         coverage[topic]={"n_frames":len(times),"matched":matched,"fraction":matched/len(times) if times else 0,
                          "first_before_frame":bool(len(t) and t[0]<=min(times)),
                          "last_after_frame":bool(len(t) and t[-1]>=max(times)),
-                         "bracket_span_ms":summary(gaps)}
+                         "bracket_span_ms":summary(gaps),"missing_frame_indices":missing_frames,"missing_reasons":dict(reasons)}
     return coverage
 
 def main(argv=None):
@@ -111,11 +110,14 @@ def main(argv=None):
         w=csv.DictWriter(f,fieldnames=list(frames[0]));w.writeheader();w.writerows(frames)
     input_events=[e for e in primary if e["kind"]=="input"]
     result={"status":"PASS","truth_coverage":coverage,"strict_pairs":len(frames),"strict_stats":dict(sync.stats),
-            "wrong_pair":0,"cross_epoch_consumption":0,"same_exposure_consumed_twice":0,
+            "wrong_pair":sum(abs(f["depth_ns"]-f["capture_ns"])>10_000_000 for f in frames),
+            "cross_epoch_consumption":sum(f["epoch"]!=int(np.searchsorted(resets,f["capture_ns"],side="right")) or any(int(np.searchsorted(resets,t,side="right"))!=f["epoch"] for t in [f["depth_ns"],f["bracket_lo_ns"],f["bracket_hi_ns"]]) for f in frames),
+            "same_exposure_consumed_twice":len(frames)-len({(f["epoch"],f["capture_ns"]) for f in frames}),
+            "input_accounting":sync.accounting(),
             "strict_skew_ms":summary([f["skew_ms"] for f in frames]),
             "strict_pose_span_ms":summary([f["pose_span_ms"] for f in frames]),
             "strict_wait_from_header_ms":summary([(f["ready_ns"]-f["capture_ns"])/1e6 for f in frames]),
-            "unpaired_at_end_before_explicit_drain":pending_before,"rejections":sync.events,
+            "unpaired_at_end_before_explicit_drain":pending_before,"rejections":list(sync.events),
             "forward_recomputed":len(chosen),"forward_max_abs":forward_errors,
             "dds_received_valid":sum(e.get("dds_received_ns",0)>0 for e in input_events),
             "dds_received_total":len(input_events),
@@ -124,6 +126,9 @@ def main(argv=None):
     # Endpoints and denominator are hard gates, rather than dropping unmatched truth.
     if any(not c["first_before_frame"] or not c["last_after_frame"] or c["fraction"]<.99 for c in coverage.values()):
         result["status"]="BLOCKED_TRUTH_COVERAGE"
+    missing=set().union(*(set(v["missing_frame_indices"]) for v in coverage.values()))
+    result["common_truth"]={"n_frames":next(iter(coverage.values()))["n_frames"],"missing_frame_indices":sorted(missing),"matched":next(iter(coverage.values()))["n_frames"]-len(missing)}
+    if any(result[k] for k in ["wrong_pair","cross_epoch_consumption","same_exposure_consumed_twice"]) or not all(v["balanced"] for v in result["input_accounting"].values()):result["status"]="BLOCKED_SYNC_ACCOUNTING"
     write_json(out/"analysis.json",result);print(json.dumps({k:v for k,v in result.items() if k!="rejections"},indent=2))
     return int(result["status"]!="PASS")
 

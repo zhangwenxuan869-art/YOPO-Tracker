@@ -1,0 +1,4302 @@
+[
+  {
+    "file": "valid_start.mp4",
+    "fps": 10,
+    "start_s": 0.0,
+    "end_s": 8.0,
+    "run": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_stability_30min",
+    "frame_map": [
+      {
+        "frame": 0,
+        "time_ns": 1797252680600000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              50
+            ],
+            "capture_ns": 1797252680541713953,
+            "raw_file": "raw/000000.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              50
+            ],
+            "capture_ns": 1797252680541713953,
+            "raw_file": "raw/000000.npz"
+          },
+          {
+            "source": 2,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_2",
+              50
+            ],
+            "capture_ns": 1797252680541713953,
+            "raw_file": "raw/000000.npz"
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "time_ns": 1797252680700000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "time_ns": 1797252680800000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              52
+            ],
+            "capture_ns": 1797252680777101993,
+            "raw_file": "raw/000001.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "time_ns": 1797252680900000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              53
+            ],
+            "capture_ns": 1797252680887130022,
+            "raw_file": "raw/000002.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "time_ns": 1797252681000000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              54
+            ],
+            "capture_ns": 1797252680991690874,
+            "raw_file": "raw/000003.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 5,
+        "time_ns": 1797252681100000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              54
+            ],
+            "capture_ns": 1797252680991690874,
+            "raw_file": "raw/000003.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 6,
+        "time_ns": 1797252681200000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              55
+            ],
+            "capture_ns": 1797252681152918815,
+            "raw_file": "raw/000004.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              55
+            ],
+            "capture_ns": 1797252681152918815,
+            "raw_file": "raw/000001.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 7,
+        "time_ns": 1797252681300000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              56
+            ],
+            "capture_ns": 1797252681250385999,
+            "raw_file": "raw/000005.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              56
+            ],
+            "capture_ns": 1797252681250385999,
+            "raw_file": "raw/000002.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 8,
+        "time_ns": 1797252681400000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              57
+            ],
+            "capture_ns": 1797252681349228858,
+            "raw_file": "raw/000006.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              57
+            ],
+            "capture_ns": 1797252681349228858,
+            "raw_file": "raw/000003.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "time_ns": 1797252681500000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              58
+            ],
+            "capture_ns": 1797252681450209856,
+            "raw_file": "raw/000007.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              58
+            ],
+            "capture_ns": 1797252681450209856,
+            "raw_file": "raw/000004.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "time_ns": 1797252681600000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              58
+            ],
+            "capture_ns": 1797252681450209856,
+            "raw_file": "raw/000007.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              58
+            ],
+            "capture_ns": 1797252681450209856,
+            "raw_file": "raw/000004.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "time_ns": 1797252681700000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "time_ns": 1797252681800000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              60
+            ],
+            "capture_ns": 1797252681742537021,
+            "raw_file": "raw/000008.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "time_ns": 1797252681900000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "time_ns": 1797252682000000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "time_ns": 1797252682100000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 16,
+        "time_ns": 1797252682200000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 17,
+        "time_ns": 1797252682300000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 18,
+        "time_ns": 1797252682400000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 19,
+        "time_ns": 1797252682500000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 20,
+        "time_ns": 1797252682600000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 21,
+        "time_ns": 1797252682700000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 22,
+        "time_ns": 1797252682800000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 23,
+        "time_ns": 1797252682900000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              67
+            ],
+            "capture_ns": 1797252682858138799,
+            "raw_file": "raw/000009.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              67
+            ],
+            "capture_ns": 1797252682858138799,
+            "raw_file": "raw/000005.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 24,
+        "time_ns": 1797252683000000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              67
+            ],
+            "capture_ns": 1797252682858138799,
+            "raw_file": "raw/000009.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              67
+            ],
+            "capture_ns": 1797252682858138799,
+            "raw_file": "raw/000005.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 25,
+        "time_ns": 1797252683100000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              68
+            ],
+            "capture_ns": 1797252683028151988,
+            "raw_file": "raw/000006.npz"
+          },
+          {
+            "source": 2,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_2",
+              68
+            ],
+            "capture_ns": 1797252683028151988,
+            "raw_file": "raw/000001.npz"
+          }
+        ]
+      },
+      {
+        "frame": 26,
+        "time_ns": 1797252683200000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 27,
+        "time_ns": 1797252683300000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 28,
+        "time_ns": 1797252683400000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              71
+            ],
+            "capture_ns": 1797252683395974874,
+            "raw_file": "raw/000010.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 29,
+        "time_ns": 1797252683500000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              71
+            ],
+            "capture_ns": 1797252683395974874,
+            "raw_file": "raw/000010.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 30,
+        "time_ns": 1797252683600000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              72
+            ],
+            "capture_ns": 1797252683554306030,
+            "raw_file": "raw/000011.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              72
+            ],
+            "capture_ns": 1797252683554306030,
+            "raw_file": "raw/000007.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 31,
+        "time_ns": 1797252683700000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              73
+            ],
+            "capture_ns": 1797252683648236036,
+            "raw_file": "raw/000012.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              73
+            ],
+            "capture_ns": 1797252683648236036,
+            "raw_file": "raw/000008.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 32,
+        "time_ns": 1797252683800000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              74
+            ],
+            "capture_ns": 1797252683749711036,
+            "raw_file": "raw/000013.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              74
+            ],
+            "capture_ns": 1797252683749711036,
+            "raw_file": "raw/000009.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 33,
+        "time_ns": 1797252683900000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              75
+            ],
+            "capture_ns": 1797252683868868827,
+            "raw_file": "raw/000014.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 34,
+        "time_ns": 1797252684000000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              76
+            ],
+            "capture_ns": 1797252683991485834,
+            "raw_file": "raw/000015.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 35,
+        "time_ns": 1797252684100000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              76
+            ],
+            "capture_ns": 1797252683991485834,
+            "raw_file": "raw/000015.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 36,
+        "time_ns": 1797252684200000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              77
+            ],
+            "capture_ns": 1797252684151072978,
+            "raw_file": "raw/000016.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              77
+            ],
+            "capture_ns": 1797252684151072978,
+            "raw_file": "raw/000010.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 37,
+        "time_ns": 1797252684300000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              78
+            ],
+            "capture_ns": 1797252684248135805,
+            "raw_file": "raw/000017.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              78
+            ],
+            "capture_ns": 1797252684248135805,
+            "raw_file": "raw/000011.npz"
+          },
+          {
+            "source": 2,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_2",
+              78
+            ],
+            "capture_ns": 1797252684248135805,
+            "raw_file": "raw/000002.npz"
+          }
+        ]
+      },
+      {
+        "frame": 38,
+        "time_ns": 1797252684400000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              79
+            ],
+            "capture_ns": 1797252684334120988,
+            "raw_file": "raw/000018.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              79
+            ],
+            "capture_ns": 1797252684334120988,
+            "raw_file": "raw/000012.npz"
+          },
+          {
+            "source": 2,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_2",
+              79
+            ],
+            "capture_ns": 1797252684334120988,
+            "raw_file": "raw/000003.npz"
+          }
+        ]
+      },
+      {
+        "frame": 39,
+        "time_ns": 1797252684500000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 40,
+        "time_ns": 1797252684600000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              82
+            ],
+            "capture_ns": 1797252684595840930,
+            "raw_file": "raw/000019.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 41,
+        "time_ns": 1797252684700000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              83
+            ],
+            "capture_ns": 1797252684683907032,
+            "raw_file": "raw/000020.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              83
+            ],
+            "capture_ns": 1797252684683907032,
+            "raw_file": "raw/000013.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 42,
+        "time_ns": 1797252684800000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              84
+            ],
+            "capture_ns": 1797252684774400949,
+            "raw_file": "raw/000021.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              84
+            ],
+            "capture_ns": 1797252684774400949,
+            "raw_file": "raw/000014.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 43,
+        "time_ns": 1797252684900000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              84
+            ],
+            "capture_ns": 1797252684774400949,
+            "raw_file": "raw/000021.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              84
+            ],
+            "capture_ns": 1797252684774400949,
+            "raw_file": "raw/000014.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 44,
+        "time_ns": 1797252685000000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 45,
+        "time_ns": 1797252685100000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 46,
+        "time_ns": 1797252685200000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              87
+            ],
+            "capture_ns": 1797252685168448925,
+            "raw_file": "raw/000022.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              87
+            ],
+            "capture_ns": 1797252685168448925,
+            "raw_file": "raw/000015.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 47,
+        "time_ns": 1797252685300000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              88
+            ],
+            "capture_ns": 1797252685267946004,
+            "raw_file": "raw/000023.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              88
+            ],
+            "capture_ns": 1797252685267946004,
+            "raw_file": "raw/000016.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 48,
+        "time_ns": 1797252685400000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              89
+            ],
+            "capture_ns": 1797252685352104902,
+            "raw_file": "raw/000024.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              89
+            ],
+            "capture_ns": 1797252685352104902,
+            "raw_file": "raw/000017.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 49,
+        "time_ns": 1797252685500000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              90
+            ],
+            "capture_ns": 1797252685448730945,
+            "raw_file": "raw/000025.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              90
+            ],
+            "capture_ns": 1797252685448730945,
+            "raw_file": "raw/000018.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 50,
+        "time_ns": 1797252685600000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              91
+            ],
+            "capture_ns": 1797252685543345928,
+            "raw_file": "raw/000026.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              91
+            ],
+            "capture_ns": 1797252685543345928,
+            "raw_file": "raw/000019.npz"
+          },
+          {
+            "source": 2,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_2",
+              91
+            ],
+            "capture_ns": 1797252685543345928,
+            "raw_file": "raw/000004.npz"
+          }
+        ]
+      },
+      {
+        "frame": 51,
+        "time_ns": 1797252685700000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 52,
+        "time_ns": 1797252685800000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "time_ns": 1797252685900000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 54,
+        "time_ns": 1797252686000000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 55,
+        "time_ns": 1797252686100000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              95
+            ],
+            "capture_ns": 1797252686085031032,
+            "raw_file": "raw/000027.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 56,
+        "time_ns": 1797252686200000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              95
+            ],
+            "capture_ns": 1797252686085031032,
+            "raw_file": "raw/000027.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 57,
+        "time_ns": 1797252686300000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 58,
+        "time_ns": 1797252686400000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 59,
+        "time_ns": 1797252686500000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              98
+            ],
+            "capture_ns": 1797252686440984964,
+            "raw_file": "raw/000028.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 60,
+        "time_ns": 1797252686600000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              99
+            ],
+            "capture_ns": 1797252686545631885,
+            "raw_file": "raw/000029.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              99
+            ],
+            "capture_ns": 1797252686545631885,
+            "raw_file": "raw/000020.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 61,
+        "time_ns": 1797252686700000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              100
+            ],
+            "capture_ns": 1797252686666800975,
+            "raw_file": "raw/000030.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              100
+            ],
+            "capture_ns": 1797252686666800975,
+            "raw_file": "raw/000021.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 62,
+        "time_ns": 1797252686800000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              101
+            ],
+            "capture_ns": 1797252686755192995,
+            "raw_file": "raw/000031.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              101
+            ],
+            "capture_ns": 1797252686755192995,
+            "raw_file": "raw/000022.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 63,
+        "time_ns": 1797252686900000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              101
+            ],
+            "capture_ns": 1797252686755192995,
+            "raw_file": "raw/000031.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              101
+            ],
+            "capture_ns": 1797252686755192995,
+            "raw_file": "raw/000022.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 64,
+        "time_ns": 1797252687000000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 65,
+        "time_ns": 1797252687100000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 66,
+        "time_ns": 1797252687200000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 67,
+        "time_ns": 1797252687300000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              105
+            ],
+            "capture_ns": 1797252687253119945,
+            "raw_file": "raw/000032.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              105
+            ],
+            "capture_ns": 1797252687253119945,
+            "raw_file": "raw/000023.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 68,
+        "time_ns": 1797252687400000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              106
+            ],
+            "capture_ns": 1797252687349490880,
+            "raw_file": "raw/000033.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              106
+            ],
+            "capture_ns": 1797252687349490880,
+            "raw_file": "raw/000024.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 69,
+        "time_ns": 1797252687500000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              107
+            ],
+            "capture_ns": 1797252687443619966,
+            "raw_file": "raw/000034.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              107
+            ],
+            "capture_ns": 1797252687443619966,
+            "raw_file": "raw/000025.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 70,
+        "time_ns": 1797252687600000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              108
+            ],
+            "capture_ns": 1797252687539500951,
+            "raw_file": "raw/000035.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              108
+            ],
+            "capture_ns": 1797252687539500951,
+            "raw_file": "raw/000026.npz"
+          },
+          {
+            "source": 2,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_2",
+              108
+            ],
+            "capture_ns": 1797252687539500951,
+            "raw_file": "raw/000005.npz"
+          }
+        ]
+      },
+      {
+        "frame": 71,
+        "time_ns": 1797252687700000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 72,
+        "time_ns": 1797252687800000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              110
+            ],
+            "capture_ns": 1797252687731426954,
+            "raw_file": "raw/000036.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              110
+            ],
+            "capture_ns": 1797252687731426954,
+            "raw_file": "raw/000027.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 73,
+        "time_ns": 1797252687900000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 74,
+        "time_ns": 1797252688000000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              112
+            ],
+            "capture_ns": 1797252687978790998,
+            "raw_file": "raw/000037.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 75,
+        "time_ns": 1797252688100000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              112
+            ],
+            "capture_ns": 1797252687978790998,
+            "raw_file": "raw/000037.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 76,
+        "time_ns": 1797252688200000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 77,
+        "time_ns": 1797252688300000000,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 78,
+        "time_ns": 1797252688400000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              116
+            ],
+            "capture_ns": 1797252688391050815,
+            "raw_file": "raw/000038.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 79,
+        "time_ns": 1797252688500000000,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              117
+            ],
+            "capture_ns": 1797252688479910850,
+            "raw_file": "raw/000039.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              117
+            ],
+            "capture_ns": 1797252688479910850,
+            "raw_file": "raw/000028.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      }
+    ],
+    "interpretation": "sensor montage, not synchronous hardware video; no fabricated missing imagery"
+  },
+  {
+    "file": "first_ground_failure.mp4",
+    "fps": 10,
+    "start_s": 17.409530322,
+    "end_s": 25.409530322,
+    "run": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_stability_30min",
+    "frame_map": [
+      {
+        "frame": 0,
+        "time_ns": 1797252698009530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "time_ns": 1797252698109530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "time_ns": 1797252698209530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              207
+            ],
+            "capture_ns": 1797252698170364856,
+            "raw_file": "raw/000088.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "time_ns": 1797252698309530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              208
+            ],
+            "capture_ns": 1797252698269927024,
+            "raw_file": "raw/000089.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              210
+            ],
+            "capture_ns": 1797252698269927024,
+            "raw_file": "raw/000052.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "time_ns": 1797252698409530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              209
+            ],
+            "capture_ns": 1797252698352285861,
+            "raw_file": "raw/000090.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              211
+            ],
+            "capture_ns": 1797252698352285861,
+            "raw_file": "raw/000053.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 5,
+        "time_ns": 1797252698509530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              210
+            ],
+            "capture_ns": 1797252698442595005,
+            "raw_file": "raw/000091.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              212
+            ],
+            "capture_ns": 1797252698442595005,
+            "raw_file": "raw/000054.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 6,
+        "time_ns": 1797252698609530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              211
+            ],
+            "capture_ns": 1797252698562649965,
+            "raw_file": "raw/000092.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 7,
+        "time_ns": 1797252698709530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              211
+            ],
+            "capture_ns": 1797252698562649965,
+            "raw_file": "raw/000092.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 8,
+        "time_ns": 1797252698809530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 9,
+        "time_ns": 1797252698909530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              213
+            ],
+            "capture_ns": 1797252698845752000,
+            "raw_file": "raw/000093.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              215
+            ],
+            "capture_ns": 1797252698845752000,
+            "raw_file": "raw/000055.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 10,
+        "time_ns": 1797252699009530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              214
+            ],
+            "capture_ns": 1797252698951623916,
+            "raw_file": "raw/000094.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 11,
+        "time_ns": 1797252699109530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              215
+            ],
+            "capture_ns": 1797252699069231033,
+            "raw_file": "raw/000095.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 12,
+        "time_ns": 1797252699209530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              216
+            ],
+            "capture_ns": 1797252699177330970,
+            "raw_file": "raw/000096.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 13,
+        "time_ns": 1797252699309530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              216
+            ],
+            "capture_ns": 1797252699177330970,
+            "raw_file": "raw/000096.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 14,
+        "time_ns": 1797252699409530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              218
+            ],
+            "capture_ns": 1797252699384804010,
+            "raw_file": "raw/000097.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 15,
+        "time_ns": 1797252699509530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              218
+            ],
+            "capture_ns": 1797252699384804010,
+            "raw_file": "raw/000097.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 16,
+        "time_ns": 1797252699609530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              220
+            ],
+            "capture_ns": 1797252699587510824,
+            "raw_file": "raw/000098.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 17,
+        "time_ns": 1797252699709530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              221
+            ],
+            "capture_ns": 1797252699684624910,
+            "raw_file": "raw/000099.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 18,
+        "time_ns": 1797252699809530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              222
+            ],
+            "capture_ns": 1797252699772181034,
+            "raw_file": "raw/000100.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              222
+            ],
+            "capture_ns": 1797252699772181034,
+            "raw_file": "raw/000056.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 19,
+        "time_ns": 1797252699909530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              223
+            ],
+            "capture_ns": 1797252699844846963,
+            "raw_file": "raw/000101.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              223
+            ],
+            "capture_ns": 1797252699844846963,
+            "raw_file": "raw/000057.npz"
+          },
+          {
+            "source": 2,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_2",
+              223
+            ],
+            "capture_ns": 1797252699844846963,
+            "raw_file": "raw/000017.npz"
+          }
+        ]
+      },
+      {
+        "frame": 20,
+        "time_ns": 1797252700009530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 21,
+        "time_ns": 1797252700109530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 22,
+        "time_ns": 1797252700209530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              226
+            ],
+            "capture_ns": 1797252700131547927,
+            "raw_file": "raw/000102.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              226
+            ],
+            "capture_ns": 1797252700131547927,
+            "raw_file": "raw/000058.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 23,
+        "time_ns": 1797252700309530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              228
+            ],
+            "capture_ns": 1797252700297761917,
+            "raw_file": "raw/000103.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 24,
+        "time_ns": 1797252700409530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              228
+            ],
+            "capture_ns": 1797252700297761917,
+            "raw_file": "raw/000103.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 25,
+        "time_ns": 1797252700509530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              229
+            ],
+            "capture_ns": 1797252700442533016,
+            "raw_file": "raw/000104.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              229
+            ],
+            "capture_ns": 1797252700442533016,
+            "raw_file": "raw/000059.npz"
+          },
+          {
+            "source": 2,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_2",
+              229
+            ],
+            "capture_ns": 1797252700442533016,
+            "raw_file": "raw/000018.npz"
+          }
+        ]
+      },
+      {
+        "frame": 26,
+        "time_ns": 1797252700609530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 27,
+        "time_ns": 1797252700709530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 28,
+        "time_ns": 1797252700809530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              233
+            ],
+            "capture_ns": 1797252700791638851,
+            "raw_file": "raw/000105.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 29,
+        "time_ns": 1797252700909530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              234
+            ],
+            "capture_ns": 1797252700890780925,
+            "raw_file": "raw/000106.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 30,
+        "time_ns": 1797252701009530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              235
+            ],
+            "capture_ns": 1797252700987217903,
+            "raw_file": "raw/000107.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 31,
+        "time_ns": 1797252701109530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              236
+            ],
+            "capture_ns": 1797252701084553003,
+            "raw_file": "raw/000108.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 32,
+        "time_ns": 1797252701209530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              237
+            ],
+            "capture_ns": 1797252701183310985,
+            "raw_file": "raw/000109.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 33,
+        "time_ns": 1797252701309530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              238
+            ],
+            "capture_ns": 1797252701284752845,
+            "raw_file": "raw/000110.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              238
+            ],
+            "capture_ns": 1797252701284752845,
+            "raw_file": "raw/000060.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 34,
+        "time_ns": 1797252701409530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              239
+            ],
+            "capture_ns": 1797252701380187034,
+            "raw_file": "raw/000111.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              239
+            ],
+            "capture_ns": 1797252701380187034,
+            "raw_file": "raw/000061.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 35,
+        "time_ns": 1797252701509530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              240
+            ],
+            "capture_ns": 1797252701474295854,
+            "raw_file": "raw/000112.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              240
+            ],
+            "capture_ns": 1797252701474295854,
+            "raw_file": "raw/000062.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 36,
+        "time_ns": 1797252701609530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              241
+            ],
+            "capture_ns": 1797252701573416948,
+            "raw_file": "raw/000113.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              241
+            ],
+            "capture_ns": 1797252701573416948,
+            "raw_file": "raw/000063.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 37,
+        "time_ns": 1797252701709530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              242
+            ],
+            "capture_ns": 1797252701682510852,
+            "raw_file": "raw/000114.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              241
+            ],
+            "capture_ns": 1797252701573416948,
+            "raw_file": "raw/000063.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 38,
+        "time_ns": 1797252701809530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              242
+            ],
+            "capture_ns": 1797252701682510852,
+            "raw_file": "raw/000114.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 39,
+        "time_ns": 1797252701909530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 40,
+        "time_ns": 1797252702009530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              244
+            ],
+            "capture_ns": 1797252701949395895,
+            "raw_file": "raw/000115.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              244
+            ],
+            "capture_ns": 1797252701949395895,
+            "raw_file": "raw/000064.npz"
+          },
+          {
+            "source": 2,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_2",
+              244
+            ],
+            "capture_ns": 1797252701949395895,
+            "raw_file": "raw/000019.npz"
+          }
+        ]
+      },
+      {
+        "frame": 41,
+        "time_ns": 1797252702109530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              245
+            ],
+            "capture_ns": 1797252702040825843,
+            "raw_file": "raw/000116.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              245
+            ],
+            "capture_ns": 1797252702040825843,
+            "raw_file": "raw/000065.npz"
+          },
+          {
+            "source": 2,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_2",
+              245
+            ],
+            "capture_ns": 1797252702040825843,
+            "raw_file": "raw/000020.npz"
+          }
+        ]
+      },
+      {
+        "frame": 42,
+        "time_ns": 1797252702209530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 43,
+        "time_ns": 1797252702309530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              247
+            ],
+            "capture_ns": 1797252702282774925,
+            "raw_file": "raw/000117.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 44,
+        "time_ns": 1797252702409530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              248
+            ],
+            "capture_ns": 1797252702380393028,
+            "raw_file": "raw/000118.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              248
+            ],
+            "capture_ns": 1797252702380393028,
+            "raw_file": "raw/000066.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 45,
+        "time_ns": 1797252702509530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              249
+            ],
+            "capture_ns": 1797252702472152948,
+            "raw_file": "raw/000119.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              249
+            ],
+            "capture_ns": 1797252702472152948,
+            "raw_file": "raw/000067.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 46,
+        "time_ns": 1797252702609530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              249
+            ],
+            "capture_ns": 1797252702472152948,
+            "raw_file": "raw/000119.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              249
+            ],
+            "capture_ns": 1797252702472152948,
+            "raw_file": "raw/000067.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 47,
+        "time_ns": 1797252702709530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 48,
+        "time_ns": 1797252702809530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 49,
+        "time_ns": 1797252702909530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              252
+            ],
+            "capture_ns": 1797252702863852024,
+            "raw_file": "raw/000120.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 50,
+        "time_ns": 1797252703009530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              253
+            ],
+            "capture_ns": 1797252702987002849,
+            "raw_file": "raw/000121.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 51,
+        "time_ns": 1797252703109530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              253
+            ],
+            "capture_ns": 1797252702987002849,
+            "raw_file": "raw/000121.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 52,
+        "time_ns": 1797252703209530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 53,
+        "time_ns": 1797252703309530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              255
+            ],
+            "capture_ns": 1797252703246140956,
+            "raw_file": "raw/000122.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 54,
+        "time_ns": 1797252703409530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 55,
+        "time_ns": 1797252703509530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 56,
+        "time_ns": 1797252703609530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 57,
+        "time_ns": 1797252703709530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 58,
+        "time_ns": 1797252703809530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              259
+            ],
+            "capture_ns": 1797252703726274967,
+            "raw_file": "raw/000123.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_2",
+              259
+            ],
+            "capture_ns": 1797252703726274967,
+            "raw_file": "raw/000021.npz"
+          }
+        ]
+      },
+      {
+        "frame": 59,
+        "time_ns": 1797252703909530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 60,
+        "time_ns": 1797252704009530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 61,
+        "time_ns": 1797252704109530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              262
+            ],
+            "capture_ns": 1797252704062393903,
+            "raw_file": "raw/000124.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              260
+            ],
+            "capture_ns": 1797252704062393903,
+            "raw_file": "raw/000068.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 62,
+        "time_ns": 1797252704209530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              263
+            ],
+            "capture_ns": 1797252704147068977,
+            "raw_file": "raw/000125.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              261
+            ],
+            "capture_ns": 1797252704147068977,
+            "raw_file": "raw/000069.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 63,
+        "time_ns": 1797252704309530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 64,
+        "time_ns": 1797252704409530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 65,
+        "time_ns": 1797252704509530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 66,
+        "time_ns": 1797252704609530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              267
+            ],
+            "capture_ns": 1797252704590425014,
+            "raw_file": "raw/000126.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 67,
+        "time_ns": 1797252704709530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              268
+            ],
+            "capture_ns": 1797252704679978847,
+            "raw_file": "raw/000127.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              266
+            ],
+            "capture_ns": 1797252704679978847,
+            "raw_file": "raw/000070.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 68,
+        "time_ns": 1797252704809530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              269
+            ],
+            "capture_ns": 1797252704774158000,
+            "raw_file": "raw/000128.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              267
+            ],
+            "capture_ns": 1797252704774158000,
+            "raw_file": "raw/000071.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 69,
+        "time_ns": 1797252704909530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              270
+            ],
+            "capture_ns": 1797252704889840841,
+            "raw_file": "raw/000129.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              267
+            ],
+            "capture_ns": 1797252704774158000,
+            "raw_file": "raw/000071.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 70,
+        "time_ns": 1797252705009530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              270
+            ],
+            "capture_ns": 1797252704889840841,
+            "raw_file": "raw/000129.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 71,
+        "time_ns": 1797252705109530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 72,
+        "time_ns": 1797252705209530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 73,
+        "time_ns": 1797252705309530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              274
+            ],
+            "capture_ns": 1797252705299010992,
+            "raw_file": "raw/000130.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 74,
+        "time_ns": 1797252705409530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              275
+            ],
+            "capture_ns": 1797252705386385917,
+            "raw_file": "raw/000131.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 75,
+        "time_ns": 1797252705509530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              276
+            ],
+            "capture_ns": 1797252705473752975,
+            "raw_file": "raw/000132.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              274
+            ],
+            "capture_ns": 1797252705473752975,
+            "raw_file": "raw/000072.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 76,
+        "time_ns": 1797252705609530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              276
+            ],
+            "capture_ns": 1797252705473752975,
+            "raw_file": "raw/000132.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              274
+            ],
+            "capture_ns": 1797252705473752975,
+            "raw_file": "raw/000072.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 77,
+        "time_ns": 1797252705709530322,
+        "sources": [
+          {
+            "source": 0,
+            "missing": true
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 78,
+        "time_ns": 1797252705809530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              279
+            ],
+            "capture_ns": 1797252705794790983,
+            "raw_file": "raw/000133.npz"
+          },
+          {
+            "source": 1,
+            "missing": true
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      },
+      {
+        "frame": 79,
+        "time_ns": 1797252705909530322,
+        "sources": [
+          {
+            "source": 0,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_0",
+              280
+            ],
+            "capture_ns": 1797252705879643917,
+            "raw_file": "raw/000134.npz"
+          },
+          {
+            "source": 1,
+            "key": [
+              "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+              0,
+              0,
+              "drone_1",
+              278
+            ],
+            "capture_ns": 1797252705879643917,
+            "raw_file": "raw/000073.npz"
+          },
+          {
+            "source": 2,
+            "missing": true
+          }
+        ]
+      }
+    ],
+    "interpretation": "sensor montage, not synchronous hardware video; no fabricated missing imagery"
+  }
+]

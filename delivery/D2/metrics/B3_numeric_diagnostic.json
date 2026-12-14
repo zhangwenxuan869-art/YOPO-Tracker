@@ -1,0 +1,142 @@
+{
+  "status": "DIAGNOSED_NOT_ACCEPTED",
+  "atol": 1e-05,
+  "rtol": 0.0001,
+  "strict_failures": [
+    {
+      "group": 283,
+      "source": 2,
+      "head": "endstate",
+      "entries": [
+        {
+          "index": [
+            1,
+            2,
+            2
+          ],
+          "single": 0.06436239928007126,
+          "batch": 0.06437902897596359,
+          "abs_error": 1.6629695892333984e-05,
+          "limit": 1.6436239928007126e-05
+        }
+      ]
+    },
+    {
+      "group": 492,
+      "source": 0,
+      "head": "endstate",
+      "entries": [
+        {
+          "index": [
+            1,
+            2,
+            2
+          ],
+          "single": 0.06546326726675034,
+          "batch": 0.0654827356338501,
+          "abs_error": 1.9468367099761963e-05,
+          "limit": 1.6546326726675033e-05
+        }
+      ]
+    },
+    {
+      "group": 711,
+      "source": 0,
+      "head": "endstate",
+      "entries": [
+        {
+          "index": [
+            1,
+            2,
+            4
+          ],
+          "single": 0.003856474068015814,
+          "batch": 0.0038693149108439684,
+          "abs_error": 1.2840842828154564e-05,
+          "limit": 1.0385647406801582e-05
+        }
+      ]
+    }
+  ],
+  "backend_probes": [
+    {
+      "condition": "deterministic_cudnn",
+      "group": 283,
+      "versus_original_single_failures": 1,
+      "versus_same_backend_single_failures": 1
+    },
+    {
+      "condition": "deterministic_cudnn",
+      "group": 492,
+      "versus_original_single_failures": 1,
+      "versus_same_backend_single_failures": 1
+    },
+    {
+      "condition": "deterministic_cudnn",
+      "group": 711,
+      "versus_original_single_failures": 1,
+      "versus_same_backend_single_failures": 1
+    },
+    {
+      "condition": "native_cuda",
+      "group": 283,
+      "versus_original_single_failures": 1,
+      "versus_same_backend_single_failures": 0
+    },
+    {
+      "condition": "native_cuda",
+      "group": 492,
+      "versus_original_single_failures": 0,
+      "versus_same_backend_single_failures": 0
+    },
+    {
+      "condition": "native_cuda",
+      "group": 711,
+      "versus_original_single_failures": 0,
+      "versus_same_backend_single_failures": 0
+    }
+  ],
+  "higher_precision_probes": [
+    {
+      "group": 283,
+      "source": 2,
+      "head": "endstate",
+      "index": [
+        1,
+        2,
+        2
+      ],
+      "fp64": 0.06437522792369091,
+      "single_FP32_error": 1.2828643619650082e-05,
+      "batch_FP32_error": 3.8010522726839024e-06
+    },
+    {
+      "group": 492,
+      "source": 0,
+      "head": "endstate",
+      "index": [
+        1,
+        2,
+        2
+      ],
+      "fp64": 0.06545967217250423,
+      "single_FP32_error": 3.5950942461060453e-06,
+      "batch_FP32_error": 2.3063461345868008e-05
+    },
+    {
+      "group": 711,
+      "source": 0,
+      "head": "endstate",
+      "index": [
+        1,
+        2,
+        4
+      ],
+      "fp64": 0.0038697123967690226,
+      "single_FP32_error": 1.3238328753208736e-05,
+      "batch_FP32_error": 3.9748592505417166e-07
+    }
+  ],
+  "source_weights_changed": false,
+  "D3_started": false
+}

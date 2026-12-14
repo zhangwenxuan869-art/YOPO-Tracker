@@ -1,5 +1,5 @@
 {
-  "active_stage": "D1",
+  "active_stage": "D2",
   "single_stage_only": true,
   "base_sha": "d313f8610195dc986caceff7a3616f63d7e6f31f",
   "project_branch": "feature/multi-uav-cooperative-tracking",
@@ -14,24 +14,26 @@
     "respawn"
   ],
   "required_evidence": [
-    "independent_full_D0_audit",
-    "clean_start",
-    "full_callback_replay",
-    "truth_coverage",
-    "range_errors",
-    "seeded_scenes",
-    "jerk_integration",
-    "Bullet_camera_calibration",
-    "sync_fault_injection",
-    "all_grid_decode"
+    "independent_D1_counterexamples",
+    "bound_capture_pose_and_result",
+    "native_shared_world_three_views",
+    "private_states_and_resets",
+    "S1_S3_P3_B3_measured_with_failures",
+    "CUDA_FP32_and_exact_discrete_checks",
+    "actual_controller_receipts",
+    "continuous_callback_replay",
+    "full_legacy_regression",
+    "all_failure_phases_and_resource_logs"
   ],
   "stop_after_verified_delivery": true,
   "next_stage_requires_user_resume": true,
   "completed_scope": [
-    "D0 supplementary re-audit",
-    "D1"
+    "D1 engineering review fixes",
+    "D2 implementation and positive/negative benchmark evidence"
   ],
-  "next_stage": "D2",
+  "next_stage": "D2_REVIEW",
   "next_stage_started": false,
-  "push_requires_all_d1_acceptance": true
+  "push_requires_all_d1_acceptance": true,
+  "review_required_for_failed_gates": true,
+  "D3_authorized": false
 }

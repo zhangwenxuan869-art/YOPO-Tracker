@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "source": 0,
+  "world_id": "native-E1-9a888fa0-0814-4ee8-809c-1460e33d1eba",
+  "callbacks": 2868,
+  "policy_calls": 124,
+  "actual_commands_equal_bytes": 1089,
+  "candidate_commits": 123,
+  "candidate_rollbacks_recomputed": 1,
+  "per_frame_checkpoint_restoration": false,
+  "state_restoration": "only locally computed active/pending buffers and rejected speculative rollback; never loaded recorded frame checkpoints",
+  "network_outputs": "recorded actual GPU service outputs; live/benchmark forward checks are separate",
+  "errors": [],
+  "adopted_nms_discrete_checks": 123,
+  "pending_candidate_at_prefix_end": false,
+  "prefix_boundary_contract": "after_callback_and_candidate_decision"
+}

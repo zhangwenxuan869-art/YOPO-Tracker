@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "baseline": {
+    "base_sha": "d313f8610195dc986caceff7a3616f63d7e6f31f",
+    "weight_blob": "f6f4da7cea3958c77f35e10e86fe2cdcc494a42e",
+    "weight_sha256": "a625490468cb8734867e51d2af2be68a8182bcbbbb1e0401b1d2a32e6ccd5f7f",
+    "weight_bytes": 45285249
+  },
+  "only_two_observation_instrumentation_edits": [
+    "so3_control/src/NetworkControl.cpp",
+    "so3_quadrotor_simulator/src/quadrotor_simulator_so3.cpp"
+  ],
+  "source_files_checked": 397,
+  "extra_source_files": [],
+  "binaries": {
+    "so3_control/lib/so3_control/network_control_node": "96db0b560ad2a4ec49826dc5c7a94b7a4da04e74f98d02af51b6ba676cffd470",
+    "so3_quadrotor_simulator/lib/so3_quadrotor_simulator/quadrotor_simulator_so3": "fd7f1213bd8c83cf06b8baf7c3000aea1a68f697a6551ad988cb8ce0be235395"
+  },
+  "dynamics_and_control_equations_unchanged": true,
+  "commands_echoed_only_after_native_guards": true,
+  "D3_started": false
+}

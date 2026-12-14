@@ -82,6 +82,7 @@ def differences(a,b,path="",atol=1e-10):
         if len(a)!=len(b):return [path+": length"]
         return [e for i,(x,y) in enumerate(zip(a,b)) for e in differences(x,y,path+"/"+str(i),atol)]
     if isinstance(a,(int,float)) and not isinstance(a,bool) and isinstance(b,(int,float)):
+        if a==b:return []  # exact values (including infinities) already satisfy isclose
         return [] if np.isclose(a,b,atol=atol,rtol=1e-10,equal_nan=False) else [path+": value"]
     return [] if a==b else [path+": value"]
 

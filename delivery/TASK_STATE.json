@@ -9,36 +9,43 @@
     "official_respawn": "271565920886dc95f7feba79cc5503f808a573ce8527d4f1ea65ab545d5d10ea",
     "official_sweep": "9674959ea9d11b3884e2393dcf4db73c4fb25970d37c948ca89ec991e75b47e1"
   },
-  "schema": 2,
-  "active_stage": "D1",
+  "schema": 3,
+  "active_stage": "D2",
   "status": "READY_TO_PUSH",
-  "parent_sha": "f601f2d4e920e66b6dba0234dd32f481e3d05107",
+  "parent_sha": "d3769b6442339d77e355c9946ad0f359a2545d70",
   "completed_scope": [
-    "D0 supplementary re-audit",
-    "D1"
+    "D1 engineering fixes and regression",
+    "D2 independent-three implementation and measured evidence"
   ],
   "requires_user_resume": true,
   "single_stage_only": true,
   "allow_force_push": false,
   "auto_merge": false,
-  "next_stage": "D2",
+  "next_stage": "D2_REVIEW",
   "next_stage_started": false,
   "tests": {
-    "pytest_passed": 52,
+    "pytest_passed": 77,
     "failed": 0,
     "skipped": 0,
-    "old_callbacks": 3300,
-    "old_policy_frames": 3299,
-    "grid_outputs_equal": 49485,
-    "new_primary_callbacks": 1436,
-    "new_primary_policy_frames": 300,
-    "actual_commands_equal_bytes": 549,
-    "strict_exact_pairs": 531,
-    "truth_coverage": 1.0,
-    "real_cuda_forwards_equal": 120
+    "legacy_frames": 3299,
+    "legacy_grids": 49485,
+    "legacy_max_abs": 0,
+    "same_epoch_target_truth": 298,
+    "same_epoch_truth_denominator": 300,
+    "strict_pairs": 530,
+    "actual_GPU_callback_forwards": 213,
+    "actual_GPU_commands_compared": 2874,
+    "mode_numeric_qualification": {
+      "S1": true,
+      "S3": true,
+      "P3": true,
+      "B3": false
+    }
   },
   "config_hashes": {
-    "configs/coop/stages.json": "d39b36e3d0450a1c029b22bed1389b8c1f206c3e97bf30341c342a91583b2338"
+    "configs/coop/stages.json": "dde99561c4ab3a05e32e9f3279f388c24e57ae62039d75b699d09c8c41babfb0",
+    "delivery/D2/configs/algorithm.json": "b1f50c89e73cc2bb74725ea2352d906ec04febacea3b1703a254d60a66015f5e",
+    "delivery/D2/configs/stage_basis.json": "7d4f8a93fcb923d75090536ab22e2b63ea2b23467d873d04d4c0f83d969a418a"
   },
   "explicit_runtime_variant": {
     "variant": "one_utc_mapping_per_unity_frame",
@@ -50,14 +57,30 @@
   },
   "post_push_requirements": [
     "remote SHA equals local",
-    "download all D1 artifacts from exact commit and verify SHA256",
-    "write external receipt and stop"
+    "download every changed file and verify exact SHA256",
+    "verify all archive members and artifact availability",
+    "write external receipt and immediately stop at D2_REVIEW"
   ],
   "limitations": [
-    "historical missing callback order and truth cannot be fabricated",
-    "one run/view per range; correlated frames and unlabelled visibility",
-    "frozen baseline has long-range localization bias",
-    "source software clock is not independently measured hardware exposure",
-    "max strict readiness389.442ms retained; D2 throughput and three-agent safety not tested"
-  ]
+    "B3 fails original FP32 tolerance in3unique samples, repeated5times; no tolerance relaxed",
+    "native PVA receipt includes future execution scheduling; no native future whole-plan receipt interface",
+    "all strict real-time gates not met;1800s runtime includes ground failures",
+    "legacy EKF callback time is not actual wall blind time",
+    "geometry projection consistency is not person-pixel annotation accuracy; source software time not hardware exposure",
+    "independent native plants lack joint rigid-body contact validation",
+    "no cooperative gain, fusion, peer guidance, joint planning or training tested"
+  ],
+  "D3_started": false,
+  "D3_authorized": false,
+  "all_acceptance_gates_passed": false,
+  "review_only_delivery": true,
+  "acceptance": {
+    "D1_engineering_fixes": true,
+    "at_least_one_true_three_source_loop": true,
+    "all_modes_raw_FP32_equivalent": false,
+    "B3_admitted": false,
+    "strict_realtime": false,
+    "stable_tracking": false,
+    "requires_review_before_further_stage": true
+  }
 }

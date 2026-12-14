@@ -1,0 +1,57 @@
+--- a/so3_control/src/NetworkControl.cpp
++++ b/so3_control/src/NetworkControl.cpp
+@@ -262,6 +262,8 @@
+         return;
+ 
+     position_cmd_init_ = true;
++    static auto d2_ack = create_publisher<PositionCommand>("position_cmd_accepted", 10);
++    d2_ack->publish(*cmd);
+ 
+     Eigen::Vector3d des_acc = Eigen::Vector3d(cmd->acceleration.x, cmd->acceleration.y, cmd->acceleration.z);
+     limite_acc(des_acc);
+--- a/so3_quadrotor_simulator/src/quadrotor_simulator_so3.cpp
++++ b/so3_quadrotor_simulator/src/quadrotor_simulator_so3.cpp
+@@ -1,6 +1,7 @@
+ #include <Eigen/Geometry>
+ #include <rclcpp/rclcpp.hpp>
+ #include <nav_msgs/msg/odometry.hpp>
++#include <std_msgs/msg/u_int64.hpp>
+ #include <quadrotor_msgs/msg/so3_command.hpp>
+ #include <quadrotor_simulator/Quadrotor.h>
+ #include <sensor_msgs/msg/imu.hpp>
+@@ -249,6 +250,8 @@
+   auto n = rclcpp::Node::make_shared("quadrotor_simulator_so3");
+ 
+   auto odom_pub = n->create_publisher<nav_msgs::msg::Odometry>("odom", 100);
++  auto step_pub = n->create_publisher<std_msgs::msg::UInt64>("integration_steps", 10);
++  uint64_t integration_steps = 0;
+   auto imu_pub  = n->create_publisher<sensor_msgs::msg::Imu>("imu", 10);
+   auto mesh_pub = n->create_publisher<visualization_msgs::msg::Marker>("uav", 1);
+ 
+@@ -291,7 +294,7 @@
+ 
+   nav_msgs::msg::Odometry odom_msg;
+   odom_msg.header.frame_id = "world";
+-  odom_msg.child_frame_id  = "/" + quad_name;
++  odom_msg.child_frame_id  = quad_name;
+ 
+   sensor_msgs::msg::Imu imu;
+   imu.header.frame_id = "world";
+@@ -328,6 +331,8 @@
+     quad.setExternalForce(disturbance.f);
+     quad.setExternalMoment(disturbance.m);
+     quad.step(dt);
++    ++integration_steps;
++    if (integration_steps % 100 == 0) { std_msgs::msg::UInt64 value; value.data=integration_steps; step_pub->publish(value); }
+ 
+     rclcpp::Time tnow = n->now();
+ 
+@@ -406,7 +411,7 @@
+ odomToTF(const nav_msgs::msg::Odometry& odom_msg, geometry_msgs::msg::TransformStamped& transformStamped) {
+   transformStamped.header.stamp = odom_msg.header.stamp;
+   transformStamped.header.frame_id = "world";
+-  transformStamped.child_frame_id = "odom";
++  transformStamped.child_frame_id = odom_msg.child_frame_id;
+ 
+   transformStamped.transform.translation.x = odom_msg.pose.pose.position.x;
+   transformStamped.transform.translation.y = odom_msg.pose.pose.position.y;

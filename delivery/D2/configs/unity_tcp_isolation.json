@@ -1,0 +1,25 @@
+{
+  "wall_ns": 1797252510086820893,
+  "players": [
+    {
+      "pid": 896258,
+      "name": "Tracker.x86_64",
+      "argv": [
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/unity_three/Tracker.x86_64",
+        "-batchmode",
+        "-force-glcore",
+        "-screen-width",
+        "960",
+        "-screen-height",
+        "600",
+        "-screen-fullscreen",
+        "0",
+        "-logFile",
+        "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/P3_repeat_05/unity_player.log"
+      ]
+    }
+  ],
+  "loopback_unity_sockets": "State Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                                      \nESTAB 0      1623       127.0.0.1:10000    127.0.0.1:37104 users:((\"default_server_\",pid=896245,fd=10))\nESTAB 119    0          127.0.0.1:37104    127.0.0.1:10000 users:((\"Tracker.x86_64\",pid=896258,fd=43)) \n",
+  "socket_query_status": 0,
+  "scope": "one-time live isolation observation; per-run bridge logs retain connection history"
+}

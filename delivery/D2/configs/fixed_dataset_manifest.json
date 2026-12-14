@@ -1,0 +1,50 @@
+{
+  "groups": 2200,
+  "genuine_triplets": true,
+  "world_and_source_identity_checked": true,
+  "temporal_group": "same nominal planning cycle; individual original capture timestamps retained",
+  "looping_policy": "explicit replay epoch and filter-state reset; never count as fresh online observations",
+  "storage": "streamed mmap",
+  "files": {
+    "images.npy": {
+      "bytes": 6488064128,
+      "sha256": "0406d87749f49181cd289d89fe9c74beeca596c13ca742eeebc97dfdd968b4ad"
+    },
+    "obs.npy": {
+      "bytes": 2376128,
+      "sha256": "db77dddf9b6aac98215f79ef0eb8523211bec995b854169fb2ff1dcafc8ffbf4"
+    },
+    "poses.npy": {
+      "bytes": 528128,
+      "sha256": "0da7ee5040f7c60b10c469eb20bf6df388c05e48761547a83caacd341857dcf4"
+    },
+    "recorded_endstate.npy": {
+      "bytes": 3564128,
+      "sha256": "696b4f349b7eca5d4869c76aefa140a3428bb327eaadfc324fd721bd93707783"
+    },
+    "recorded_target.npy": {
+      "bytes": 1188128,
+      "sha256": "793f780fb02fe28d4bd22fc379dd5a2506878072e4e35f2b59736aceed221a79"
+    },
+    "recorded_cost.npy": {
+      "bytes": 396128,
+      "sha256": "5762bf698537259b347a62760ec694fa6e1ae24f388d9d80816daf5e0308ce62"
+    },
+    "recorded_score.npy": {
+      "bytes": 396128,
+      "sha256": "0fe5cc5dff2a23e63de20eda3e79aa6e62b72249c785f4fd73b4ba86cd809e76"
+    },
+    "recorded_time.npy": {
+      "bytes": 396128,
+      "sha256": "4809a36f4c223abfdc5862b72f0791d09d66f333662b725f6cad0bee46ca5526"
+    },
+    "groups.json": {
+      "bytes": 3053001,
+      "sha256": "530c5b1bb4d5ba30f1fb4d86f3c864636fb86a86bb3c9c34fcdcff1ba62c2360"
+    },
+    "states.json": {
+      "bytes": 13521112,
+      "sha256": "cfdb858c991106004f28514585322dece4dc48f29058d789425cd2cea9eda470"
+    }
+  }
+}

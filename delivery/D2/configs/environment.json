@@ -1,0 +1,35 @@
+{
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "executable": "/media/wenxuan/YOPO_TRACKERS/venv/bin/python",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "relevant_dependencies": {
+    "torch": "2.4.1+cu118",
+    "numpy": "1.26.4",
+    "scipy": "1.10.1",
+    "opencv-python": "4.5.4",
+    "matplotlib": "3.5.1",
+    "pybullet": "3.2.7",
+    "rosbags": "0.10.11",
+    "zstandard": "0.23.0",
+    "psutil": "5.9.0",
+    "pytest": "6.2.5",
+    "ruamel.yaml": "0.18.17"
+  },
+  "GPU_fields": [
+    "name",
+    "driver_version",
+    "memory.total"
+  ],
+  "GPU": "NVIDIA GeForce RTX 3050 Laptop GPU, 580.196.07, 4096",
+  "ROS": "Humble",
+  "run_precision": "CUDA float32, TF32 explicitly disabled in all inference backends",
+  "runtime_recovery": "original ext4 deployment restored read-only; no package upgrade",
+  "runtime_mount": "/dev/loop18 /media/wenxuan/YOPO_TRACKERS ext4 ro,nosuid,nodev,relatime,errors=remount-ro",
+  "clock_shim": "existing profiler-only ApproximateClock sampling compatibility; source in experiments/d2/torch_clock_compat.cpp",
+  "D3_started": false,
+  "opencv": {
+    "version": "4.5.4",
+    "path": "/usr/lib/python3/dist-packages/cv2.cpython-310-x86_64-linux-gnu.so"
+  },
+  "clock_compat_library_sha256": "fa7c4534f1d6e95c92ae0b794506832a5fe2f74d9b0d3e80e48c82991dc2975d"
+}

@@ -1,0 +1,31 @@
+{
+  "planning_hz": 10,
+  "control_hz": 50,
+  "effective_lead_ms": 100,
+  "internal_deadline_ms": 90,
+  "fresh_input_ms": 75,
+  "derived_result_entry_ms": 100,
+  "pose_bracket_ms": 40,
+  "body_prediction_horizon_max_ms": 150,
+  "legacy_EKF_dt_s": 0.03333333333333333,
+  "legacy_EKF_time_is_not_wall_time": true,
+  "network_weights_changed": false,
+  "raw_camera": [
+    480,
+    270
+  ],
+  "network_input": [
+    320,
+    192
+  ],
+  "precision": "CUDA float32",
+  "TF32": false,
+  "B3_tolerance": {
+    "atol": 1e-05,
+    "rtol": 0.0001,
+    "passed": false
+  },
+  "target_supervision_height_m": 1.2000000476837158,
+  "pixel_identity_labelled": false,
+  "no_fusion_no_peer_guidance_no_joint_planning_no_training": true
+}

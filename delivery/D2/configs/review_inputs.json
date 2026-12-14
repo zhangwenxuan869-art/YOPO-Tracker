@@ -1,0 +1,20 @@
+[
+  {
+    "name": "D0补验与D1_独立审查报告.md",
+    "bytes": 31152,
+    "sha256": "720d19132ef124fb74d34b8f7cf81a26117bac56a197585f607d5e35bd9bc6bd",
+    "role": "evidence and task plan; attached report recommendations independently checked"
+  },
+  {
+    "name": "D1_独立复核包.zip",
+    "bytes": 564183,
+    "sha256": "2af5bb07b70c7f0afeb6160cd8b4ee5b38cade2c3713920e83bc2ffc1f821085",
+    "role": "evidence and task plan; attached report recommendations independently checked"
+  },
+  {
+    "name": "YOPO_Tracker_多无人机协同定位与规划_完整开发实施方案.md",
+    "bytes": 170404,
+    "sha256": "acf08e381ce23c98612d76e727a41fe95bd43911ec893963c4b3a8933323739f",
+    "role": "evidence and task plan; attached report recommendations independently checked"
+  }
+]

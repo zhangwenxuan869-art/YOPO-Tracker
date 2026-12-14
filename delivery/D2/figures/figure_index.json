@@ -1,0 +1,385 @@
+{
+  "status": "GENERATED",
+  "frames": [
+    {
+      "stage": "baseline",
+      "source": 0,
+      "file": "baseline_0_03.npz",
+      "position": [
+        45.0,
+        -50.0,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        240.00303649902344,
+        150.96315002441406
+      ],
+      "observer_gap_ms": 16.406953
+    },
+    {
+      "stage": "baseline",
+      "source": 1,
+      "file": "baseline_1_03.npz",
+      "position": [
+        45.0,
+        -53.0,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        95.0494613647461,
+        150.96337890625
+      ],
+      "observer_gap_ms": 58.217048
+    },
+    {
+      "stage": "baseline",
+      "source": 2,
+      "file": "baseline_2_03.npz",
+      "position": [
+        44.5,
+        -48.5,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        305.6932678222656,
+        149.46890258789062
+      ],
+      "observer_gap_ms": 65.825137
+    },
+    {
+      "stage": "perturb_0",
+      "source": 0,
+      "file": "perturb_0_0_03.npz",
+      "position": [
+        45.0,
+        -49.5,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        264.1638488769531,
+        150.96609497070312
+      ],
+      "observer_gap_ms": 61.221147
+    },
+    {
+      "stage": "perturb_0",
+      "source": 1,
+      "file": "perturb_0_1_03.npz",
+      "position": [
+        45.0,
+        -53.0,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        95.03837585449219,
+        150.96609497070312
+      ],
+      "observer_gap_ms": 61.221147
+    },
+    {
+      "stage": "perturb_0",
+      "source": 2,
+      "file": "perturb_0_2_03.npz",
+      "position": [
+        44.5,
+        -48.5,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        305.6981506347656,
+        149.47145080566406
+      ],
+      "observer_gap_ms": 63.200111
+    },
+    {
+      "stage": "perturb_1",
+      "source": 0,
+      "file": "perturb_1_0_03.npz",
+      "position": [
+        45.0,
+        -50.0,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        240.00303649902344,
+        150.96917724609375
+      ],
+      "observer_gap_ms": 7.664833
+    },
+    {
+      "stage": "perturb_1",
+      "source": 1,
+      "file": "perturb_1_1_03.npz",
+      "position": [
+        45.0,
+        -52.5,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        119.1888427734375,
+        150.96917724609375
+      ],
+      "observer_gap_ms": 7.664833
+    },
+    {
+      "stage": "perturb_1",
+      "source": 2,
+      "file": "perturb_1_2_03.npz",
+      "position": [
+        44.5,
+        -48.5,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        305.7036437988281,
+        149.4743194580078
+      ],
+      "observer_gap_ms": 54.62499
+    },
+    {
+      "stage": "perturb_2",
+      "source": 0,
+      "file": "perturb_2_0_03.npz",
+      "position": [
+        45.0,
+        -50.0,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        240.00303649902344,
+        150.97232055664062
+      ],
+      "observer_gap_ms": 16.429913
+    },
+    {
+      "stage": "perturb_2",
+      "source": 1,
+      "file": "perturb_2_1_03.npz",
+      "position": [
+        45.0,
+        -53.0,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        95.01324462890625,
+        150.97232055664062
+      ],
+      "observer_gap_ms": 16.429913
+    },
+    {
+      "stage": "perturb_2",
+      "source": 2,
+      "file": "perturb_2_2_03.npz",
+      "position": [
+        44.5,
+        -48.0,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        327.610595703125,
+        149.4769744873047
+      ],
+      "observer_gap_ms": 23.498921
+    },
+    {
+      "stage": "peer_blocks_target",
+      "source": 0,
+      "file": "peer_blocks_target_0_03.npz",
+      "position": [
+        45.0,
+        -50.0,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        240.00303649902344,
+        150.9755859375
+      ],
+      "observer_gap_ms": 58.681023
+    },
+    {
+      "stage": "peer_blocks_target",
+      "source": 1,
+      "file": "peer_blocks_target_1_03.npz",
+      "position": [
+        47.5,
+        -50.0,
+        1.7
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        240.0062713623047,
+        138.05299377441406
+      ],
+      "observer_gap_ms": 58.681023
+    },
+    {
+      "stage": "peer_blocks_target",
+      "source": 2,
+      "file": "peer_blocks_target_2_03.npz",
+      "position": [
+        44.5,
+        -48.5,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        305.7137451171875,
+        149.47958374023438
+      ],
+      "observer_gap_ms": 53.421133
+    },
+    {
+      "stage": "restore_peer",
+      "source": 0,
+      "file": "restore_peer_0_03.npz",
+      "position": [
+        45.0,
+        -50.00000000000001,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        240.00303649902344,
+        150.9784393310547
+      ],
+      "observer_gap_ms": 58.521976
+    },
+    {
+      "stage": "restore_peer",
+      "source": 1,
+      "file": "restore_peer_1_03.npz",
+      "position": [
+        45.0,
+        -53.0,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        94.98841857910156,
+        150.9784393310547
+      ],
+      "observer_gap_ms": 58.521976
+    },
+    {
+      "stage": "restore_peer",
+      "source": 2,
+      "file": "restore_peer_2_03.npz",
+      "position": [
+        44.5,
+        -48.5,
+        2.0
+      ],
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "projected_reference_uv": [
+        305.7182922363281,
+        149.48196411132812
+      ],
+      "observer_gap_ms": 25.220949
+    }
+  ],
+  "sampling": "middle of each predeclared 5-frame static stage, no selection by detection outcome",
+  "limits": "physical geometric evidence; projection overlay is not a manually labelled person keypoint/mask or detector output; no cooperative localization claim"
+}

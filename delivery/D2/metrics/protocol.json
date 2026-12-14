@@ -1,0 +1,208 @@
+{
+  "status": "RUNTIME_PROTOCOL_FINISHED_REQUIRES_METRIC_ACCEPTANCE",
+  "modes": [
+    "S3",
+    "S1",
+    "B3",
+    "P3"
+  ],
+  "repeats_requested": 5,
+  "seconds_per_repeat": 220.0,
+  "warmup_cycles": 200,
+  "stable_cycles_target": 2000,
+  "conditions": {
+    "native_original_controller": true,
+    "network_weights_changed": false,
+    "search_hold": false,
+    "pva_feedback": false,
+    "pixel_recording_performance": false
+  },
+  "runs": [
+    {
+      "name": "S3_repeat_01",
+      "mode": "S3",
+      "repeat": 1,
+      "begin_ns": 1797248023359223694,
+      "end_ns": 1797248255764075751,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_repeat_01"
+    },
+    {
+      "name": "S3_repeat_02",
+      "mode": "S3",
+      "repeat": 2,
+      "begin_ns": 1797248255764572043,
+      "end_ns": 1797248488231770362,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_repeat_02"
+    },
+    {
+      "name": "S3_repeat_03",
+      "mode": "S3",
+      "repeat": 3,
+      "begin_ns": 1797248488232144152,
+      "end_ns": 1797248720564650492,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_repeat_03"
+    },
+    {
+      "name": "S3_repeat_04",
+      "mode": "S3",
+      "repeat": 4,
+      "begin_ns": 1797248720565320619,
+      "end_ns": 1797248952816872675,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_repeat_04"
+    },
+    {
+      "name": "S3_repeat_05",
+      "mode": "S3",
+      "repeat": 5,
+      "begin_ns": 1797248952817277684,
+      "end_ns": 1797249185162320114,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_repeat_05"
+    },
+    {
+      "name": "S1_repeat_01",
+      "mode": "S1",
+      "repeat": 1,
+      "begin_ns": 1797249185162705987,
+      "end_ns": 1797249417416507422,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S1_repeat_01"
+    },
+    {
+      "name": "S1_repeat_02",
+      "mode": "S1",
+      "repeat": 2,
+      "begin_ns": 1797249417416924793,
+      "end_ns": 1797249649692136211,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S1_repeat_02"
+    },
+    {
+      "name": "S1_repeat_03",
+      "mode": "S1",
+      "repeat": 3,
+      "begin_ns": 1797249649692528091,
+      "end_ns": 1797249881936895505,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S1_repeat_03"
+    },
+    {
+      "name": "S1_repeat_04",
+      "mode": "S1",
+      "repeat": 4,
+      "begin_ns": 1797249881937315041,
+      "end_ns": 1797250114131548430,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S1_repeat_04"
+    },
+    {
+      "name": "S1_repeat_05",
+      "mode": "S1",
+      "repeat": 5,
+      "begin_ns": 1797250114131976347,
+      "end_ns": 1797250346349496983,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S1_repeat_05"
+    },
+    {
+      "name": "B3_repeat_01",
+      "mode": "B3",
+      "repeat": 1,
+      "begin_ns": 1797250346349900107,
+      "end_ns": 1797250578562045269,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/B3_repeat_01"
+    },
+    {
+      "name": "B3_repeat_02",
+      "mode": "B3",
+      "repeat": 2,
+      "begin_ns": 1797250578562422063,
+      "end_ns": 1797250810781494363,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/B3_repeat_02"
+    },
+    {
+      "name": "B3_repeat_03",
+      "mode": "B3",
+      "repeat": 3,
+      "begin_ns": 1797250810781922210,
+      "end_ns": 1797251042974807034,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/B3_repeat_03"
+    },
+    {
+      "name": "B3_repeat_04",
+      "mode": "B3",
+      "repeat": 4,
+      "begin_ns": 1797251042975253180,
+      "end_ns": 1797251275246365124,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/B3_repeat_04"
+    },
+    {
+      "name": "B3_repeat_05",
+      "mode": "B3",
+      "repeat": 5,
+      "begin_ns": 1797251275246890610,
+      "end_ns": 1797251507544785078,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/B3_repeat_05"
+    },
+    {
+      "name": "P3_repeat_01",
+      "mode": "P3",
+      "repeat": 1,
+      "begin_ns": 1797251507545274596,
+      "end_ns": 1797251740022633005,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/P3_repeat_01"
+    },
+    {
+      "name": "P3_repeat_02",
+      "mode": "P3",
+      "repeat": 2,
+      "begin_ns": 1797251740023139494,
+      "end_ns": 1797251972490401228,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/P3_repeat_02"
+    },
+    {
+      "name": "P3_repeat_03",
+      "mode": "P3",
+      "repeat": 3,
+      "begin_ns": 1797251972490859107,
+      "end_ns": 1797252205054356048,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/P3_repeat_03"
+    },
+    {
+      "name": "P3_repeat_04",
+      "mode": "P3",
+      "repeat": 4,
+      "begin_ns": 1797252205054941108,
+      "end_ns": 1797252437827145300,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/P3_repeat_04"
+    },
+    {
+      "name": "P3_repeat_05",
+      "mode": "P3",
+      "repeat": 5,
+      "begin_ns": 1797252437827672532,
+      "end_ns": 1797252670776800467,
+      "exit_code": 0,
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/P3_repeat_05"
+    },
+    {
+      "name": "S3_stability_30min",
+      "path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/formal_protocol_02/S3_stability_30min",
+      "exit_code": 0
+    }
+  ],
+  "D3_started": false
+}

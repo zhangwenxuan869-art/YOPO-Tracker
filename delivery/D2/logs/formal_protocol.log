@@ -1,0 +1,42 @@
+START S3_repeat_01
+FINISH S3_repeat_01 exit 0
+START S3_repeat_02
+FINISH S3_repeat_02 exit 0
+START S3_repeat_03
+FINISH S3_repeat_03 exit 0
+START S3_repeat_04
+FINISH S3_repeat_04 exit 0
+START S3_repeat_05
+FINISH S3_repeat_05 exit 0
+START S1_repeat_01
+FINISH S1_repeat_01 exit 0
+START S1_repeat_02
+FINISH S1_repeat_02 exit 0
+START S1_repeat_03
+FINISH S1_repeat_03 exit 0
+START S1_repeat_04
+FINISH S1_repeat_04 exit 0
+START S1_repeat_05
+FINISH S1_repeat_05 exit 0
+START B3_repeat_01
+FINISH B3_repeat_01 exit 0
+START B3_repeat_02
+FINISH B3_repeat_02 exit 0
+START B3_repeat_03
+FINISH B3_repeat_03 exit 0
+START B3_repeat_04
+FINISH B3_repeat_04 exit 0
+START B3_repeat_05
+FINISH B3_repeat_05 exit 0
+START P3_repeat_01
+FINISH P3_repeat_01 exit 0
+START P3_repeat_02
+FINISH P3_repeat_02 exit 0
+START P3_repeat_03
+FINISH P3_repeat_03 exit 0
+START P3_repeat_04
+FINISH P3_repeat_04 exit 0
+START P3_repeat_05
+FINISH P3_repeat_05 exit 0
+START S3_stability_30min
+RUNTIME_PROTOCOL_FINISHED_REQUIRES_METRIC_ACCEPTANCE

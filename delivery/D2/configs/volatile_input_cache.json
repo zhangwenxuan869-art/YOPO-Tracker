@@ -1,0 +1,19 @@
+{
+  "kind": "volatile_shared_memory",
+  "name": "psm_55889921",
+  "shape": [
+    2200,
+    3,
+    4,
+    192,
+    320
+  ],
+  "dtype": "<f4",
+  "bytes": 6488064000,
+  "source_path": "/media/wenxuan/SANDISK SSD/YOPO-tracker/D2-runtime/offline_protocol_01/dataset/images.npy",
+  "source_npy_sha256": "0406d87749f49181cd289d89fe9c74beeca596c13ca742eeebc97dfdd968b4ad",
+  "preload_seconds": 13.183616909999955,
+  "owner_pid": 36200,
+  "minimum_RAM_reserve_bytes": 3221225472,
+  "timing": "complete disk read and hash before any GPU benchmark; input-copy preparation reported separately"
+}

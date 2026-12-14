@@ -1,0 +1,4 @@
+{
+  "state_snapshot_compaction_used": false,
+  "scope": "all original policy state logs retained byte-for-byte; per-episode splitting keeps Git files below95MB; older compaction and oversize attempts remain external only"
+}

@@ -1,0 +1,12 @@
+[[drone]]
+Position = [45.0, -50.0, 2.0]
+Quaternion = [0.0,0.0,0.0,1.0]
+
+[[drone]]
+Position = [45.0, -53.0, 2.0]
+Quaternion = [0.0,0.0,0.0,1.0]
+
+[[drone]]
+Position = [44.5, -48.5, 2.0]
+Quaternion = [0.0,0.0,0.0,1.0]
+

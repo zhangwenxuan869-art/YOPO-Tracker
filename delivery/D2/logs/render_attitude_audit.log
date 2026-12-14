@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "samples": 3456,
+  "sources": [
+    0,
+    1,
+    2
+  ],
+  "rotation_residual_deg": {
+    "n": 3456,
+    "min": 9.585786738256378e-09,
+    "mean": 0.027030538189236016,
+    "p50": 0.024237983356674465,
+    "p95": 0.065425822959689,
+    "p99": 0.07947684523693846,
+    "max": 0.10137744664613582
+  },
+  "camera_position_residual_m": {
+    "n": 3456,
+    "min": 9.837909922672745e-08,
+    "mean": 0.0020538614870124782,
+    "p50": 0.0018221031119478705,
+    "p95": 0.005092902918938806,
+    "p99": 0.007097418297470201,
+    "max": 0.008797841029106428
+  },
+  "independent_projection_error_px": {
+    "n": 3456,
+    "min": 1.1232162551081156e-06,
+    "mean": 9.211255017651973e-05,
+    "p50": 6.461541936853967e-05,
+    "p95": 0.00026600971299338443,
+    "p99": 0.00041815708741206175,
+    "max": 0.000675367825024991
+  },
+  "limits": "slow analytic pose fixture with latest-published reference and source-update latency; <=1deg/4cm bounds do not certify exact image exposure alignment; no network or controller running",
+  "D3_started": false
+}

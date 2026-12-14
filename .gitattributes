@@ -7,3 +7,8 @@ delivery/**/metrics/*.csv -diff
 *.tar.xz binary
 *.mp4 binary
 *.png binary
+
+# Preserve exact native fixture bytes and valid unified-diff context lines.
+configs/coop/d2/drone_spawn_config.toml whitespace=-blank-at-eof
+delivery/D2/configs/drone_spawn_config.toml whitespace=-blank-at-eof
+delivery/D2/configs/native_instrumentation.patch -whitespace

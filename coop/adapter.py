@@ -4,7 +4,8 @@ Physical sensor calibration must not silently replace the frozen network K/cente
 from dataclasses import dataclass
 import numpy as np
 from experiments.d0_reaudit.math import decode,observation,preprocess
-from .types import Pose,frozen_array
+from .types import Pose,Frame,frozen_array
+from types import MappingProxyType
 
 @dataclass(frozen=True)
 class Bundle:
@@ -15,6 +16,9 @@ class Bundle:
     frame_seq:int
     capture_ns:int
     output_kind:str="forward_raw"
+    frame_fingerprint:str=""
+    calib_id:str="legacy"
+    world_epoch:int=0
     def __post_init__(self):
         if self.output_kind!="forward_raw":raise ValueError("inference() already decodes; refuse double decoding")
         expected={"endstate":(1,9,3,5),"target":(1,3,3,5),"cost":(1,3,5),"score":(1,3,5),"time":(1,3,5)}
@@ -24,7 +28,12 @@ class Bundle:
             a=np.array(self.outputs[k],copy=True)
             if a.shape!=shape or not np.isfinite(a).all():raise ValueError("bad bundle tensor")
             a.setflags(write=False);result[k]=a
-        object.__setattr__(self,"outputs",result)
+        object.__setattr__(self,"outputs",MappingProxyType(result))
+    @classmethod
+    def bind(cls,outputs,frame):
+        if not isinstance(frame,Frame):raise TypeError("frozen Frame required")
+        return cls(outputs,frame.world_id,frame.source,frame.epoch,frame.rgb.seq,frame.rgb.capture_ns,
+            frame_fingerprint=frame.fingerprint,calib_id=frame.rgb.calib_id,world_epoch=frame.world_epoch)
 
 @dataclass(frozen=True)
 class Proposal:
@@ -44,12 +53,27 @@ class Proposal:
     target_world:np.ndarray
     target_pixel_vud:np.ndarray
     temporal_mode:str
+    world_epoch:int=0
+    frame_fingerprint:str=""
+    calib_id:str="legacy"
+    def __post_init__(self):
+        for k in ("lattice_ids","endstate_body","endstate_world_pva","duration","scores","costs","numeric_valid","target_world","target_pixel_vud"):
+            a=np.array(getattr(self,k),copy=True);a.setflags(write=False);object.__setattr__(self,k,a)
 
 class Adapter:
     NETWORK_K=np.array([[160.,0.,160.],[0.,160.,96.],[0.,0.,1.]])
     NETWORK_CENTER="body-equivalent, original zero translation; not physical camera optical center"
     def decode_all(self,bundle,ego,t0,temporal_mode="capture_aligned"):
-        if not isinstance(bundle,Bundle) or not isinstance(ego,Pose):raise TypeError("Bundle and Pose required")
+        if not isinstance(bundle,Bundle):raise TypeError("Bundle required")
+        if temporal_mode=="capture_aligned":
+            if not isinstance(ego,Frame):raise TypeError("strict decoding requires source-bound frozen Frame")
+            frame=ego
+            if (bundle.world_id,bundle.world_epoch,bundle.epoch,bundle.source,bundle.frame_seq)!=frame.key or bundle.capture_ns!=frame.rgb.capture_ns:
+                raise ValueError("bundle/frame provenance mismatch")
+            if bundle.frame_fingerprint!=frame.fingerprint or bundle.calib_id!=frame.rgb.calib_id:raise ValueError("result/input binding mismatch")
+            if t0<frame.ready_ns:raise ValueError("result precedes available input")
+            ego=frame.pose.value
+        elif not isinstance(ego,Pose):raise TypeError("legacy compatibility requires numeric Pose")
         if temporal_mode not in ("capture_aligned","legacy_recorded_pose"):raise ValueError("unknown temporal mode")
         if int(t0)<max(bundle.capture_ns,ego.stamp_ns):raise ValueError("planning time precedes inputs")
         if temporal_mode=="capture_aligned" and ego.stamp_ns!=bundle.capture_ns:raise ValueError("time/pose not aligned")
@@ -64,7 +88,7 @@ class Adapter:
         return Proposal(bundle.world_id,bundle.source,bundle.epoch,bundle.frame_seq,bundle.capture_ns,int(t0),
                         decoded["lattice_id"].copy(),decoded["endstate_body"].copy(),world,
                         decoded["duration"].copy(),decoded["score"].copy(),decoded["cost"].copy(),numeric,
-                        decoded["target_world"].T.copy(),raw.copy(),temporal_mode)
+                        decoded["target_world"].T.copy(),raw.copy(),temporal_mode,bundle.world_epoch,bundle.frame_fingerprint,bundle.calib_id)
 
 def endstate_position_to_offsets(points):
     points=np.asarray(points,dtype=float)

@@ -1,0 +1,42 @@
+{
+  "mode": "P3",
+  "status": "MEASURED",
+  "stable_cycles": 2000,
+  "warmup_cycles": 200,
+  "genuine_input_triplets": 2200,
+  "explicit_replay_boundaries": 0,
+  "live_fresh_plan_rate": null,
+  "input_storage": "preloaded volatile RAM",
+  "input_preparation_excluded_from_inference_timing": true,
+  "scope": "fixed same inputs and frozen single-step filter histories; no-render replay, not a stateful flight success or capture-to-controller result",
+  "dtype": "GPU float32",
+  "tf32": false,
+  "all_heads_max_abs": {
+    "endstate": 0.0,
+    "target": 0.0,
+    "cost": 0.0,
+    "score": 0.0,
+    "time": 0.0
+  },
+  "allclose_failed_samples": 0,
+  "score_mask_flips": 0,
+  "raw_choice_flips": 0,
+  "frozen_nms_selection_or_acceptance_flips": 0,
+  "all_grid_max_abs": 0.0,
+  "overall_elapsed_s_including_warmup_and_resource_sampling": 41.882157853,
+  "resource_sampling_outside_individual_cycle_timing": true,
+  "replay_total_ms": {
+    "p50": 15.765097,
+    "p95": 16.81146965,
+    "p99": 17.192289249999998,
+    "max": 17.57458
+  },
+  "D3_started": false,
+  "network_and_transport_ms": {
+    "p50": 12.326252499999999,
+    "p95": 13.430834,
+    "p99": 13.805449399999999,
+    "max": 14.396452
+  },
+  "run": "fixed_P3_04"
+}
